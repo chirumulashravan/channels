@@ -10,7 +10,7 @@ https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Argentina;Type: Music;Language: Guarani;Language: Spanish",Allegro HD (1080p)
 http://158.172.155.130:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Argentina;Type: Music;Type: Culture;Type: Entertainment;Type: Documentary;Type: Movies;Type: General;Language: Guarani;Language: Spanish",AlternaTV (720p) [Not 24/7]
-https://tv.alterna.ar/stream/hls/live.m3u8
+https://tv.alterna.ar/web/live.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Argentina;Type: General;Language: Guarani;Language: Spanish",Argentinisima Satelital (540p)
 https://stream1.sersat.com/hls/argentinisima.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Culture" tvg-group="Country: Argentina;Type: Culture;Type: Travel;Language: Guarani;Language: Spanish",Aunar (1080p)

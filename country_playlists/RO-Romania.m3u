@@ -73,6 +73,8 @@ https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8
 https://hls02ns.antenaplay.ro/hls/etno-tv-sd/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-language="ron" group-title="Type: News" tvg-group="Country: Romania;Type: News;Language: Romanian",Euronews Romania (576p)
 https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8
+#EXTINF:-1 tvg-country="RO" tvg-language="ron" group-title="Type: General" tvg-group="Country: Romania;Type: General;Language: Romanian",Exploris (576i)
+http://89.38.8.130:39419
 #EXTINF:-1 tvg-country="RO" tvg-language="ron" group-title="Type: Music" tvg-group="Country: Romania;Type: Music;Language: Romanian",Favorit TV2 (1080i)
 http://91.235.165.117:8002/play/a00o/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-language="ron" group-title="Type: General" tvg-group="Country: Romania;Type: General;Language: Romanian",Favorit TV (576p)

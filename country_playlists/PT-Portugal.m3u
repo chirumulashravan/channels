@@ -59,3 +59,5 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 #EXTINF:-1 tvg-country="PT" tvg-language="por" group-title="Type: General" tvg-group="Country: Portugal;Type: General;Language: Portuguese",V+ TVI (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
+#EXTINF:-1 tvg-country="PT" tvg-language="por" group-title="Type: Religious" tvg-group="Country: Portugal;Type: Religious;Language: Portuguese",Way TV (1080p)
+https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8

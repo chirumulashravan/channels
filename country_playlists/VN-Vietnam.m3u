@@ -63,6 +63,8 @@ https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=178
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Series" tvg-group="Country: Vietnam;Type: Series;Language: Vietnamese",ON Cine
 https://freem3u.xyz/api/live/play.m3u8?vid=176
+#EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Sports" tvg-group="Country: Vietnam;Type: Sports;Language: Vietnamese",ON Golf (1080p)
+https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Business" tvg-group="Country: Vietnam;Type: Business;Type: Entertainment;Language: Vietnamese",ON Info TV (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=189
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Kids" tvg-group="Country: Vietnam;Type: Kids;Language: Vietnamese",ON Kids (720p)
@@ -139,6 +141,8 @@ https://dethich.pw/thvl3/index.m3u8
 https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Culture" tvg-group="Country: Vietnam;Type: Culture;Type: Entertainment;Type: Music;Type: News;Language: Vietnamese",Vinh Long TV 5 (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=91
+#EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Country: Vietnam" tvg-group="Country: Vietnam;Language: Vietnamese",VTV3 (576p)
+http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Sports" tvg-group="Country: Vietnam;Type: Sports;Language: Vietnamese",VTV6 (720p)
 https://dethich.pw/vtv6/index.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Country: Vietnam" tvg-group="Country: Vietnam;Language: Vietnamese",VTV10 (720p)
