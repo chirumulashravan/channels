@@ -161,6 +161,8 @@ https://tbn02a.ltnschedule.com/hls/nx21i.m3u8
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: General" tvg-group="Country: Turkiye;Type: General;Language: Turkish",Kay TV (576p)
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
+#EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: General" tvg-group="Country: Turkiye;Type: General;Language: Turkish",Kayi TV (1080p)
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: General" tvg-group="Country: Turkiye;Type: General;Language: Turkish",Kent Turk (1080p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: General" tvg-group="Country: Turkiye;Type: General;Language: Turkish",Kocaeli TV (1080p)
@@ -191,6 +193,8 @@ https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: Kids" tvg-group="Country: Turkiye;Type: Kids;Language: Turkish",Minika Go (720p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: General" tvg-group="Country: Turkiye;Type: General;Language: Turkish",Moj TV (1080p)
+https://mojhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: Movies" tvg-group="Country: Turkiye;Type: Movies;Language: Turkish",MovieSmart Turk (576p)
 http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: General" tvg-group="Country: Turkiye;Type: General;Language: Turkish",MTurk TV (1080p)
@@ -234,7 +238,9 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d91
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: Religious" tvg-group="Country: Turkiye;Type: Religious;Type: Culture;Type: General;Language: Turkish",Sercem TV (1080p)
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Country: Turkiye" tvg-group="Country: Turkiye;Language: Turkish",Show Turk (1080p)
-https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
+#EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Country: Turkiye" tvg-group="Country: Turkiye;Language: Turkish",Show TV (1080p)
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: General" tvg-group="Country: Turkiye;Type: General;Language: Turkish",Sozcu TV (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Country: Turkiye" tvg-group="Country: Turkiye;Language: Turkish",Sun RTV (720p) [Not 24/7]

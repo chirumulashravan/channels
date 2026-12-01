@@ -107,8 +107,8 @@ https://live-us1.thaimomo.com/live-as/chtvb-2/playlist.m3u8
 https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibzRoaGc2LmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjA3NTAzNzgwOTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDc1MDM3ODA5MDAxIl0sImp0aSI6IjE4NDYyNDg3Mzc1ODgwMDIwNDIifQ.HbjGHxGv87ivAdsCtAdEDjj2SVCfRnCUMYWn2fCkVPY/playlist-hls.m3u8
 #EXTINF:-1 tvg-country="TH" tvg-language="tha" group-title="Country: Thailand" tvg-group="Country: Thailand;Language: Thai",White Channel (1080p)
 http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8
-#EXTINF:-1 tvg-country="TH" tvg-language="tha" group-title="Country: Thailand" tvg-group="Country: Thailand;Language: Thai",Workpoint TV (576p)
-https://live-us1.thaimomo.com/live-as/chworkpointt-3/playlist.m3u8
+#EXTINF:-1 tvg-country="TH" tvg-language="tha" group-title="Country: Thailand" tvg-group="Country: Thailand;Language: Thai",Workpoint TV (1080p)
+https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8
 #EXTINF:-1 tvg-country="TH" tvg-language="tha" group-title="Type: Entertainment" tvg-group="Country: Thailand;Type: Entertainment;Language: Thai",World Entertainment TV 42
 http://3bb.engatetv.com:25461/hstn/line/147
 #EXTINF:-1 tvg-country="TH" tvg-language="tha" group-title="Country: Thailand" tvg-group="Country: Thailand;Language: Thai",Zabb Channel (720p)

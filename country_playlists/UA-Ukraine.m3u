@@ -151,6 +151,8 @@ https://ott.columbus.te.ua/ternopil1/index.m3u8
 https://cdn10.live-tv.cloud/riood/tisod-abr/riood/tisod720/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Country: Ukraine" tvg-group="Country: Ukraine;Language: Ukrainian",TRK Aleks (576p)
 http://46.46.112.223/live/livestream1.m3u8
+#EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Entertainment" tvg-group="Country: Ukraine;Type: Entertainment;Language: Ukrainian",TV7 Kharkiv (576p)
+https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Sports" tvg-group="Country: Ukraine;Type: Sports;Language: Ukrainian",UPL.TV
 http://dtv.vol.net.ua/UPL-TV/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Movies" tvg-group="Country: Ukraine;Type: Movies;Language: Ukrainian",Viasat Kino Action (576p)

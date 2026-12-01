@@ -41,6 +41,8 @@ http://45.167.2.138:8000/play/a0o4/index.m3u8
 https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: General" tvg-group="Country: El Salvador;Type: General;Language: Spanish",SV+ (720p)
 http://45.167.2.101:8000/play/a0qx/index.m3u8
+#EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: Animation" tvg-group="Country: El Salvador;Type: Animation;Type: Series;Type: Entertainment;Language: Spanish",TL+ (1080p)
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: News" tvg-group="Country: El Salvador;Type: News;Language: Spanish",Tribuna TV (720p) [Not 24/7]
 https://cloudflare.streamgato.us:3300/live/tribunatvlive.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: El Salvador;Type: Religious;Language: Spanish",TV CRET (1080p)

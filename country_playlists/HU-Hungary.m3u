@@ -45,6 +45,8 @@ https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
 https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
 #EXTINF:-1 tvg-country="HU" tvg-language="hun" group-title="Type: General" tvg-group="Country: Hungary;Type: General;Language: Hungarian",Hevizi TV (1080p)
 https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
+#EXTINF:-1 tvg-country="HU" tvg-language="hun" group-title="Type: News" tvg-group="Country: Hungary;Type: News;Language: Hungarian",Hir TV
+https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
 #EXTINF:-1 tvg-country="HU" tvg-language="hun" group-title="Type: General" tvg-group="Country: Hungary;Type: General;Language: Hungarian",Jaszsagi Tersegi TV (440p)
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8
 #EXTINF:-1 tvg-country="HU" tvg-language="hun" group-title="Type: General" tvg-group="Country: Hungary;Type: General;Language: Hungarian",Kanizsa TV (400p)

@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-country="JP" tvg-language="jpn" group-title="Type: News" tvg-group="Country: Japan;Type: News;Language: Japanese",CNNj (1080p)
+http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
 #EXTINF:-1 tvg-country="JP" tvg-language="jpn" group-title="Type: Entertainment" tvg-group="Country: Japan;Type: Entertainment;Language: Japanese",NHK World Premium (720p)
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-country="JP" tvg-language="jpn" group-title="Type: News" tvg-group="Country: Japan;Type: News;Type: Culture;Language: Japanese",NHK World-Japan (1080p)

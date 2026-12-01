@@ -17,12 +17,18 @@ http://213.91.179.28:8000/play/a06b
 https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
 #EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: Lifestyle" tvg-group="Country: Bulgaria;Type: Lifestyle;Language: Bulgarian",Code Health TV (1080p)
 https://cdn2.invivo.bg/codehealth_test/index.m3u8
+#EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: Sports" tvg-group="Country: Bulgaria;Type: Sports;Language: Bulgarian",Diema Sport (1080p)
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: Kids" tvg-group="Country: Bulgaria;Type: Kids;Language: Bulgarian",EKids (576p)
 http://78.108.244.134:8899/ekids
 #EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: General" tvg-group="Country: Bulgaria;Type: General;Language: Bulgarian",Eurocom (360p)
 https://live.ecomservice.bg/hls/stream.m3u8
 #EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: Religious" tvg-group="Country: Bulgaria;Type: Religious;Language: Bulgarian",Hope Channel Bulgaria
 https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: General" tvg-group="Country: Bulgaria;Type: General;Language: Bulgarian",Kanal 0
+https://old.rn-tv.com/k0/stream.m3u8
+#EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: Culture" tvg-group="Country: Bulgaria;Type: Culture;Language: Bulgarian",Live 7 TV (720p)
+https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
 #EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: Religious" tvg-group="Country: Bulgaria;Type: Religious;Language: Bulgarian",Plovdiv Orthodox TV (1080p)
 http://78.130.149.196:1935/live/pptv.stream/playlist.m3u8
 #EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: Kids" tvg-group="Country: Bulgaria;Type: Kids;Language: Bulgarian",Super Toons (1080p)
@@ -35,6 +41,8 @@ https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
 https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 #EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: Music" tvg-group="Country: Bulgaria;Type: Music;Language: Bulgarian",Tiankov Orient Folk (576p)
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
+#EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: General" tvg-group="Country: Bulgaria;Type: General;Language: Bulgarian",TV Shumen
+http://109.104.223.124/hls/stream1.m3u8
 #EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: General" tvg-group="Country: Bulgaria;Type: General;Language: Bulgarian",TV Spravedliva Bulgariya
 https://tv.tvsb.bg/112.m3u8
 #EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: General" tvg-group="Country: Bulgaria;Type: General;Language: Bulgarian",TV Zagora (576p)
