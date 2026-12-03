@@ -33,6 +33,8 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
 #EXTINF:-1 tvg-country="BD" tvg-language="ben" group-title="Type: General" tvg-group="Country: Bangladesh;Type: General;Language: Bengali",Nexus TV (576p)
 https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
+#EXTINF:-1 tvg-country="BD" tvg-language="ben" group-title="Type: General" tvg-group="Country: Bangladesh;Type: General;Language: Bengali",Rajdhani TV (1080p)
+https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 #EXTINF:-1 tvg-country="BD" tvg-language="ben" group-title="Type: Entertainment" tvg-group="Country: Bangladesh;Type: Entertainment;Language: Bengali",Rupashi Bangla TV (720p)
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
 #EXTINF:-1 tvg-country="BD" tvg-language="ben" group-title="Type: Sports" tvg-group="Country: Bangladesh;Type: Sports;Language: Bengali",T Sports (1080p)

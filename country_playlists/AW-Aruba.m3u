@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-country="AW" tvg-language="nld,pap" group-title="Type: Culture" tvg-group="Country: Aruba;Type: Culture;Language: Dutch;Language: Papiamento",Balchi TV
-https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8
+#EXTINF:-1 tvg-country="AW" tvg-language="nld,pap" group-title="Type: Culture" tvg-group="Country: Aruba;Type: Culture;Language: Dutch;Language: Papiamento",Balchi TV (1080p)
+https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
 #EXTINF:-1 tvg-country="AW" tvg-language="nld,pap" group-title="Type: Music" tvg-group="Country: Aruba;Type: Music;Language: Dutch;Language: Papiamento",Cool FM 98.9 (720p)
 https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
 #EXTINF:-1 tvg-country="AW" tvg-language="nld,pap" group-title="Type: Music" tvg-group="Country: Aruba;Type: Music;Language: Dutch;Language: Papiamento",Heart Radio Aruba

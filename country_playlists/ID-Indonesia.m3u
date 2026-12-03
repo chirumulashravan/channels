@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: Religious" tvg-group="Country: Indonesia;Type: Religious;Language: Indonesian",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
-#EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: General" tvg-group="Country: Indonesia;Type: General;Language: Indonesian",Ajwa TV (1080p)
-http://ikitv.sqn.at:8000/play/a00j/index.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: Religious" tvg-group="Country: Indonesia;Type: Religious;Language: Indonesian",Al Wafa Tarim (720p)
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: Religious" tvg-group="Country: Indonesia;Type: Religious;Language: Indonesian",Al-Bahjah TV (1080p)
@@ -29,8 +27,6 @@ http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8
 http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Country: Indonesia" tvg-group="Country: Indonesia;Language: Indonesian",BMS TV (720p) [Not 24/7]
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
-#EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: News" tvg-group="Country: Indonesia;Type: News;Language: Indonesian",BN Channel (1080p)
-http://ikitv.sqn.at:8000/play/a01l/index.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: General" tvg-group="Country: Indonesia;Type: General;Language: Indonesian",Bungo TV (480p) [Not 24/7]
 https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: General" tvg-group="Country: Indonesia;Type: General;Language: Indonesian",Celebes TV [Not 24/7]
@@ -113,8 +109,8 @@ http://116.254.112.74/hls/cakralive.m3u8
 http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Country: Indonesia" tvg-group="Country: Indonesia;Language: Indonesian",Sultra TV (720p) [Not 24/7]
 http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Country: Indonesia" tvg-group="Country: Indonesia;Language: Indonesian",Surau TV (720p)
-http://ikitv.sqn.at:8000/play/a00l/index.m3u8
+#EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Country: Indonesia" tvg-group="Country: Indonesia;Language: Indonesian",Surau TV
+https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Country: Indonesia" tvg-group="Country: Indonesia;Language: Indonesian",Tegar TV Lampung (480p)
 http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: Culture" tvg-group="Country: Indonesia;Type: Culture;Type: Education;Language: Indonesian",The Indonesia Channel (1080p)

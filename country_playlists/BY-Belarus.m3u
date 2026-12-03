@@ -5,16 +5,12 @@ https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="BY" tvg-language="bel,rus" group-title="Type: News" tvg-group="Country: Belarus;Type: News;Language: Belarusian;Language: Russian",Belarus-24 (576p)
 http://ott-7.sevstar.net/belarus24/index.m3u8
-#EXTINF:-1 tvg-country="BY" tvg-language="bel,rus" group-title="Type: General" tvg-group="Country: Belarus;Type: General;Language: Belarusian;Language: Russian",Bug-TV (1080p)
-http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8
 #EXTINF:-1 tvg-country="BY" tvg-language="bel,rus" group-title="Type: Music" tvg-group="Country: Belarus;Type: Music;Language: Belarusian;Language: Russian",First Music Channel (1080p)
 http://rtmp.one.by:1300
 #EXTINF:-1 tvg-country="BY" tvg-language="bel,rus" group-title="Type: Music" tvg-group="Country: Belarus;Type: Music;Language: Belarusian;Language: Russian",First Music Channel Russia (1080p)
 http://rtmp.one.by:2300
 #EXTINF:-1 tvg-country="BY" tvg-language="bel,rus" group-title="Type: General" tvg-group="Country: Belarus;Type: General;Language: Belarusian;Language: Russian",Radio Mir (720p)
 https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
-#EXTINF:-1 tvg-country="BY" tvg-language="bel,rus" group-title="Country: Belarus" tvg-group="Country: Belarus;Language: Belarusian;Language: Russian",Svetloe TV (576p)
-http://46.53.200.153:7777/play/svetloetv/index.m3u8
 #EXTINF:-1 tvg-country="BY" tvg-language="bel,rus" group-title="Country: Belarus" tvg-group="Country: Belarus;Language: Belarusian;Language: Russian",Vitebsk (720p)
 https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
 #EXTINF:-1 tvg-country="BY" tvg-language="bel,rus" group-title="Type: General" tvg-group="Country: Belarus;Type: General;Language: Belarusian;Language: Russian",VoyenTV (1080p)

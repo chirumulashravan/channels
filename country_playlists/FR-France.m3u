@@ -19,6 +19,8 @@ https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: News" tvg-group="Country: France;Type: News;Language: French",Africanews French (720p)
 https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Music" tvg-group="Country: France;Type: Music;Language: French",Air Connect TV (576p)
+https://tv.airconnectradio.com/live.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: General" tvg-group="Country: France;Type: General;Language: French",Alpe d'Huez TV (720p) [Not 24/7]
 https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Education" tvg-group="Country: France;Type: Education;Language: French",Animaux (720p)
@@ -74,7 +76,7 @@ https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: News" tvg-group="Country: France;Type: News;Language: French",Euronews Russian (1080p)
 https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: News" tvg-group="Country: France;Type: News;Language: French",Euronews Spanish (1080p)
-https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8
+https://iptv.bitred.cl/euronews/index.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: News" tvg-group="Country: France;Type: News;Language: French",Europe 1 TV (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Sports" tvg-group="Country: France;Type: Sports;Language: French",Eurosport 1 (1080p)

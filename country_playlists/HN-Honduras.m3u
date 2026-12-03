@@ -5,12 +5,12 @@ https://srv.panelcast.net/dorian/dorian/playlist.m3u8
 https://s.emisoras.tv:8081/atv/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Country: Honduras" tvg-group="Country: Honduras;Language: Spanish",Aviva TV (288p) [Not 24/7]
 https://video.misistemareseller.com/atvhonduras/atvhonduras/playlist.m3u8
-#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",AZA TV HD (1080p)
-https://tv.webmedialive.com/azatvhn/live/playlist.m3u8
+#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",AZA TV HD (1280p)
+https://novacasthd.com/hls/azatvhn/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Azteca Honduras (720p)
 https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
-#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: News" tvg-group="Country: Honduras;Type: News;Language: Spanish",Buendia TV
-https://servilive.com:3508/stream/play.m3u8
+#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: News" tvg-group="Country: Honduras;Type: News;Language: Spanish",Buendia TV (1080p)
+https://novacasthd.com/hls/buendiamundo/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Canal 5 El Lider (720p)
 http://186.33.26.18:8000/play/a0s4/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Canal 7 Talanga Vision (720p)
@@ -33,12 +33,12 @@ https://s.emisoras.tv:8081/diostevekids/index.m3u8
 https://tv.webmedialive.com/unciontv/live/playlist.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Honduras;Type: Entertainment;Language: Spanish",EDN TV (1080p) [Not 24/7]
 https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
+#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Honduras;Type: Religious;Language: Spanish",Emanuel TV (1080p)
+https://live2.teve.pro/live/emanueltv/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Honduras;Type: Entertainment;Language: Spanish",Girasol TV (1080i)
 https://s.emisoras.tv:8081/girasoltv/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Guayape TV
 https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
-#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: News" tvg-group="Country: Honduras;Type: News;Language: Spanish",HCH (720p)
-http://45.228.234.9:8000/play/a06t/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: News" tvg-group="Country: Honduras;Type: News;Language: Spanish",ICN Digital
 https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Honduras;Type: Music;Language: Spanish",Imagen FM 105.1 (720p) [Not 24/7]
@@ -65,8 +65,6 @@ https://lencatelevision.com/hls/stream.m3u8
 https://cdn4.streamgato.us:3595/live/litoralhdlive.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: News" tvg-group="Country: Honduras;Type: News;Language: Spanish",Mas Noticias Television (720p)
 https://www.amixtv.com:8081/mntvh/index.m3u8
-#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Honduras;Type: Music;Language: Spanish",Picosa TV (720p)
-http://45.167.2.101:8000/play/a0sd/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Puringla TV
 https://stmv2.srvif.com/puringla/puringla/playlist.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Country: Honduras" tvg-group="Country: Honduras;Language: Spanish",Q'hubo TV (410p) [Not 24/7]

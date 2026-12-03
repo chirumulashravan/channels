@@ -79,10 +79,14 @@ http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index
 http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: News" tvg-group="Country: China;Type: News;Language: Chinese",Chifeng Comprehensive News Chanel
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+#EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Culture" tvg-group="Country: China;Type: Culture;Type: Documentary;Language: Chinese",China en Vivo (1080p)
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Documentary" tvg-group="Country: China;Type: Documentary;Type: Travel;Type: Culture;Language: Chinese",China Travel (1080p)
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Weather" tvg-group="Country: China;Type: Weather;Language: Chinese",China Weather Channel (576p) [Not 24/7]
 http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8
+#EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Culture" tvg-group="Country: China;Type: Culture;Type: Documentary;Language: Chinese",Chine Merveille (1080p)
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: News" tvg-group="Country: China;Type: News;Language: Chinese",Chuxiong News Channel [Not 24/7]
 http://hwapi.yntv.net/ew265l/848y54.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: News" tvg-group="Country: China;Type: News;Language: Chinese",Chuzhou News Channel (1080p)
@@ -91,6 +95,8 @@ http://live.cztv.cc:85/live/xwpd.m3u8
 http://live.cztv.cc:85/live/ggpd.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Science" tvg-group="Country: China;Type: Science;Type: Education;Language: Chinese",Chuzhou Science & Education Channel (400p)
 http://live.cztv.cc:85/live/sjpd.m3u8
+#EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Culture" tvg-group="Country: China;Type: Culture;Type: Documentary;Language: Chinese",Close-Up China (1080p)
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Documentary" tvg-group="Country: China;Type: Documentary;Language: Chinese",CND Film Discovery Channel (576p)
 http://125.210.152.18:9090/live/FXZL_750.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Movies" tvg-group="Country: China;Type: Movies;Language: Chinese",CND Film Middle School Channel

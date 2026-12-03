@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-country="AL" tvg-language="sqi" group-title="Type: News" tvg-group="Country: Albania;Type: News;Language: Albanian",A2 CNN
-https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="AL" tvg-language="sqi" group-title="Type: News" tvg-group="Country: Albania;Type: News;Language: Albanian",A2 CNN (1080p)
+https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="AL" tvg-language="sqi" group-title="Type: General" tvg-group="Country: Albania;Type: General;Language: Albanian",Alpo TV
 https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8
 #EXTINF:-1 tvg-country="AL" tvg-language="sqi" group-title="Type: Kids" tvg-group="Country: Albania;Type: Kids;Language: Albanian",Cufo (1080p)

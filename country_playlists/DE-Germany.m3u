@@ -97,6 +97,8 @@ https://jmp2.uk/stvp-CHAJ0500413A
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Music" tvg-group="Country: Germany;Type: Music;Language: German",Deluxe Rap (1080p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Kids" tvg-group="Country: Germany;Type: Kids;Language: German",Disney TV (576p)
+https://s6.hopslan.com/disneyX/index.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Music" tvg-group="Country: Germany;Type: Music;Language: German",DMF (1080p) [Not 24/7]
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Documentary" tvg-group="Country: Germany;Type: Documentary;Language: German",Dokusat (1080p)
@@ -115,8 +117,6 @@ https://media.finest.tv/hls/live.m3u8
 https://folxapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: General" tvg-group="Country: Germany;Type: General;Language: German",Franken Fernsehen (1080p) [Not 24/7]
 https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Comedy" tvg-group="Country: Germany;Type: Comedy;Language: German",Frasier: Beruhmte Gaste
-https://jmp2.uk/plu-6790fa9e1cfc4aa96dfadcef.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Entertainment" tvg-group="Country: Germany;Type: Entertainment;Language: German",Germany Shore
 https://jmp2.uk/plu-6447dea7e94c380008dba94c.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Grjngo Western Movies (720p)
@@ -169,12 +169,8 @@ https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Series" tvg-group="Country: Germany;Type: Series;Language: German",More TV Crime
 https://jmp2.uk/plu-639b558c73423d00071ce624.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Type: Series;Language: German",More TV Sci-fi
-https://jmp2.uk/plu-645e00d5d3fdde000829463a.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Entertainment" tvg-group="Country: Germany;Type: Entertainment;Language: German",MTV CLASSICS
 https://jmp2.uk/plu-5f92b56a367e170007cd43f4.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Entertainment" tvg-group="Country: Germany;Type: Entertainment;Language: German",MTV Geordies
-https://jmp2.uk/plu-627d3176d7dfa500077042f1.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Entertainment" tvg-group="Country: Germany;Type: Entertainment;Language: German",MTV Jerseys
 https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Entertainment" tvg-group="Country: Germany;Type: Entertainment;Language: German",MTV Originals
@@ -309,8 +305,6 @@ https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8
 https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Comedy" tvg-group="Country: Germany;Type: Comedy;Type: Movies;Language: German",Pluto TV Comedies Cultes
 https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Comedy" tvg-group="Country: Germany;Type: Comedy;Language: German",Pluto TV Comedy Therapie
-https://jmp2.uk/plu-69b968ba255fecb01f602257.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Documentary" tvg-group="Country: Germany;Type: Documentary;Language: German",Pluto TV Conspiracy
 https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Series" tvg-group="Country: Germany;Type: Series;Language: German",Pluto TV Crime
@@ -333,10 +327,6 @@ https://jmp2.uk/plu-5ad9b8551b95267e225e59c1.m3u8
 https://jmp2.uk/plu-5dc3fc6b9133f500099c7d98.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Fantasy & Horror
 https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Ferne Galaxien
-https://jmp2.uk/plu-68ada46d5190a45dc9c45af1.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Film Ancora Piu Romantici
-https://jmp2.uk/plu-699d87093d5dba980705cca8.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Film Azione
 https://jmp2.uk/plu-608aa20a2e7f270007c4878d.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Film Commedia
@@ -349,8 +339,6 @@ https://jmp2.uk/plu-68750875759366af05a151ce.m3u8
 https://jmp2.uk/plu-608aa5e995132a00075f7005.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Cooking" tvg-group="Country: Germany;Type: Cooking;Type: Documentary;Language: German",Pluto TV Food
 https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Comedy" tvg-group="Country: Germany;Type: Comedy;Language: German",Pluto TV Fran: Beste Mama-Momente
-https://jmp2.uk/plu-69b968e011fc7b9e27c0d958.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Entertainment" tvg-group="Country: Germany;Type: Entertainment;Language: German",Pluto TV French Collection
 https://jmp2.uk/plu-62f3e0522443200008c567d7.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Entertainment" tvg-group="Country: Germany;Type: Entertainment;Language: German",Pluto TV Gasolina
@@ -361,8 +349,6 @@ https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8
 https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Documentary" tvg-group="Country: Germany;Type: Documentary;Language: German",Pluto TV Histoire (720p)
 https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Series" tvg-group="Country: Germany;Type: Series;Language: German",Pluto TV Historische Serien
-https://jmp2.uk/plu-68ada3395190a45dc9c445cf.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Series" tvg-group="Country: Germany;Type: Series;Language: German",Pluto TV Horror-Serien
 https://jmp2.uk/plu-67ff7d9c7fc25e0e72451bc9.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Entertainment" tvg-group="Country: Germany;Type: Entertainment;Language: German",Pluto TV Impacto
@@ -381,8 +367,6 @@ https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
 https://jmp2.uk/plu-66337de656fc840008ff7a65.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Kultfilme
 https://jmp2.uk/plu-5dde47b63585b500099f74ec.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Comedy" tvg-group="Country: Germany;Type: Comedy;Language: German",Pluto TV Laughs in Spanish
-https://jmp2.uk/plu-69a554179a3f3bb488c7d2be.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Legami Letali
 https://jmp2.uk/plu-64808a8c536e0c0008a276d1.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Movies
@@ -393,14 +377,8 @@ https://jmp2.uk/plu-617aad99b68ef100072608cd.m3u8
 https://jmp2.uk/plu-60802b37709d6b0007b0c549.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Documentary" tvg-group="Country: Germany;Type: Documentary;Language: German",Pluto TV Nature
 https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Series" tvg-group="Country: Germany;Type: Series;Language: German",Pluto TV Nordic Crime
-https://jmp2.uk/plu-67d984408d8dc3d7754dccf2.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Notti di Passione
 https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Notti di Sangue
-https://jmp2.uk/plu-6911c92b4316999535eb1e08.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Notti di Terrore
-https://jmp2.uk/plu-6911c8dd8caba6f046c5c5d5.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Documentary" tvg-group="Country: Germany;Type: Documentary;Language: German",Pluto TV PetrolHeads
 https://jmp2.uk/plu-65a7b0814a10d800085ff2df.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Series" tvg-group="Country: Germany;Type: Series;Language: German",Pluto TV Polar
@@ -411,8 +389,6 @@ https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8
 https://jmp2.uk/plu-65ce480a78df2200131c597b.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Lifestyle" tvg-group="Country: Germany;Type: Lifestyle;Language: German",Pluto TV Real Life
 https://jmp2.uk/plu-60801976f92a750007a0699c.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Documentary" tvg-group="Country: Germany;Type: Documentary;Language: German",Pluto TV Reportagen
-https://jmp2.uk/plu-68ada3edf84960586ad31c7d.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Animation" tvg-group="Country: Germany;Type: Animation;Type: Kids;Language: German",Pluto TV Retro Toons
 https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Comedy" tvg-group="Country: Germany;Type: Comedy;Language: German",Pluto TV Scherzi e risate
@@ -451,14 +427,10 @@ https://jmp2.uk/plu-65253f9881f942000833ccd5.m3u8
 https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Lifestyle" tvg-group="Country: Germany;Type: Lifestyle;Language: German",Pluto TV Viaggi
 https://jmp2.uk/plu-63c923944207be0007fd0887.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Weihnachten im Sommer
-https://jmp2.uk/plu-642ad072283aa4000806148c.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Language: German",Pluto TV Western
 https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Series" tvg-group="Country: Germany;Type: Series;Language: German",Pluto TV Western Serien
 https://jmp2.uk/plu-682453215c646751955e1204.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Comedy" tvg-group="Country: Germany;Type: Comedy;Language: German",Pluto TV Worst of Bundy
-https://jmp2.uk/plu-69b968ca1c36025fd0a3d92d.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Movies" tvg-group="Country: Germany;Type: Movies;Type: Series;Language: German",Pluto TV Zombies
 https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Country: Germany" tvg-group="Country: Germany;Language: German",ProSieben (1080p)
@@ -569,8 +541,6 @@ https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/
 https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Series" tvg-group="Country: Germany;Type: Series;Language: German",The L Word – Wenn Frauen lieben
 https://jmp2.uk/plu-68d2759a59fd82da3226492d.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Entertainment" tvg-group="Country: Germany;Type: Entertainment;Language: German",The Yellow Couch with Jeremy Lynch
-https://jmp2.uk/plu-68e8ffee9d1d49e672fe790f.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Country: Germany" tvg-group="Country: Germany;Language: German",Tide TV (1080p)
 https://5889e7d0d6e28.streamlock.net/tide-live/_definst_/smil:livestream.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Series" tvg-group="Country: Germany;Type: Series;Language: German",Tout le monde deteste Chris

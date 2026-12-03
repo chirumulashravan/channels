@@ -1,10 +1,18 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="GN" tvg-language="fra" group-title="Type: News" tvg-group="Country: Guinea;Type: News;Language: French",Afrik Info TV
 https://kali.vdopanel.com:3119/hybrid/play.m3u8
+#EXTINF:-1 tvg-country="GN" tvg-language="fra" group-title="Type: General" tvg-group="Country: Guinea;Type: General;Language: French",Cavi TV (1080p)
+https://broadlio.com/hls/tv/cavi-tv.m3u8
 #EXTINF:-1 tvg-country="GN" tvg-language="fra" group-title="Type: News" tvg-group="Country: Guinea;Type: News;Language: French",Espace TV (1080p)
 https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
 #EXTINF:-1 tvg-country="GN" tvg-language="fra" group-title="Type: General" tvg-group="Country: Guinea;Type: General;Language: French",Evasion TV
 https://kali.vdopanel.com:3788/hybrid/play.m3u8
+#EXTINF:-1 tvg-country="GN" tvg-language="fra" group-title="Type: General" tvg-group="Country: Guinea;Type: General;Language: French",GMD TV (1080p)
+https://srv1964792.hstgr.cloud/tv/index.m3u8
+#EXTINF:-1 tvg-country="GN" tvg-language="fra" group-title="Type: Entertainment" tvg-group="Country: Guinea;Type: Entertainment;Language: French",Guinee TV1 (1080p)
+https://playtv4k.live/live/gtv1/index.m3u8
+#EXTINF:-1 tvg-country="GN" tvg-language="fra" group-title="Type: Movies" tvg-group="Country: Guinea;Type: Movies;Language: French",IBM Soul TV (1080p)
+https://playtv4k.live/live/ibmsoultv/index.m3u8
 #EXTINF:-1 tvg-country="GN" tvg-language="fra" group-title="Type: General" tvg-group="Country: Guinea;Type: General;Language: French",Kaback TV (1080p)
 https://broadlio.com/hls/tv/kaback-tv.m3u8
 #EXTINF:-1 tvg-country="GN" tvg-language="fra" group-title="Type: General" tvg-group="Country: Guinea;Type: General;Language: French",Kalac TV (1080p)

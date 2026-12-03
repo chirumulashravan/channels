@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: Culture" tvg-group="Country: Belgium;Type: Culture;Language: German;Language: French;Language: Dutch",BAM-TV
-https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
+#EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: Culture" tvg-group="Country: Belgium;Type: Culture;Language: German;Language: French;Language: Dutch",BAM-TV (1080p)
+https://bamlive.tv/hls/bamtv.m3u8
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: Music" tvg-group="Country: Belgium;Type: Music;Language: German;Language: French;Language: Dutch",Bel RTL (1080p)
 https://bel-live-hls.akamaized.net/hls/live/2038650/BEL-Live-HLS/master.m3u8
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Country: Belgium" tvg-group="Country: Belgium;Language: German;Language: French;Language: Dutch",Bouke (504p)
@@ -59,7 +59,3 @@ http://41.205.93.154/TIPIK/index.m3u8
 https://tvlocales-live.freecaster.com/tvcom/95d2f656-ba85-4e13-affc-f1936be1a86d/95d2f656-ba85-4e13-affc-f1936be1a86d.isml/master.m3u8
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Country: Belgium" tvg-group="Country: Belgium;Language: German;Language: French;Language: Dutch",Vedia (1080p)
 https://tvlocales-live.freecaster.com/vedia/95d2f480-b0b0-4027-9f4a-057183312305/95d2f480-b0b0-4027-9f4a-057183312305.isml/master.m3u8
-#EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Country: Belgium" tvg-group="Country: Belgium;Language: German;Language: French;Language: Dutch",VTM 3 (360p)
-https://lb.iptvnetwork.net/ls28/10037/playlist.m3u8
-#EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Country: Belgium" tvg-group="Country: Belgium;Language: German;Language: French;Language: Dutch",VTM 4 (360p)
-https://lb.iptvnetwork.net/ls28/10038/playlist.m3u8

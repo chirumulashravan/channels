@@ -5,8 +5,6 @@ https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/in
 https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="NZ" tvg-language="eng,mri,nzs" group-title="Country: New Zealand" tvg-group="Country: New Zealand;Language: English;Language: Maori;Language: New Zealand Sign Language",Kordia TV (1080p)
 https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
-#EXTINF:-1 tvg-country="NZ" tvg-language="eng,mri,nzs" group-title="Type: Sports" tvg-group="Country: New Zealand;Type: Sports;Language: English;Language: Maori;Language: New Zealand Sign Language",Sky Sport Select
-http://37.49.224.5/stream/53/index.m3u8
 #EXTINF:-1 tvg-country="NZ" tvg-language="eng,mri,nzs" group-title="Country: New Zealand" tvg-group="Country: New Zealand;Language: English;Language: Maori;Language: New Zealand Sign Language",Te Reo (1080p)
 https://i.mjh.nz/.r/te-reo.m3u8
 #EXTINF:-1 tvg-country="NZ" tvg-language="eng,mri,nzs" group-title="Type: General" tvg-group="Country: New Zealand;Type: General;Language: English;Language: Maori;Language: New Zealand Sign Language",TVNZ 1

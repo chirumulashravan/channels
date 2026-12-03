@@ -55,6 +55,8 @@ https://wf.newscentral.ng:8443/hls/stream.m3u8
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8
 #EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Type: Culture" tvg-group="Country: Nigeria;Type: Culture;Language: English",NTA International (576p) [Not 24/7]
 https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8
+#EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Type: General" tvg-group="Country: Nigeria;Type: General;Language: English",Ogun State TV (576p)
+https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8
 #EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Type: Religious" tvg-group="Country: Nigeria;Type: Religious;Language: English",Phenomenal Life TV (1080p)
 https://5be80bd118c27.streamlock.net:433/phenomenaltv/phenomenal/playlist.m3u8
 #EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Country: Nigeria" tvg-group="Country: Nigeria;Language: English",Plus TV Africa (720p) [Not 24/7]
@@ -67,8 +69,8 @@ https://media2.streambrothers.com:19360/8028/8028.m3u8
 https://stream-hls.castr-cdn.com/6a05a899db0ebd344a759542/live_9655bc604f8211f19e748901a3f596d0/index.m3u8
 #EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Country: Nigeria" tvg-group="Country: Nigeria;Language: English",Rave TV (576p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8
-#EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Type: News" tvg-group="Country: Nigeria;Type: News;Language: English",Silverbird News 24 (576p)
-https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8
+#EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Type: News" tvg-group="Country: Nigeria;Type: News;Language: English",Silverbird News 24 (1080p)
+https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8
 #EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Country: Nigeria" tvg-group="Country: Nigeria;Language: English",Soundcity TV
 https://cs2.push2stream.com/SOUNDCITY/playlist.m3u8
 #EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Type: Culture" tvg-group="Country: Nigeria;Type: Culture;Type: Family;Language: English",Superscreen TV (412p)
