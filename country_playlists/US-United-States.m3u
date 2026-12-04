@@ -801,8 +801,8 @@ http://45.171.64.30:6060/play/a032/index.m3u8
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Kids" tvg-group="Country: United States;Type: Kids;Language: English;Language: Spanish",Discovery Kids Latin America (1080p)
 http://181.224.200.5:2277/play/a00o/index.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Science" tvg-group="Country: United States;Type: Science;Language: English;Language: Spanish",Discovery Science Latin America (720p)
-http://45.171.64.30:6060/play/a007/index.m3u8
+#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Science" tvg-group="Country: United States;Type: Science;Language: English;Language: Spanish",Discovery Science Latin America (1080p)
+https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Country: United States" tvg-group="Country: United States;Language: English;Language: Spanish",Discovery Theater Latin America (1080p)
 http://181.224.200.5:2277/play/a0bj/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Auto" tvg-group="Country: United States;Type: Auto;Language: English;Language: Spanish",Discovery Turbo Latin America (1080p)
@@ -1081,10 +1081,6 @@ https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Movies" tvg-group="Country: United States;Type: Movies;Type: Series;Language: English;Language: Spanish",HBO Hits (720p)
 http://tvsen7.aynascope.net/hbo2/index.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Comedy" tvg-group="Country: United States;Type: Comedy;Language: English;Language: Spanish",HBO Pop Latin America (1080p)
-http://15.204.246.24:8080/HBOPOPHD/index.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Movies" tvg-group="Country: United States;Type: Movies;Type: Series;Language: English;Language: Spanish",HBO Xtreme Latin America
-http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Education" tvg-group="Country: United States;Type: Education;Language: English;Language: Spanish",HCTV Educational Access Channel
 https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Legislative" tvg-group="Country: United States;Type: Legislative;Language: English;Language: Spanish",HCTV Government Channel
@@ -2803,8 +2799,8 @@ https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8
 https://6305c8676ce84.streamlock.net/live/live/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Series" tvg-group="Country: United States;Type: Series;Language: English;Language: Spanish",Walker Texas Ranger
 https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Movies" tvg-group="Country: United States;Type: Movies;Language: English;Language: Spanish",Warner Channel (720p)
-http://181.78.197.59:8000/play/a07s/index.m3u8
+#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Movies" tvg-group="Country: United States;Type: Movies;Language: English;Language: Spanish",Warner Channel (1080p)
+https://cdnbarinas.tvzamora.com/warner/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Country: United States" tvg-group="Country: United States;Language: English;Language: Spanish",WATC-DT 57.1 (1080p)
 https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Country: United States" tvg-group="Country: United States;Language: English;Language: Spanish",WATC-DT 57.2 (720p)

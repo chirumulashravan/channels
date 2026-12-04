@@ -173,8 +173,8 @@ http://15.204.246.24:8080/ElGourmetHD/index.m3u8
 http://15.204.246.24:8080/elnueveHD/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Argentina;Type: General;Language: Guarani;Language: Spanish",El Siete (1080p)
 https://edgectc.com/CANAL7_MZA/index.m3u8
-#EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Argentina;Type: General;Language: Guarani;Language: Spanish",El Trece Internacional Latin America
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
+#EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Argentina;Type: General;Language: Guarani;Language: Spanish",El Trece Internacional Latin America (1080p)
+https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Culture" tvg-group="Country: Argentina;Type: Culture;Language: Guarani;Language: Spanish",Encuentro (720p)
 http://138.59.227.20:8000/play/a05s/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Series" tvg-group="Country: Argentina;Type: Series;Language: Guarani;Language: Spanish",Europa Europa (1080p)

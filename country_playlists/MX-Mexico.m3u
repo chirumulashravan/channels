@@ -91,6 +91,8 @@ http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 http://200.115.120.1:8000/play/ca030/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: General" tvg-group="Country: Mexico;Type: General;Language: Spanish",Despierta TV (1080p) [Not 24/7]
 https://video2.lhdserver.es/despiertatv/live.m3u8
+#EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Lifestyle" tvg-group="Country: Mexico;Type: Lifestyle;Language: Spanish",Discovery Home & Health Latin America (1080p)
+https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Comedy" tvg-group="Country: Mexico;Type: Comedy;Language: Spanish",Distrito Comedia (1080p)
 http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: General" tvg-group="Country: Mexico;Type: General;Language: Spanish",Eclipse TV (720p)

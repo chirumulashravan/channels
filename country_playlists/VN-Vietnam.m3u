@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Country: Vietnam" tvg-group="Country: Vietnam;Language: Vietnamese",Binh Thuan TV (1080p)
-https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8
+#EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Country: Vietnam" tvg-group="Country: Vietnam;Language: Vietnamese",Binh Thuan TV (720p)
+https://dethich.pw/lamdong2/index.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Country: Vietnam" tvg-group="Country: Vietnam;Language: Vietnamese",Ca Mau TV (720p)
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Science" tvg-group="Country: Vietnam;Type: Science;Type: Education;Language: Vietnamese",Can Tho TV 2 (1080p)
@@ -27,6 +27,8 @@ https://dethich.pw/dongnai3/index.m3u8
 https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: General" tvg-group="Country: Vietnam;Type: General;Language: Vietnamese",Gia Lai TV (720p)
 http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
+#EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: General" tvg-group="Country: Vietnam;Type: General;Language: Vietnamese",Ha Giang TV (720p)
+https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: General" tvg-group="Country: Vietnam;Type: General;Language: Vietnamese",Ha Tinh TV (720p)
 https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: General" tvg-group="Country: Vietnam;Type: General;Language: Vietnamese",HanoiTV1 (720p)
