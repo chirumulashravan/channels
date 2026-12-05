@@ -23,8 +23,8 @@ https://53be5ef2d13aa.streamlock.net/rtvbap/uzivo/playlist.m3u8
 https://tv.rtvnp.rs/stream.m3u8
 #EXTINF:-1 tvg-country="RS" tvg-language="srp" group-title="Type: General" tvg-group="Country: Serbia;Type: General;Language: Serbian",Sandzak TV (576p)
 https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
-#EXTINF:-1 tvg-country="RS" tvg-language="srp" group-title="Type: Sports" tvg-group="Country: Serbia;Type: Sports;Language: Serbian",SOS Kanal Plus (720p)
-https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8
+#EXTINF:-1 tvg-country="RS" tvg-language="srp" group-title="Type: Sports" tvg-group="Country: Serbia;Type: Sports;Language: Serbian",SOS Kanal Plus (1080p)
+https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
 #EXTINF:-1 tvg-country="RS" tvg-language="srp" group-title="Type: General" tvg-group="Country: Serbia;Type: General;Language: Serbian",Super TV Smederevo (360p)
 https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
 #EXTINF:-1 tvg-country="RS" tvg-language="srp" group-title="Type: Music" tvg-group="Country: Serbia;Type: Music;Language: Serbian",TDI Radio TV (720p)

@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="UY" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Uruguay;Type: Entertainment;Language: Spanish",Desde El Sur TV
 https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
+#EXTINF:-1 tvg-country="UY" tvg-language="spa" group-title="Type: Sports" tvg-group="Country: Uruguay;Type: Sports;Language: Spanish",DSports Uruguay Premium (1080p)
+http://186.33.57.100:8000/play/a2o3/index.m3u8
 #EXTINF:-1 tvg-country="UY" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Uruguay;Type: Music;Language: Spanish",La Elegida Television
 https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8
 #EXTINF:-1 tvg-country="UY" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Uruguay;Type: Religious;Language: Spanish",Mision Vida TV (1080p)

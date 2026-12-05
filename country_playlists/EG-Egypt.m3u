@@ -5,6 +5,8 @@ https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 #EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: General" tvg-group="Country: Egypt;Type: General;Language: Arabic",Al Masriyah (1080p)
 http://185.9.2.18/chid_247/index.m3u8
+#EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: Religious" tvg-group="Country: Egypt;Type: Religious;Language: Arabic",Alfath Sonnah TV (1080p)
+https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
 #EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: Religious" tvg-group="Country: Egypt;Type: Religious;Language: Arabic",Coptic TV (720p) [Not 24/7]
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
 #EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: Music" tvg-group="Country: Egypt;Type: Music;Language: Arabic",El Radio 9090 FM (480p)

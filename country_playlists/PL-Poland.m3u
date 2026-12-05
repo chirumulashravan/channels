@@ -90,7 +90,7 @@ https://kotmruk.github.io/polish-potato/polsat1.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: General" tvg-group="Country: Poland;Type: General;Language: Polish",Polsat 2 (1080p)
 http://57.128.210.196:8080/208/index.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: General" tvg-group="Country: Poland;Type: General;Language: Polish",Polsat (1080p)
-https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd
+http://46.149.222.219:18002/polsathd
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Kids" tvg-group="Country: Poland;Type: Kids;Language: Polish",Polsat JimJam (576i)
 http://92.114.85.87:8014/play/a00d/index.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Music" tvg-group="Country: Poland;Type: Music;Language: Polish",Polsat Music (1080p)
