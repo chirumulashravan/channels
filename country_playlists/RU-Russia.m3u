@@ -33,6 +33,66 @@ https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
 http://stream.mcquack.net/162/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Type: Series;Language: Russian",Amedia Premium (720p)
 http://31.148.48.15/Amedia_Premium_HD/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Classic" tvg-group="Country: Russia;Type: Classic;Language: Russian",ANTENNA 70s Movies
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Classic" tvg-group="Country: Russia;Type: Classic;Language: Russian",ANTENNA 80s Movies
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA 2000s Movies
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Comedy" tvg-group="Country: Russia;Type: Comedy;Language: Russian",ANTENNA Action Comedy
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Adventure
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Amoral
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Animation" tvg-group="Country: Russia;Type: Animation;Language: Russian",ANTENNA Anime
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Animation" tvg-group="Country: Russia;Type: Animation;Language: Russian",ANTENNA Cartoons
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA China & Hong Kong
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Comedy" tvg-group="Country: Russia;Type: Comedy;Language: Russian",ANTENNA Comedy
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Crime
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Detective
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Disaster Movies
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Epics & Legends
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Family" tvg-group="Country: Russia;Type: Family;Language: Russian",ANTENNA Family
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Fantasy
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA German Cinema
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA History Movies
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Classic" tvg-group="Country: Russia;Type: Classic;Language: Russian",ANTENNA Hollywood Classics
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Horror
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Comedy" tvg-group="Country: Russia;Type: Comedy;Language: Russian",ANTENNA Horror Comedy
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Kids" tvg-group="Country: Russia;Type: Kids;Language: Russian",ANTENNA Kids
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Korean Cinema
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Mafia & Gangsters
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Martial Arts
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Monsters & Zombies
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA New Releases
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Classic" tvg-group="Country: Russia;Type: Classic;Language: Russian",ANTENNA Noir
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA War
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",ANTENNA Westerns
+https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",Aris 24 (720p) [Not 24/7]
 http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",Arkhyz 24 (1080p)

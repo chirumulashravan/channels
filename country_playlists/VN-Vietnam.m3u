@@ -53,6 +53,12 @@ https://dethich.pw/htvthethao/index.m3u8
 https://dethich.pw/htvcgiadinh/index.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Series" tvg-group="Country: Vietnam;Type: Series;Type: Movies;Language: Vietnamese",HTVC Movies (720p)
 https://dethich.pw/htvcphim/index.m3u8
+#EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Entertainment" tvg-group="Country: Vietnam;Type: Entertainment;Language: Vietnamese",HTVC Plus (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=132
+#EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Culture" tvg-group="Country: Vietnam;Type: Culture;Type: Entertainment;Language: Vietnamese",HTVC Pure Vietnamese (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=13
+#EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Travel" tvg-group="Country: Vietnam;Type: Travel;Type: Lifestyle;Language: Vietnamese",HTVC Travel and Life (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=133
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: Lifestyle" tvg-group="Country: Vietnam;Type: Lifestyle;Language: Vietnamese",HTVC Women (720p)
 https://dethich.pw/htvcphunu/index.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: General" tvg-group="Country: Vietnam;Type: General;Language: Vietnamese",Hung Yen TV (480p)

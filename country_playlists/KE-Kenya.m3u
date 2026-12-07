@@ -55,6 +55,8 @@ https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8
 https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: Religious" tvg-group="Country: Kenya;Type: Religious;Language: English;Language: Swahili",Pillar TV (720p) [Not 24/7]
 https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8
+#EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Country: Kenya" tvg-group="Country: Kenya;Language: English;Language: Swahili",PPP TV (1080p)
+https://video.pppfan.com/hls/master.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Country: Kenya" tvg-group="Country: Kenya;Language: English;Language: Swahili",Raia TV (720p) [Not 24/7]
 https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: Religious" tvg-group="Country: Kenya;Type: Religious;Language: English;Language: Swahili",Sayare TV (720p) [Not 24/7]

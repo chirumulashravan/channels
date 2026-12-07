@@ -33,6 +33,8 @@ http://45.224.97.181:9999/EcuadorTV/index.m3u8
 https://pacific.direcnode.com:3353/live/ecuamundotvlive.m3u8
 #EXTINF:-1 tvg-country="EC" tvg-language="spa" group-title="Type: General" tvg-group="Country: Ecuador;Type: General;Language: Spanish",Ecuavisa (1080p)
 http://45.171.108.253:8888/ECUAVISA/index.m3u8
+#EXTINF:-1 tvg-country="EC" tvg-language="spa" group-title="Type: Sports" tvg-group="Country: Ecuador;Type: Sports;Language: Spanish",El Canal del Futbol (576p)
+http://186.33.57.100:8000/play/a2bk/index.m3u8
 #EXTINF:-1 tvg-country="EC" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Ecuador;Type: Music;Language: Spanish",FM Mundo (1080p)
 https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 #EXTINF:-1 tvg-country="EC" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Ecuador;Type: Entertainment;Language: Spanish",Gaviota TV [Not 24/7]

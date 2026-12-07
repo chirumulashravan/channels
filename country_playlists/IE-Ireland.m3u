@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-country="IE" tvg-language="eng,gle" group-title="Type: Sports" tvg-group="Country: Ireland;Type: Sports;Language: English;Language: Irish",F1 Channel (1080p)
-https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-country="IE" tvg-language="eng,gle" group-title="Type: Sports" tvg-group="Country: Ireland;Type: Sports;Language: English;Language: Irish",F1 Channel
+https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
 #EXTINF:-1 tvg-country="IE" tvg-language="eng,gle" group-title="Type: Legislative" tvg-group="Country: Ireland;Type: Legislative;Language: English;Language: Irish",Oireachtas TV (720p)
 https://d33zah5htxvoxb.cloudfront.net/el/live/oirtv/hls.m3u8
 #EXTINF:-1 tvg-country="IE" tvg-language="eng,gle" group-title="Type: Legislative" tvg-group="Country: Ireland;Type: Legislative;Language: English;Language: Irish",Oireachtas TV Committee Room 1 (720p)
