@@ -35,8 +35,10 @@ https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
 https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: General" tvg-group="Country: Israel;Type: General;Language: Arabic;Language: Hebrew",Kan 11 (1080p)
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Education" tvg-group="Country: Israel;Type: Education;Language: Arabic;Language: Hebrew",Kan Educational (720p)
-http://stream.mcquack.net/378/index.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Education" tvg-group="Country: Israel;Type: Education;Language: Arabic;Language: Hebrew",Kan Educational
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Legislative" tvg-group="Country: Israel;Type: Legislative;Language: Arabic;Language: Hebrew",Knesset Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: News" tvg-group="Country: Israel;Type: News;Language: Arabic;Language: Hebrew",Makan 33 (1080p)
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Music" tvg-group="Country: Israel;Type: Music;Language: Arabic;Language: Hebrew",Music IL (720p)
@@ -61,7 +63,5 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/p
 https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index_2.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: General" tvg-group="Country: Israel;Type: General;Language: Arabic;Language: Hebrew",Viva Istanbul (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: General" tvg-group="Country: Israel;Type: General;Language: Arabic;Language: Hebrew",Viva Premium (1080p)
-http://stream.mcquack.net/43/index.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Series" tvg-group="Country: Israel;Type: Series;Language: Arabic;Language: Hebrew",Viva Telenovelas (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8

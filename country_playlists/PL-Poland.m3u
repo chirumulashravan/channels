@@ -7,6 +7,8 @@ https://stream.4fun.tv:8889/hls/4fk.m3u8
 https://stream.4fun.tv:8888/hls/4f.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Entertainment" tvg-group="Country: Poland;Type: Entertainment;Language: Polish",American Crime Channel (720p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883104
+#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Entertainment" tvg-group="Country: Poland;Type: Entertainment;Language: Polish",ATM Rozrywka (1080p)
+https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Movies" tvg-group="Country: Poland;Type: Movies;Language: Polish",AXN Poland (1080p)
 http://92.114.85.87:8015/play/a00f/index.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: General" tvg-group="Country: Poland;Type: General;Language: Polish",Belsat TV (576i)
@@ -223,14 +225,6 @@ https://stream.twoja.tv/ttv_hls/live.m3u8
 https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",Viasat True Crime
 http://92.114.85.87:8010/play/a00a/index.m3u8
-#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",VOD 205 (576p)
-http://91.228.35.249:8001/1:0:1:3F:1964:13E:820000:0:0:0
-#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",VOD 206 (576p)
-http://91.228.35.249:8001/1:0:1:40:1964:13E:820000:0:0:0
-#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",VOD 207 (576p)
-http://91.228.35.249:8001/1:0:1:41:1964:13E:820000:0:0:0
-#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",VOD 208 (576p)
-http://91.228.35.249:8001/1:0:1:42:1964:13E:820000:0:0:0
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Music" tvg-group="Country: Poland;Type: Music;Language: Polish",VOX Music TV (1080p)
 http://92.114.85.87:8016/play/a00a/index.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",W Polsce PL (720p)

@@ -7,8 +7,6 @@ https://4kuhls.persiana.live/hls/stream.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Entertainment" tvg-group="Country: France;Type: Entertainment;Language: French",13eme Rue (1080p)
 http://92.5.166.217:3000/direct/1295685361
-#EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: General" tvg-group="Country: France;Type: General;Language: French",20 Minutes TV (1080p)
-https://live-20minutestv.digiteka.com/1961167769/index.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Entertainment" tvg-group="Country: France;Type: Entertainment;Language: French",AB1 (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: News" tvg-group="Country: France;Type: News;Language: French",Africa 24 (1080p)
@@ -143,8 +141,6 @@ http://176.65.153.78:8201/play/a070/index.m3u8
 http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Music" tvg-group="Country: France;Type: Music;Language: French",Melody (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Music" tvg-group="Country: France;Type: Music;Language: French",Mezzo Live (1080p)
-http://stream.mcquack.net/276/index.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Lifestyle" tvg-group="Country: France;Type: Lifestyle;Language: French",Monte Carlo Digital Television (1080p)
 https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: General" tvg-group="Country: France;Type: General;Language: French",Moselle TV (720p) [Not 24/7]
@@ -191,8 +187,6 @@ https://euhls.persiana.live/hls/stream.m3u8
 https://twohls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Series" tvg-group="Country: France;Type: Series;Language: French",Persiana Series
 https://onehls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Kids" tvg-group="Country: France;Type: Kids;Language: French",Persiana Teen
-https://kphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Documentary" tvg-group="Country: France;Type: Documentary;Language: French",Persiana Travel
 https://ptravelhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Entertainment" tvg-group="Country: France;Type: Entertainment;Language: French",Persiana Turkiye

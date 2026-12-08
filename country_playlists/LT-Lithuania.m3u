@@ -10,8 +10,10 @@ https://stream-live.lrt.lt/lituanica/master.m3u8
 #EXTINF:-1 tvg-country="LT" tvg-language="lit" group-title="Type: Music" tvg-group="Country: Lithuania;Type: Music;Language: Lithuanian",LRT Opus (1080p)
 https://stream-live.lrt.lt/opus/master.m3u8
 #EXTINF:-1 tvg-country="LT" tvg-language="lit" group-title="Type: Culture" tvg-group="Country: Lithuania;Type: Culture;Type: Sports;Language: Lithuanian",LRT Plius (1080p)
-http://stream.mcquack.net/353/index.m3u8
+https://stream-live.lrt.lt/plius/master.m3u8
 #EXTINF:-1 tvg-country="LT" tvg-language="lit" group-title="Type: News" tvg-group="Country: Lithuania;Type: News;Language: Lithuanian",LRT Radijas (1080p)
 https://stream-live.lrt.lt/radijas/master.m3u8
+#EXTINF:-1 tvg-country="LT" tvg-language="lit" group-title="Type: General" tvg-group="Country: Lithuania;Type: General;Language: Lithuanian",LRT TV (1080p)
+https://stream-syncwords.lrt.lt/out/v1/channel-group-lrt-portal-prod-01/channel-lrt-portal-prod-01/endpoint-lrt-portal-prod-01/index.m3u8
 #EXTINF:-1 tvg-country="LT" tvg-language="lit" group-title="Type: Music" tvg-group="Country: Lithuania;Type: Music;Language: Lithuanian",Power Hit Radio (576p)
 https://cdnlb.tvplayhome.lt/live/eds/PWR_LTU_Live/GO3_LIVE_HLS/PWR_LTU_Live.m3u8

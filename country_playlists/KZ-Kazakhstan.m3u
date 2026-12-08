@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: News" tvg-group="Country: Kazakhstan;Type: News;Language: Kazakh;Language: Russian",24KZ (576p)
 https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",31 Kanal (576p)
-http://stream.mcquack.net/388/index.m3u8
+https://fs.uplink.kz/31kanal/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: Culture" tvg-group="Country: Kazakhstan;Type: Culture;Language: Kazakh;Language: Russian",Abai TV (720p)
 https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Country: Kazakhstan" tvg-group="Country: Kazakhstan;Language: Kazakh;Language: Russian",Alau TV (576p)
@@ -14,7 +14,7 @@ https://stream.kaztrk.kz/regional/oraltv/index.m3u8
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",Aqtobe (576p)
 https://stream.kaztrk.kz/regional/aktobetv/index.m3u8
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",Astana TV (576p)
-http://stream.mcquack.net/28/index.m3u8
+https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: Business" tvg-group="Country: Kazakhstan;Type: Business;Language: Kazakh;Language: Russian",Atameken Business (576p)
 https://fs.uplink.kz/atameken/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",Atyray (720p)
@@ -38,7 +38,7 @@ https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",Kokshe (720p) [Not 24/7]
 https://stream.kaztrk.kz/regional/kokshetautv/index.m3u8
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",KTK (576p)
-http://stream.mcquack.net/26/index.m3u8
+https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",Mangystay (540p) [Not 24/7]
 https://stream.kaztrk.kz/regional/mangystautv/index.m3u8
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: Movies" tvg-group="Country: Kazakhstan;Type: Movies;Language: Kazakh;Language: Russian",Mirovoe kino (1080p)
@@ -50,13 +50,13 @@ https://stream8.cinerama.uz/1500/playlist.m3u8
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",Novoe televidenie (720p)
 https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",NTK (576p)
-http://stream.mcquack.net/389/index.m3u8
+https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",Ontustik (360p)
 https://stream.kaztrk.kz/regional/shymkenttv/index.m3u8
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: General" tvg-group="Country: Kazakhstan;Type: General;Language: Kazakh;Language: Russian",Qazaqstan International (1080p)
 https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: Sports" tvg-group="Country: Kazakhstan;Type: Sports;Language: Kazakh;Language: Russian",QazSport (1080p)
-http://stream.mcquack.net/72/index.m3u8
+#EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: Sports" tvg-group="Country: Kazakhstan;Type: Sports;Language: Kazakh;Language: Russian",QazSport (480p)
+https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Type: Entertainment" tvg-group="Country: Kazakhstan;Type: Entertainment;Language: Kazakh;Language: Russian",Qonaev Media
 https://s.qonaevtv.kz/live/qonaev/playlist.m3u8
 #EXTINF:-1 tvg-country="KZ" tvg-language="kaz,rus" group-title="Country: Kazakhstan" tvg-group="Country: Kazakhstan;Language: Kazakh;Language: Russian",Qostanai (576p) [Not 24/7]
