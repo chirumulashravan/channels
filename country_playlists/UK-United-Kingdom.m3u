@@ -95,6 +95,8 @@ https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8
 http://193.33.39.108:9007/play/a00l
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Cartoonito CEE
 http://193.33.39.108:9019/play/a00t
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Music" tvg-group="Country: United Kingdom;Type: Music;Type: Entertainment;Language: English",Celeb TV UK (1080p)
+https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Music" tvg-group="Country: United Kingdom;Type: Music;Language: English",Clubland TV (576i)
 http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Business" tvg-group="Country: United Kingdom;Type: Business;Language: English",CNBC Europe (720p)

@@ -5,6 +5,8 @@ https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
 https://stream.sen-gt.com/A2iNaija/myStream/playlist.m3u8
 #EXTINF:-1 tvg-country="SN" tvg-language="fra" group-title="Type: Religious" tvg-group="Country: Senegal;Type: Religious;Language: French",A2i Religion (720p) [Not 24/7]
 https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8
+#EXTINF:-1 tvg-country="SN" tvg-language="fra" group-title="Type: Religious" tvg-group="Country: Senegal;Type: Religious;Language: French",Ahlou Sunnah TV
+https://tv.sunnahmediagroupe.com/index.m3u8
 #EXTINF:-1 tvg-country="SN" tvg-language="fra" group-title="Type: Culture" tvg-group="Country: Senegal;Type: Culture;Language: French",Amani TV (1080p) [Not 24/7]
 https://goccn.cloud/hls/amanitv/index.m3u8
 #EXTINF:-1 tvg-country="SN" tvg-language="fra" group-title="Type: Religious" tvg-group="Country: Senegal;Type: Religious;Language: French",Chabiba TV (360p) [Not 24/7]

@@ -77,6 +77,8 @@ https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
 https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="KR" tvg-language="kor" group-title="Type: Shop" tvg-group="Country: South Korea;Type: Shop;Language: Korean",K Shopping (1080p)
 https://fhs8036.bd-61.ktcdn.co.kr/klive/smil:klive.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="KR" tvg-language="kor" group-title="Type: General" tvg-group="Country: South Korea;Type: General;Language: Korean",KBS World (576p)
+http://31.148.48.15/KBS_World/index.m3u8
 #EXTINF:-1 tvg-country="KR" tvg-language="kor" group-title="Type: Shop" tvg-group="Country: South Korea;Type: Shop;Language: Korean",Lotte Home Shopping (720p)
 https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
 #EXTINF:-1 tvg-country="KR" tvg-language="kor" group-title="Type: Shop" tvg-group="Country: South Korea;Type: Shop;Language: Korean",Lotte OneTV (720p)
@@ -105,5 +107,7 @@ https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720
 https://live.shoppingntmall.com/live/10011.m3u8
 #EXTINF:-1 tvg-country="KR" tvg-language="kor" group-title="Type: Shop" tvg-group="Country: South Korea;Type: Shop;Language: Korean",W Shopping (720p)
 https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
+#EXTINF:-1 tvg-country="KR" tvg-language="kor" group-title="Country: South Korea" tvg-group="Country: South Korea;Language: Korean",WBC TV (1080p)
+https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8
 #EXTINF:-1 tvg-country="KR" tvg-language="kor" group-title="Type: General" tvg-group="Country: South Korea;Type: General;Language: Korean",YTN (720p)
 http://202.60.106.14:8080/214/playlist.m3u8
