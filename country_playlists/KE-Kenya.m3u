@@ -31,6 +31,8 @@ https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8
 https://goliveafrica.media:9998/live/646c92d07b16c/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: General" tvg-group="Country: Kenya;Type: General;Language: English;Language: Swahili",K24 (1080p)
 https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8
+#EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: General" tvg-group="Country: Kenya;Type: General;Language: English;Language: Swahili",Kameme TV (1080p)
+https://kamemetv.co.ke/hls/ktv.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: General" tvg-group="Country: Kenya;Type: General;Language: English;Language: Swahili",Kass TV (720p) [Not 24/7]
 https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: News" tvg-group="Country: Kenya;Type: News;Language: English;Language: Swahili",Lolwe TV (576p) [Not 24/7]
