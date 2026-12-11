@@ -17,7 +17,7 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/play
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Country: Israel" tvg-group="Country: Israel;Language: Arabic;Language: Hebrew",Economy Channel (1080p)
 https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Country: Israel" tvg-group="Country: Israel;Language: Arabic;Language: Hebrew",Foody (1080p)
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Cooking" tvg-group="Country: Israel;Type: Cooking;Language: Arabic;Language: Hebrew",Foody (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: General" tvg-group="Country: Israel;Type: General;Language: Arabic;Language: Hebrew",Hala TV (1080p) [Not 24/7]
 https://stream.panet.com/edge/halaTV/playlist.m3u8

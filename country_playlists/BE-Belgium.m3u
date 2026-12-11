@@ -25,8 +25,6 @@ https://dpp-streamlive-plain.medialaancdn.be/joe_kijklive/plain/hls_hd.m3u8
 https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: Music" tvg-group="Country: Belgium;Type: Music;Language: German;Language: French;Language: Dutch",Klara (720p)
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
-#EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: Entertainment" tvg-group="Country: Belgium;Type: Entertainment;Language: German;Language: French;Language: Dutch",La Une (1080p)
-http://41.205.93.154/LA-UNE/index.m3u8
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: General" tvg-group="Country: Belgium;Type: General;Language: German;Language: French;Language: Dutch",Matele (1080p) [Not 24/7]
 https://live.matele.be/hls/live.m3u8
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: Music" tvg-group="Country: Belgium;Type: Music;Language: German;Language: French;Language: Dutch",MNM (720p)
@@ -35,16 +33,12 @@ https://live-radio-cf-vrt.akamaized.net/groupa/live/bac277a1-306d-44a0-8e2e-e5b9
 http://93.92.17.139:9981/stream/channelid/788918401?profile=pass
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: General" tvg-group="Country: Belgium;Type: General;Language: German;Language: French;Language: Dutch",Notele (576p) [Not 24/7]
 https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
-#EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Country: Belgium" tvg-group="Country: Belgium;Language: German;Language: French;Language: Dutch",Play Crime (1080p)
-https://playmedia-playcrime-goplay-dash.amagi.tv/master.mpd
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: General" tvg-group="Country: Belgium;Type: General;Language: German;Language: French;Language: Dutch",QU4TRE Liege Media (1080p)
 https://tvlocales-live.freecaster.com/rtc/95d2f6ec-22f7-4027-b23d-d5372116b2ad/95d2f6ec-22f7-4027-b23d-d5372116b2ad.isml/master.m3u8
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: General" tvg-group="Country: Belgium;Type: General;Language: German;Language: French;Language: Dutch",Radio 2 (720p)
 https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: Music" tvg-group="Country: Belgium;Type: Music;Language: German;Language: French;Language: Dutch",Radio Contact (1080p)
 https://contact-live-hls.akamaized.net/hls/live/2038650/CONTACT-Live-HLS/master.m3u8
-#EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Country: Belgium" tvg-group="Country: Belgium;Language: German;Language: French;Language: Dutch",RTL-TVI (1080p) [Not 24/7]
-https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: News" tvg-group="Country: Belgium;Type: News;Language: German;Language: French;Language: Dutch",Sterk TV (1080p)
 https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
 #EXTINF:-1 tvg-country="BE" tvg-language="deu,fra,nld" group-title="Type: Music" tvg-group="Country: Belgium;Type: Music;Language: German;Language: French;Language: Dutch",StuBru (1080p)

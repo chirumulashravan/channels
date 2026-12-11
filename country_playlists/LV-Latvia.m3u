@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-country="LV" tvg-language="lav" group-title="Type: Movies" tvg-group="Country: Latvia;Type: Movies;Language: Latvian",4Y
+https://allinonereborn2.online/xc/index.php?id=293545
 #EXTINF:-1 tvg-country="LV" tvg-language="lav" group-title="Type: General" tvg-group="Country: Latvia;Type: General;Language: Latvian",LTV1 (1080p)
 https://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv1_pasaule/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="LV" tvg-language="lav" group-title="Type: Entertainment" tvg-group="Country: Latvia;Type: Entertainment;Language: Latvian",LTV7 (1080p)
