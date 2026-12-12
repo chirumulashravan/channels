@@ -109,8 +109,6 @@ https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
 http://live.greektv.ca/hls1/greektv.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Music" tvg-group="Country: Canada;Type: Music;Language: English;Language: French",Movie Music by Stingray (1080p)
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Documentary" tvg-group="Country: Canada;Type: Documentary;Language: English;Language: French",NatureTime (1080p)
-https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Legislative" tvg-group="Country: Canada;Type: Legislative;Language: English;Language: French",Ontario Parliamentary Network (720p)
 https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Culture" tvg-group="Country: Canada;Type: Culture;Type: Music;Language: English;Language: French",Pamir TV (1080p) [Not 24/7]
