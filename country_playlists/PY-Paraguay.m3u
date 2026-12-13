@@ -29,22 +29,16 @@ https://guapa-live.argosworkspace.com/guapa/index.m3u8
 https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Paraguay;Type: Music;Language: Guarani;Language: Spanish",Dismar Radio TV (720p)
 https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8
-#EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Education" tvg-group="Country: Paraguay;Type: Education;Language: Guarani;Language: Spanish",Educanal (1080p)
-http://190.128.214.97:64333/play/a011/index.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Paraguay;Type: Music;Language: Guarani;Language: Spanish",Farra Play (576p)
 https://stream.farra.com.py/live/farra_low.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Country: Paraguay" tvg-group="Country: Paraguay;Language: Guarani;Language: Spanish",Invasiva TV (720p)
 https://tv-omega-nine.vercel.app/hls/live.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Paraguay;Type: Music;Language: Guarani;Language: Spanish",Los Angeles TV Radio
 https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8
-#EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Paraguay;Type: General;Language: Guarani;Language: Spanish",Monumental TV (1080p)
-http://190.128.214.97:64333/play/a046/index.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Paraguay;Type: Music;Language: Guarani;Language: Spanish",Nande Portetepe TV
 https://video.hostingcaaguazu.com:19360/nandeportetepe/nandeportetepe.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Religious" tvg-group="Country: Paraguay;Type: Religious;Language: Guarani;Language: Spanish",Nandejara Ne'e TV (1080p)
 https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion
-#EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: News" tvg-group="Country: Paraguay;Type: News;Language: Guarani;Language: Spanish",Nanduti (1080p)
-http://190.128.214.97:64333/play/a02d/index.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Movies" tvg-group="Country: Paraguay;Type: Movies;Type: Music;Language: Guarani;Language: Spanish",Next HD (480p)
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Paraguay;Type: General;Language: Guarani;Language: Spanish",Occidental TV
@@ -57,8 +51,8 @@ https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
 http://45.170.130.224:8000/play/a032/index.m3u8?hls
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Entertainment" tvg-group="Country: Paraguay;Type: Entertainment;Language: Guarani;Language: Spanish",Popu TV (1080p)
 http://190.108.83.69:8000/play/a070/index.m3u8
-#EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Outdoor" tvg-group="Country: Paraguay;Type: Outdoor;Language: Guarani;Language: Spanish",Productiva TV (1080p)
-http://190.128.214.97:64333/play/a04i/index.m3u8
+#EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Outdoor" tvg-group="Country: Paraguay;Type: Outdoor;Language: Guarani;Language: Spanish",Productiva TV (720p)
+https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Paraguay;Type: Music;Language: Guarani;Language: Spanish",Radio Colmenar 92.5 FM
 https://tvdatta.com:3041/live/colmenarlive.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Paraguay;Type: General;Language: Guarani;Language: Spanish",Radio Guaira TV
@@ -74,7 +68,7 @@ https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Paraguay;Type: General;Language: Guarani;Language: Spanish",Red Interior TV
 https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Paraguay;Type: General;Language: Guarani;Language: Spanish",Regional TV Yaguaron (1080p)
-http://190.128.214.97:64333/play/a05o/index.m3u8
+https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Paraguay;Type: General;Language: Guarani;Language: Spanish",Republica TV (720p)
 https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Paraguay;Type: General;Language: Guarani;Language: Spanish",SNT (720p)
@@ -85,8 +79,8 @@ https://live.enhdtv.com:8081/8060/index.m3u8
 http://45.170.130.224:8000/play/a036/index.m3u8?hls
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Paraguay;Type: Music;Language: Guarani;Language: Spanish",Tropicalia 93.9 FM
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8
-#EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Paraguay;Type: General;Language: Guarani;Language: Spanish",TV Aire (1080p)
-http://190.128.214.97:64333/play/a05y/index.m3u8
+#EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Paraguay;Type: General;Language: Guarani;Language: Spanish",TV Aire
+https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Paraguay;Type: General;Language: Guarani;Language: Spanish",TV Canindeyu (1080p)
 https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="grn,spa" group-title="Type: News" tvg-group="Country: Paraguay;Type: News;Language: Guarani;Language: Spanish",Unicanal

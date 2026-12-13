@@ -25,6 +25,8 @@ http://149.100.11.252:8000/play/a056/index.m3u8
 https://cnbc-live.akamaized.net/cnbc/master.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: General" tvg-group="Country: United Arab Emirates;Type: General;Language: Arabic",Dubai TV International (1080p)
 http://185.9.2.18/chid_139/index.m3u8
+#EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Cooking" tvg-group="Country: United Arab Emirates;Type: Cooking;Language: Arabic",Fatafeat (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Entertainment" tvg-group="Country: United Arab Emirates;Type: Entertainment;Language: Arabic",Fujairah TV (720p)
 https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Movies" tvg-group="Country: United Arab Emirates;Type: Movies;Language: Arabic",MBC Bollywood (1080p)

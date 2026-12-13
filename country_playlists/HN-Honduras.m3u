@@ -11,8 +11,8 @@ https://novacasthd.com/hls/azatvhn/index.m3u8
 https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: News" tvg-group="Country: Honduras;Type: News;Language: Spanish",Buendia TV (1080p)
 https://novacasthd.com/hls/buendiamundo/index.m3u8
-#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Canal 5 El Lider (720p)
-http://186.33.26.18:8000/play/a0s4/index.m3u8
+#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Canal 5 El Lider (720p) [Not 24/7]
+https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Canal 7 Talanga Vision (720p)
 https://amixtv.com:8081/talangavision/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Canal 32 STO (720p) [Not 24/7]

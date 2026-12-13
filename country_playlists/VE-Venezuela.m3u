@@ -67,6 +67,8 @@ https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8
 http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8
 #EXTINF:-1 tvg-country="VE" tvg-language="spa" group-title="Type: General" tvg-group="Country: Venezuela;Type: General;Language: Spanish",Onza TV (1080p)
 https://streaming.hostpannel.lat/hls/video_156/index.m3u8
+#EXTINF:-1 tvg-country="VE" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Venezuela;Type: Music;Language: Spanish",Optiradio FM (480i) [Not 24/7]
+https://cdn.kift.live/live/optiradiotv/index.m3u8
 #EXTINF:-1 tvg-country="VE" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Venezuela;Type: Music;Language: Spanish",Oxigeno TV (360p) [Not 24/7]
 https://vcp.myplaytv.com/oxigenotv/oxigenotv/playlist.m3u8
 #EXTINF:-1 tvg-country="VE" tvg-language="spa" group-title="Type: Lifestyle" tvg-group="Country: Venezuela;Type: Lifestyle;Language: Spanish",Plous TV (1080p)

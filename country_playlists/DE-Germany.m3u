@@ -205,6 +205,8 @@ https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
 https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: General" tvg-group="Country: Germany;Type: General;Language: German",noa4 Norderstedt (1080p)
 https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
+#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: General" tvg-group="Country: Germany;Type: General;Language: German",NordTV24 (1080p)
+https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Education" tvg-group="Country: Germany;Type: Education;Language: German",NRWision (1080p)
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: General" tvg-group="Country: Germany;Type: General;Language: German",Oberpfalz TV (1080p)

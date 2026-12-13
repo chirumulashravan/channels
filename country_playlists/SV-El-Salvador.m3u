@@ -33,10 +33,10 @@ http://45.167.1.138:8000/play/a02b
 https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: General" tvg-group="Country: El Salvador;Type: General;Language: Spanish",Morazan TV (720p)
 http://45.167.2.138:8000/play/a0o4/index.m3u8
+#EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: El Salvador;Type: Entertainment;Type: Animation;Type: General;Type: Series;Language: Spanish",Quantum (1080p)
+https://cdn.kift.live/live/quantumtvla/index.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: General" tvg-group="Country: El Salvador;Type: General;Language: Spanish",RTV Canal 57 (720p)
 https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
-#EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: General" tvg-group="Country: El Salvador;Type: General;Language: Spanish",SV+ (720p)
-http://186.33.26.18:8000/play/a0qx/index.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: Animation" tvg-group="Country: El Salvador;Type: Animation;Type: Series;Type: Entertainment;Language: Spanish",TL+ (1080p)
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: Animation" tvg-group="Country: El Salvador;Type: Animation;Type: Entertainment;Type: Family;Type: Series;Type: General;Language: Spanish",TL+ Santa Ana (720p) [Not 24/7]

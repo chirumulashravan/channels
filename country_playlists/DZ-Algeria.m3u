@@ -1,8 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-country="DZ" tvg-language="ara" group-title="Type: Kids" tvg-group="Country: Algeria;Type: Kids;Language: Arabic",4Kids TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-country="DZ" tvg-language="ara" group-title="Type: News" tvg-group="Country: Algeria;Type: News;Language: Arabic",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
 #EXTINF:-1 tvg-country="DZ" tvg-language="ara" group-title="Type: Kids" tvg-group="Country: Algeria;Type: Kids;Language: Arabic",Amou Yazid TV (576p)
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-country="DZ" tvg-language="ara" group-title="Type: General" tvg-group="Country: Algeria;Type: General;Language: Arabic",Bahia TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 #EXTINF:-1 tvg-country="DZ" tvg-language="ara" group-title="Type: News" tvg-group="Country: Algeria;Type: News;Language: Arabic",Echorouk News (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 tvg-country="DZ" tvg-language="ara" group-title="Type: General" tvg-group="Country: Algeria;Type: General;Language: Arabic",Echorouk TV (1080p)

@@ -565,6 +565,8 @@ https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
 https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Entertainment" tvg-group="Country: Russia;Type: Entertainment;Language: Russian",Smotrim 100% Prazdnik (1080p)
 https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",Smotrim 100% Serial (1080p)
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Entertainment" tvg-group="Country: Russia;Type: Entertainment;Language: Russian",Smotrim 100% Talk-show (1080p)
 https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Series" tvg-group="Country: Russia;Type: Series;Language: Russian",Smotrim Chestnyy Detektiv (1080p)

@@ -89,6 +89,8 @@ https://hls.xtvmedia.pp.ua:8443/hls/trk1tv.m3u8
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: General" tvg-group="Country: Ukraine;Type: General;Language: Ukrainian",Pervyy gorodskoy. Odessa (576p)
 http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
+#EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Kids" tvg-group="Country: Ukraine;Type: Kids;Language: Ukrainian",PLUSPLUS
+http://194.213.121.1:4321/udp/228.0.3.61:1234
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Movies" tvg-group="Country: Ukraine;Type: Movies;Language: Ukrainian",Prokino (360p)
 http://dtv.vol.net.ua/ProKino/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Legislative" tvg-group="Country: Ukraine;Type: Legislative;Language: Ukrainian",Rada TV (720p)
