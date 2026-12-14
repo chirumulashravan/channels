@@ -253,6 +253,8 @@ https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Rai Storia (1080p)
 http://team-tv.co:81/raistoria/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Kids" tvg-group="Country: Italy;Type: Kids;Language: Italian",Rai Yoyo (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",RDS Social TV (720p)
 https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Real Time (1080p)

@@ -35,8 +35,16 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a2
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Entertainment" tvg-group="Country: United Arab Emirates;Type: Entertainment;Language: Arabic",MBC Persia (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
+#EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Country: United Arab Emirates" tvg-group="Country: United Arab Emirates;Language: Arabic",MBC+ Power (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+#EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Entertainment" tvg-group="Country: United Arab Emirates;Type: Entertainment;Language: Arabic",MBC+ Variety (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+#EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Kids" tvg-group="Country: United Arab Emirates;Type: Kids;Language: Arabic",Nick Jr. Arabia (1080p)
+http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Kids" tvg-group="Country: United Arab Emirates;Type: Kids;Language: Arabic",Nickelodeon Arabia (1080i)
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Kids" tvg-group="Country: United Arab Emirates;Type: Kids;Language: Arabic",Nicktoons Arabia (1080i)
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Entertainment" tvg-group="Country: United Arab Emirates;Type: Entertainment;Language: Arabic",NTV UAE HD (720p)
 https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Movies" tvg-group="Country: United Arab Emirates;Type: Movies;Language: Arabic",OSN Movies Action (1080p)
