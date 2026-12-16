@@ -101,6 +101,8 @@ http://170.84.165.204/CANAL_21_HD/index.m3u8
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Religious" tvg-group="Country: Brazil;Type: Religious;Language: Portuguese",Despertar TV (720p)
 https://br.conectmy.com.br/DespertarTV/index.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Country: Brazil" tvg-group="Country: Brazil;Language: Portuguese",Discovery Theater (720p)
+https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Kids" tvg-group="Country: Brazil;Type: Kids;Language: Portuguese",DumDum (720p)
 http://186.219.52.187/zoomoo/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Entertainment" tvg-group="Country: Brazil;Type: Entertainment;Language: Portuguese",Elemental Channel (1080p)
@@ -131,6 +133,10 @@ https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Religious" tvg-group="Country: Brazil;Type: Religious;Language: Portuguese",Gospel Movie TV (360p)
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Movies" tvg-group="Country: Brazil;Type: Movies;Language: Portuguese",HBO Mundi (720p)
+https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Movies" tvg-group="Country: Brazil;Type: Movies;Language: Portuguese",HBO Pop (720p)
+https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: News" tvg-group="Country: Brazil;Type: News;Language: Portuguese",J3NEWS TV
 https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: News" tvg-group="Country: Brazil;Type: News;Language: Portuguese",Jovem Pan News (720p)
@@ -199,6 +205,8 @@ http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8
 http://186.219.52.187/seculo21/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: General" tvg-group="Country: Brazil;Type: General;Language: Portuguese",Rede SPTV (360p)
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: General" tvg-group="Country: Brazil;Type: General;Language: Portuguese",Rede TV! (720p)
+https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: General" tvg-group="Country: Brazil;Type: General;Language: Portuguese",Rede TV! Mais (720p)
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Religious" tvg-group="Country: Brazil;Type: Religious;Language: Portuguese",Rede Vida (720p)
@@ -251,8 +259,6 @@ http://45.177.114.115/TERRAVIVA/index.m3u8
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: News" tvg-group="Country: Brazil;Type: News;Language: Portuguese",Times Brasil (720p)
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
-#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Kids" tvg-group="Country: Brazil;Type: Kids;Language: Portuguese",Tooncast Brasil (480p)
-https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Travel" tvg-group="Country: Brazil;Type: Travel;Language: Portuguese",Travel Box Brazil (720p)
 http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: General" tvg-group="Country: Brazil;Type: General;Language: Portuguese",TV 3 Curitiba (720p)
@@ -317,6 +323,8 @@ http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/
 https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: General" tvg-group="Country: Brazil;Type: General;Language: Portuguese",TV Encontro das Aguas
 https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Country: Brazil" tvg-group="Country: Brazil;Language: Portuguese",TV Escola (720p)
+https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Religious" tvg-group="Country: Brazil;Type: Religious;Language: Portuguese",TV Evangelizar (720p)
 http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Country: Brazil" tvg-group="Country: Brazil;Language: Portuguese",TV Fronteira (480i)
@@ -445,6 +453,10 @@ https://umatv.nuvemplay.live/hls/stream.m3u8
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Education" tvg-group="Country: Brazil;Type: Education;Language: Portuguese",UniTV Porto Alegre (480p)
 http://unitvaovivo.ufrgs.br:8080/live.ogg
+#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Documentary" tvg-group="Country: Brazil;Type: Documentary;Language: Portuguese",Urban Docs (720p)
+https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Kids" tvg-group="Country: Brazil;Type: Kids;Language: Portuguese",Urban Kids (720p)
+https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: News" tvg-group="Country: Brazil;Type: News;Language: Portuguese",VEJA+ TV (1080p)
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Entertainment" tvg-group="Country: Brazil;Type: Entertainment;Language: Portuguese",VRT Channel (720p)
