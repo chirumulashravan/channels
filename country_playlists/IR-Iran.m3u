@@ -53,8 +53,6 @@ https://cafetradehls.wns.live/hls/stream.m3u8
 https://ronhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Type: General" tvg-group="Country: Iran;Type: General;Language: Persian",Dena TV (576p)
 https://ncdn.telewebion.ir/dena/live/playlist.m3u8
-#EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Type: Movies" tvg-group="Country: Iran;Type: Movies;Language: Persian",Ekran Movies
-https://ca-rt.onetv.app/EkranMovies/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Type: Documentary" tvg-group="Country: Iran;Type: Documentary;Language: Persian",EPlanet TV
 https://eplhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Type: General" tvg-group="Country: Iran;Type: General;Language: Persian",Eshragh Network (1080p)
@@ -175,8 +173,6 @@ https://slonehls.wns.live/hls/stream.m3u8
 https://sltwohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Type: News" tvg-group="Country: Iran;Type: News;Language: Persian",SNN TV [Not 24/7]
 https://live2.snn.ir/hls/snn2_hd720/index.m3u8
-#EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Type: Movies" tvg-group="Country: Iran;Type: Movies;Language: Persian",T2 Movies
-https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Type: Music" tvg-group="Country: Iran;Type: Music;Language: Persian",T2 TV
 https://t2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Type: General" tvg-group="Country: Iran;Type: General;Language: Persian",Tabarestan TV (576p)
