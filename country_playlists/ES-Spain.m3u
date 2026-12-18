@@ -49,12 +49,16 @@ http://138.59.177.78:9999/play/a08q/index.m3u8
 https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: News" tvg-group="Country: Spain;Type: News;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Atlantico Television (1080p)
 https://live.atlanticotelevision.com/hls/hi/index.m3u8
+#EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: Movies" tvg-group="Country: Spain;Type: Movies;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Atrescine (1080i)
+http://138.59.177.78:9999/play/a0fv/index.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: Series" tvg-group="Country: Spain;Type: Series;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Atreseries Internacional (1080i)
 http://45.5.117.57:8999/play/a0gk/index.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: General" tvg-group="Country: Spain;Type: General;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Bailen TV (720p) [Not 24/7]
 http://cpd.bailen.tv:8080/Playlist_CANAL_24H/playlist.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: General" tvg-group="Country: Spain;Type: General;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Beteve (1080p)
 https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
+#EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: Sports" tvg-group="Country: Spain;Type: Sports;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Betis TV (1080p)
+https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: Movies" tvg-group="Country: Spain;Type: Movies;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Bom Cine (576p)
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: General" tvg-group="Country: Spain;Type: General;Type: Public;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Bon Dia TV (1080p)
@@ -235,6 +239,8 @@ https://stream.maestrat.tv/hls/stream.m3u8
 https://streaming004.gestec-video.com/hls/MIJAS.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: News" tvg-group="Country: Spain;Type: News;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Mirame TV (1080p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1
+#EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: Entertainment" tvg-group="Country: Spain;Type: Entertainment;Type: General;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",MIXIA TV (720p)
+https://51-170-59-73.sslip.io/tv/mixiatv.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: Music" tvg-group="Country: Spain;Type: Music;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Molahits TV (720p)
 https://ventdelnord.tv:8080/mola/directe.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: Music" tvg-group="Country: Spain;Type: Music;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Music TV Granada (1080p) [Not 24/7]

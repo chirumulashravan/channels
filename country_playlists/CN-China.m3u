@@ -13,8 +13,8 @@ http://ivi.bupt.edu.cn/hls/btv1.m3u8
 http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Country: China" tvg-group="Country: China;Language: Chinese",Bread TV (720p)
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
-#EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Kids" tvg-group="Country: China;Type: Kids;Language: Chinese",BRTV Kaku Childrens Channel
-http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
+#EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Kids" tvg-group="Country: China;Type: Kids;Language: Chinese",BRTV Kaku Childrens Channel (1080p)
+http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Entertainment" tvg-group="Country: China;Type: Entertainment;Language: Chinese",CCTV-3 (720p)
 http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: General" tvg-group="Country: China;Type: General;Language: Chinese",CCTV-4 America (576p)

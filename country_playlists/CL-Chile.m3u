@@ -1,16 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Culture" tvg-group="Country: Chile;Type: Culture;Language: Spanish",13C (1080p)
 https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
-#EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Chile;Type: Entertainment;Language: Spanish",13E (720p)
-https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Chile;Type: Music;Language: Spanish",13 Festival (1080p)
 https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Comedy" tvg-group="Country: Chile;Type: Comedy;Language: Spanish",13 Humor (1080p)
 https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Kids" tvg-group="Country: Chile;Type: Kids;Language: Spanish",13 Kids (1080p)
 https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
-#EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Lifestyle" tvg-group="Country: Chile;Type: Lifestyle;Language: Spanish",13P (720p)
-https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Chile;Type: Entertainment;Language: Spanish",13 Realities (1080p)
 https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Series" tvg-group="Country: Chile;Type: Series;Language: Spanish",13T (720p)

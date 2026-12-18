@@ -285,10 +285,10 @@ https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playli
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1,Antena 3 CNN HD (1080i)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8
-#EXTINF:-1,Antena 7 HD (1080p) [Not 24/7]
-https://hls.tvabierta.net/hls/007.m3u8
-#EXTINF:-1,Antena 21 HD (720p) [Not 24/7]
-https://hls.tvabierta.net/hls/021.m3u8
+#EXTINF:-1,Antena 7 HD (1080p)
+https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8
+#EXTINF:-1,Antena 21 HD (1080p)
+https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
 #EXTINF:-1,Antena Stars HD (1080i)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8
 #EXTINF:-1,Antenna Tre (480p)
@@ -769,6 +769,8 @@ https://video2.getstreamhosting.com:19360/8216/8216.m3u8
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd
 #EXTINF:-1,CBBC HD
 https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd
+#EXTINF:-1,CBC (Egypt) (1080p)
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
 #EXTINF:-1,CBC Television CBAT-DT (720p)
 https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
 #EXTINF:-1,CBC Television CBCT-DT (720p)
@@ -1166,7 +1168,7 @@ http://45.166.93.156:9999/play/a0f3/index.m3u8
 #EXTINF:-1,Disney Channel Latin America North (576p)
 http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
 #EXTINF:-1,Disney Channel Latin America Panregional HD (1080p)
-http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
+http://138.59.227.20:8000/play/a06w/index.m3u8
 #EXTINF:-1,Disney Jr. (France) (1080p)
 http://151.80.18.177:86/Disney_Junior_HD/index.m3u8
 #EXTINF:-1,Disney Jr. Latin America North HD (1080p)
@@ -1501,6 +1503,8 @@ https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
 http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
 #EXTINF:-1,Food Network (Romania) HD (1080i)
 http://92.83.151.161:8808/play/a050/index.m3u8
+#EXTINF:-1,Food Network Latin America Brazil (720p)
+https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
 #EXTINF:-1,Fortuna TV (1080p)
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 #EXTINF:-1,FOX (1080p)
@@ -2317,6 +2321,8 @@ https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8
 http://antm.dynu.net:14285/rtp/232.84.3.144:9588
 #EXTINF:-1,Music Channel SD (576i)
 http://91.235.165.117:8001/play/a01u/index.m3u8
+#EXTINF:-1,MusicPlus TV
+http://88.212.7.14/live/music_plus/index.m3u8
 #EXTINF:-1,Muz-TV (576p)
 http://31.148.5.241/kanal_20/index.m3u8
 #EXTINF:-1,Muzhskoy HD (1080p)
@@ -2617,8 +2623,10 @@ https://core.live-apc.eu:5443/LiveApp/streams/backup.m3u8
 https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8
 #EXTINF:-1,Open TV HD (720p)
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
-#EXTINF:-1,Oplot TV SD (1080p)
-http://31.131.139.253:9002/oplot_hd/index.m3u8
+#EXTINF:-1,Oplot TV Khartsyzsk (1080p)
+http://31.131.141.195:8000/play/a006/index.m3u8
+#EXTINF:-1,Optiradio FM SD (480i) [Not 24/7]
+https://cdn.kift.live/live/optiradiotv/index.m3u8
 #EXTINF:-1,Orbita TV (360p) [Not 24/7]
 http://ftp.orbita.dn.ua/hls/orbita.m3u8
 #EXTINF:-1,ORF III HD (720p)
@@ -3019,8 +3027,6 @@ https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
 http://45.166.93.156:9999/play/a0ff/index.m3u8
 #EXTINF:-1,RMTV (288p)
 https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
-#EXTINF:-1,RNN DOS (720p) [Not 24/7]
-https://2-fss-2.streamhoster.com/pl_138/206532-6829912-1/playlist.m3u8
 #EXTINF:-1,Roar KCWX (720p) [Not 24/7]
 http://65.36.6.216:1935/live/kcwx.smil/playlist.m3u8
 #EXTINF:-1,Roar KOKI-TV (1080p)
@@ -3381,6 +3387,8 @@ https://mirtv.club/live/mirtv/index.m3u8
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 #EXTINF:-1,Super+ (360p)
 http://dtv.vol.net.ua/super_plus/index.m3u8
+#EXTINF:-1,SuperTennis (1080p)
+https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1,SUR TV (720p)
 https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8
 #EXTINF:-1,Suvarna News SD (576p)
@@ -3447,8 +3455,8 @@ https://videohd.live:19360/8016/8016.m3u8
 https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8
 #EXTINF:-1,TeleDom
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
-#EXTINF:-1,Telefuturo (Dominican Republic) (480p) [Not 24/7]
-https://hls.tvabierta.net/hls/023.m3u8
+#EXTINF:-1,Telefuturo (1080p)
+http://158.172.217.18:8000/play/a0ns/index.m3u8
 #EXTINF:-1,Telemadrid HD (1080p)
 https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
 #EXTINF:-1,Telemar (720p)
@@ -3481,8 +3489,6 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 #EXTINF:-1,Teletoon+ HD (1080i)
 http://92.114.85.87:8009/play/a006/index.m3u8
-#EXTINF:-1,Teleuniverso (720p) [Not 24/7]
-https://hls.tvabierta.net/hls/029.m3u8
 #EXTINF:-1,Televida (Chile) (1080p)
 https://tls-cl.cdnz.cl/televida/live/playlist.m3u8
 #EXTINF:-1,Tempo TV (720p)
@@ -3595,10 +3601,8 @@ https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
 https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8
 #EXTINF:-1,TNT Series Latin America Brazil (720p)
 https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
-#EXTINF:-1,TNT Sports (Argentina)
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
-#EXTINF:-1,TNT Sports (Argentina) SD (576p)
-http://181.78.79.131:8000/play/a0mo
+#EXTINF:-1,TNT Sports (480p)
+http://205.235.6.29:8000/play/a0xa/index.m3u8
 #EXTINF:-1,TNT Sports Premium ArgentinaHD (1080p)
 http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1,TNT Sports Premium HD
@@ -3963,6 +3967,8 @@ https://mc.servidor.stream:19360/8240/8240.m3u8
 https://d3b2epqdk0p7vd.cloudfront.net/out/v1/8a448b5e16384af4a3c8146a7b049c32/index.m3u8
 #EXTINF:-1,Vijay Takkar APAC (1080p)
 https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
+#EXTINF:-1,viju TV1000 action HD (1080p)
+http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 #EXTINF:-1,VIP TV (720p)
 https://ed5ov1.live.opencaster.com/bkyqeDgfaukC/index.m3u8
 #EXTINF:-1,Vision (India) (576p)

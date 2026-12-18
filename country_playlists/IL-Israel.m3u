@@ -13,6 +13,10 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Kids" tvg-group="Country: Israel;Type: Kids;Language: Arabic;Language: Hebrew",A+ Kids
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Kids" tvg-group="Country: Israel;Type: Kids;Language: Arabic;Language: Hebrew",Arutz HaKochavim
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Country: Israel" tvg-group="Country: Israel;Language: Arabic;Language: Hebrew",Arutz HaTeva
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/teva_channel/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Kids" tvg-group="Country: Israel;Type: Kids;Language: Arabic;Language: Hebrew",Arutz HaYeladim (720p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Country: Israel" tvg-group="Country: Israel;Language: Arabic;Language: Hebrew",Baby
@@ -31,10 +35,42 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/pl
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Cooking" tvg-group="Country: Israel;Type: Cooking;Language: Arabic;Language: Hebrew",Foody (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Entertainment" tvg-group="Country: Israel;Type: Entertainment;Language: Arabic;Language: Hebrew",FreeTV Comedy 2
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Entertainment" tvg-group="Country: Israel;Type: Entertainment;Language: Arabic;Language: Hebrew",FreeTV Comedy
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Country: Israel" tvg-group="Country: Israel;Language: Arabic;Language: Hebrew",FreeTV Doco
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_doco/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Country: Israel" tvg-group="Country: Israel;Language: Arabic;Language: Hebrew",FreeTV Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_drama/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Country: Israel" tvg-group="Country: Israel;Language: Arabic;Language: Hebrew",FreeTV Food
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_cooking/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Lifestyle" tvg-group="Country: Israel;Type: Lifestyle;Language: Arabic;Language: Hebrew",FreeTV Lifestyle
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Movies" tvg-group="Country: Israel;Type: Movies;Language: Arabic;Language: Hebrew",FreeTV Movies 10 Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Movies" tvg-group="Country: Israel;Type: Movies;Language: Arabic;Language: Hebrew",FreeTV Movies Action
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Movies" tvg-group="Country: Israel;Type: Movies;Language: Arabic;Language: Hebrew",FreeTV Movies Comedy
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Movies" tvg-group="Country: Israel;Type: Movies;Language: Arabic;Language: Hebrew",FreeTV Movies Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Movies" tvg-group="Country: Israel;Type: Movies;Language: Arabic;Language: Hebrew",FreeTV Movies Family
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Movies" tvg-group="Country: Israel;Type: Movies;Language: Arabic;Language: Hebrew",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Movies" tvg-group="Country: Israel;Type: Movies;Language: Arabic;Language: Hebrew",FreeTV Movies Horror
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Movies" tvg-group="Country: Israel;Type: Movies;Language: Arabic;Language: Hebrew",FreeTV Movies Israeli
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Movies" tvg-group="Country: Israel;Type: Movies;Language: Arabic;Language: Hebrew",FreeTV Movies Romantic
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Movies" tvg-group="Country: Israel;Type: Movies;Language: Arabic;Language: Hebrew",FreeTV Movies Thriller
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Country: Israel" tvg-group="Country: Israel;Language: Arabic;Language: Hebrew",FreeTV Music
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_channel/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Series" tvg-group="Country: Israel;Type: Series;Language: Arabic;Language: Hebrew",FreeTV Series Global
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: General" tvg-group="Country: Israel;Type: General;Language: Arabic;Language: Hebrew",Hala TV (1080p) [Not 24/7]
 https://stream.panet.com/edge/halaTV/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Religious" tvg-group="Country: Israel;Type: Religious;Language: Arabic;Language: Hebrew",Hidabroot (1080p)

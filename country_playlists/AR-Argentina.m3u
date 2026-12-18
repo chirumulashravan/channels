@@ -166,7 +166,7 @@ https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Sports" tvg-group="Country: Argentina;Type: Sports;Language: Guarani;Language: Spanish",DeporTV (1080p)
 http://158.172.155.130:8000/play/a09y/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Animation" tvg-group="Country: Argentina;Type: Animation;Type: Kids;Language: Guarani;Language: Spanish",Disney Channel Latin America (1080p)
-http://15.204.246.24:8080/DisneyHD/index.m3u8
+http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Animation" tvg-group="Country: Argentina;Type: Animation;Type: Kids;Language: Guarani;Language: Spanish",Disney Jr. Latin America (1080p)
 http://190.14.10.19:16000/play/a02d/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Cooking" tvg-group="Country: Argentina;Type: Cooking;Language: Guarani;Language: Spanish",El Gourmet (1080p)

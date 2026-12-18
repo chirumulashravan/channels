@@ -99,8 +99,8 @@ https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-dougfir-httpo/DougFirP.smil/p
 https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Legislative" tvg-group="Country: Canada;Type: Legislative;Language: English;Language: French",Legislative Assembly TV Nunavut
 http://temp2.isilive.ca/live/nunavut/live-eng/index.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Outdoor" tvg-group="Country: Canada;Type: Outdoor;Language: English;Language: French",Love Nature (1080p)
-https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Outdoor" tvg-group="Country: Canada;Type: Outdoor;Language: English;Language: French",Love Nature (720p)
+https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Documentary" tvg-group="Country: Canada;Type: Documentary;Language: English;Language: French",Love Pets (1080p)
 https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Entertainment" tvg-group="Country: Canada;Type: Entertainment;Language: English;Language: French",MHZ (720p)
@@ -181,6 +181,8 @@ https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Music" tvg-group="Country: Canada;Type: Music;Language: English;Language: French",Stingray Soul Storm (1080p)
 https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Music" tvg-group="Country: Canada;Type: Music;Language: English;Language: French",Stingray Stargaze (1080p)
+https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Music" tvg-group="Country: Canada;Type: Music;Language: English;Language: French",Stingray The Spa (1080p)
 https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Music" tvg-group="Country: Canada;Type: Music;Language: English;Language: French",Stingray TikTok Radio (1080p)
@@ -199,8 +201,6 @@ https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg1
 https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Country: Canada" tvg-group="Country: Canada;Language: English;Language: French",Toronto 360 TV (720p) [Not 24/7]
 http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Documentary" tvg-group="Country: Canada;Type: Documentary;Language: English;Language: French",Total Crime (1080p)
-https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Shop" tvg-group="Country: Canada;Type: Shop;Language: English;Language: French",TSC (720p)
 https://tscamd.akamaized.net/hls/live/503340/TSCLive/master.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Sports" tvg-group="Country: Canada;Type: Sports;Language: English;Language: French",TSN The Ocho (1080p)
