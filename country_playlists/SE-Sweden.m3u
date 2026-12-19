@@ -223,6 +223,10 @@ https://jmp2.uk/plu-61c09ac98a80a4000703f992.m3u8
 https://jmp2.uk/plu-61c1921610d254000727eebd.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Entertainment" tvg-group="Country: Sweden;Type: Entertainment;Language: Swedish",Svenska Truckers
 https://jmp2.uk/plu-61f128f68a1dfc00086470af.m3u8
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Country: Sweden" tvg-group="Country: Sweden;Language: Swedish",SVT1 (720p)
+http://edge01.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Country: Sweden" tvg-group="Country: Sweden;Language: Swedish",SVT2 (720p)
+http://edge01.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Entertainment" tvg-group="Country: Sweden;Type: Entertainment;Language: Swedish",The Daily Show
 https://jmp2.uk/plu-65c0978360eb870008bc9d5b.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Series" tvg-group="Country: Sweden;Type: Series;Language: Swedish",The L Word
@@ -237,10 +241,12 @@ https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8
 https://jmp2.uk/plu-645cb7857cb4b1000859c57c.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Series" tvg-group="Country: Sweden;Type: Series;Language: Swedish",Unga Mammor
 https://jmp2.uk/plu-61c1900995f417000731a002.m3u8
-#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Series" tvg-group="Country: Sweden;Type: Series;Language: Swedish",V Series
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771
-#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Golf
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Golf (540p)
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Motor (1080p)
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Vinter (1080p)
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Movies" tvg-group="Country: Sweden;Type: Movies;Language: Swedish",Viafree Movies
 https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Series" tvg-group="Country: Sweden;Type: Series;Language: Swedish",Wildfire

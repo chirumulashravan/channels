@@ -37,7 +37,7 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m
 https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Entertainment" tvg-group="Country: France;Type: Entertainment;Language: French",C Star (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Country: France" tvg-group="Country: France;Language: French",Caillou
+#EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Kids" tvg-group="Country: France;Type: Kids;Language: French",Caillou
 https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: General" tvg-group="Country: France;Type: General;Language: French",Cannes Lerins TV (1080p)
 https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
@@ -49,8 +49,6 @@ https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: News" tvg-group="Country: France;Type: News;Language: French",CNEWS PRIME (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8
-#EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Comedy" tvg-group="Country: France;Type: Comedy;Language: French",Comedie+ (1080p)
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Series" tvg-group="Country: France;Type: Series;Language: French",Crime District (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Music" tvg-group="Country: France;Type: Music;Language: French",DBM TV (1080p)

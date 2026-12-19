@@ -123,8 +123,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
 #EXTINF:-1,5tv (608p)
 https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
-#EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Type: Documentary" tvg-group="Country: Denmark;Type: Documentary;Language: Danish",6'eren
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",6PR (1080p)
 https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Entertainment" tvg-group="Country: France;Type: Entertainment;Language: French",6ter (720p)
@@ -713,9 +711,9 @@ https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Music" tvg-group="Country: Germany;Type: Music;Language: German",Adria Music Television
 https://adriaapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1,Adult Swim (1080p) [Not 24/7;Geo-blocked]
+#EXTINF:-1,Adult Swim (720p) [Not 24/7;Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1,Adult Swim West [Not 24/7;Geo-blocked]
+#EXTINF:-1,Adult Swim West (720p) [Not 24/7;Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Animation" tvg-group="Country: United States;Type: Animation;Language: English;Language: Spanish",Adult Swim Aqua Teen Hunger Force (1080p)
 https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
@@ -733,7 +731,7 @@ https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8
 https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Relax" tvg-group="Country: United States;Type: Relax;Language: English;Language: Spanish",Adult Swim Off The Air (1080p)
 https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Animation" tvg-group="Country: United States;Type: Animation;Language: English;Language: Spanish",Adult Swim Primal (1080p) [Not 24/7]
+#EXTINF:-1,Adult Swim Primal (1080p) [Not 24/7;Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Animation" tvg-group="Country: United States;Type: Animation;Language: English;Language: Spanish",Adult Swim Rick and Morty (1080p)
 https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8
@@ -828,7 +826,7 @@ https://live.agrotv.md/hls/agrotv/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Outdoor" tvg-group="Country: Brazil;Type: Outdoor;Language: Portuguese",AgroBrasil TV (720p) [Not 24/7]
 http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Education" tvg-group="Country: Brazil;Type: Education;Type: Outdoor;Language: Portuguese",AgroCanal (720p)
-http://170.83.49.66:8083/AGROCANALHD/index.m3u8
+http://186.219.52.187/agro_canal/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: News" tvg-group="Country: Brazil;Type: News;Language: Portuguese",AgroMais (720p)
 http://45.177.114.115/agromais/index.m3u8
 #EXTINF:-1 tvg-country="CR" tvg-language="spa" group-title="Type: Outdoor" tvg-group="Country: Costa Rica;Type: Outdoor;Language: Spanish",Agrotendencia TV (1080p)
@@ -849,10 +847,14 @@ https://stream.haislin.com/ahoratv/index.m3u8
 https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: Religious" tvg-group="Country: Indonesia;Type: Religious;Language: Indonesian",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
+#EXTINF:-1 tvg-country="YE" tvg-language="ara" group-title="Type: General" tvg-group="Country: Yemen;Type: General;Language: Arabic",AIC TV (576p)
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
 #EXTINF:-1 tvg-country="GR" tvg-language="ell" group-title="Type: General" tvg-group="Country: Greece;Type: General;Language: Greek",Aigaio TV (720p)
 https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8
 #EXTINF:-1,Aik News SD
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/PNN-abr/live/vsat-84H/chunks.m3u8
+#EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",AION TV (1080p) [Not 24/7]
+https://edge.essastream.com/aiontelevision/playlist.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Music" tvg-group="Country: France;Type: Music;Language: French",Air Connect TV (576p)
 https://tv.airconnectradio.com/live.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Argentina;Type: General;Language: Guarani;Language: Spanish",Aire de Santa Fe (1080p)
@@ -1011,6 +1013,8 @@ http://202.150.161.117:8000/play/AlBahjahTV
 http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Religious" tvg-group="Country: United States;Type: Religious;Language: English;Language: Spanish",Al-Fady TV (1080p) [Not 24/7]
 https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="YE" tvg-language="ara" group-title="Country: Yemen" tvg-group="Country: Yemen;Language: Arabic",Al-Hawyah (576p)
+http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
 #EXTINF:-1,Al-Iman TV (Indonesia) (720p)
 https://tv.aliman.id/aliman/live.m3u8
 #EXTINF:-1 tvg-country="IQ" tvg-language="ara,arc,ckb" group-title="Type: Religious" tvg-group="Country: Iraq;Type: Religious;Language: Arabic;Language: Imperial Aramaic (700-300 BCE);Language: Central Kurdish",Al-Jawadain TV (1080p) [Not 24/7]
@@ -1153,8 +1157,6 @@ https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8
 https://amc-allblk-gems-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Comedy" tvg-group="Country: Germany;Type: Comedy;Language: German",Alle hassen Chris
 https://jmp2.uk/plu-622f6e1e2792150007e0b2ff.m3u8
-#EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Argentina;Type: Music;Language: Guarani;Language: Spanish",Allegro HD (1080p)
-http://158.172.155.130:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: General" tvg-group="Country: Germany;Type: General;Language: German",Allgau TV (1080p)
 https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8
 #EXTINF:-1 tvg-country="CM" tvg-language="eng,fra" group-title="Type: Movies" tvg-group="Country: Cameroon;Type: Movies;Language: English;Language: French",Allo Cine (1080p)
@@ -1247,10 +1249,12 @@ https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8
 https://amchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Entertainment" tvg-group="Country: United States;Type: Entertainment;Language: English;Language: Spanish",AMC en Espanol (1080p)
 https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1,AMC Europe Poland (720p)
+http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+#EXTINF:-1,AMC Europe Spain (720p)
+http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Movies" tvg-group="Country: United States;Type: Movies;Language: English;Language: Spanish",AMC Latin America (1080p)
 http://15.204.246.24:8080/AMCHD/index.m3u8
-#EXTINF:-1,AMC Latin America Brazil (720p)
-http://170.83.49.66:8083/AMCHD/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Series" tvg-group="Country: United States;Type: Series;Language: English;Language: Spanish",AMC Series Latin America (1080p)
 http://45.171.64.30:6060/play/a005/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Movies" tvg-group="Country: United States;Type: Movies;Language: English;Language: Spanish",AMC Thrillers (1080p)
@@ -1807,7 +1811,7 @@ https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Entertainment" tvg-group="Country: Poland;Type: Entertainment;Language: Polish",ATM Rozrywka (1080p)
 https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
-#EXTINF:-1 tvg-country="BD" tvg-language="ben" group-title="Type: General" tvg-group="Country: Bangladesh;Type: General;Language: Bengali",ATN Bangla (720p)
+#EXTINF:-1,ATN Bangla (720p)
 http://tvsen5.aynascope.net/atnbangla/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",ATN Bangla UK (576p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
@@ -1838,7 +1842,7 @@ https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: General" tvg-group="Country: Peru;Type: General;Language: Aymara;Language: Quechua;Language: Spanish",ATV Sur (1080p)
 http://190.93.224.42/ATV-SUR/index.m3u8
 #EXTINF:-1,ATV+ (1080p)
-http://45.171.108.253:8888/ATV/index.m3u8
+http://190.93.224.42/ATV-PLUS/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Religious" tvg-group="Country: United States;Type: Religious;Language: English;Language: Spanish",ATVSat (1080p) [Not 24/7]
 https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Legislative" tvg-group="Country: United States;Type: Legislative;Language: English;Language: Spanish",ATXN1 (1080p)
@@ -2008,7 +2012,7 @@ http://38.194.226.190:8000/play/a02r/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Azteca Honduras (720p)
 https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Mexico;Type: Entertainment;Language: Spanish",Azteca Internacional (1080p)
-http://167.249.23.102:8000/play/a0a3/index.m3u8
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: General" tvg-group="Country: Mexico;Type: General;Language: Spanish",Azteca Uno (1080p)
 http://38.44.109.41:8003/play/a033/index.m3u8
 #EXTINF:-1,Azteca Uno +1 (720p)
@@ -2127,6 +2131,8 @@ http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
 #EXTINF:-1 tvg-country="BD" tvg-language="ben" group-title="Type: General" tvg-group="Country: Bangladesh;Type: General;Language: Bengali",Bangla Vision (720p)
 https://tvsen5.aynaott.com/banglavision/index.m3u8
+#EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",Bani Vision (720p) [Not 24/7]
+https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Country: Indonesia" tvg-group="Country: Indonesia;Language: Indonesian",Banjar TV (720p) [Not 24/7]
 https://banjartv.siar.us/banjartv/live/playlist.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: News" tvg-group="Country: India;Type: News;Language: English;Language: Hindi;Language: Tamil",Bansal News (1080p)
@@ -2199,8 +2205,6 @@ https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2
 https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Documentary" tvg-group="Country: United Kingdom;Type: Documentary;Type: Culture;Language: English",BBC Four
 https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Type: General;Type: Animation;Language: English",BBC Four/CBeebies (720p)
-http://193.46.58.239:8080/CbeebiesHD/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Lifestyle" tvg-group="Country: United States;Type: Lifestyle;Language: English;Language: Spanish",BBC Home & Garden (1080p)
 https://d11r33s5i066xh.cloudfront.net/playlist.m3u8
 #EXTINF:-1,BBC News Africa (1080p)
@@ -2211,8 +2215,8 @@ http://46.32.176.50/bbcworld/index.m3u8
 http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 #EXTINF:-1,BBC News South Asia (720p)
 https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
-#EXTINF:-1,BBC News UK HD (1080p)
-http://45.153.96.44:8001
+#EXTINF:-1,BBC News UK HD (720p)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",BBC News Pashto (720p)
 https://vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/pc_hd_abr_v2.mpd
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",BBC One (720p)
@@ -2225,8 +2229,6 @@ https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_e
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/pc_hd_abr_v2.mpd
 #EXTINF:-1,BBC One East Midlands HD
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/hevc_iptv_mse_v0.mpd
-#EXTINF:-1,BBC One London HD (720p)
-http://193.239.186.231/BBC1/index.m3u8
 #EXTINF:-1,BBC One North East & Cumbria (720p)
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_east/pc_hd_abr_v2.mpd
 #EXTINF:-1,BBC One North East & Cumbria HD
@@ -2325,8 +2327,6 @@ https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_no
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/iptv_hd_abr_v1.mpd
 #EXTINF:-1,BBC Two Wales (720p)
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_wales_digital/iptv_hd_abr_v1.mpd
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",BBC UHD 4 (720p)
-http://45.14.84.37/bbc4/index.m3u8
 #EXTINF:-1,BBS TV (South Korea) (1080p)
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 #EXTINF:-1,BCN Gospel TV HD (720p)
@@ -2419,7 +2419,7 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
 #EXTINF:-1 tvg-country="QA" tvg-language="ara" group-title="Country: Qatar" tvg-group="Country: Qatar;Language: Arabic",beIN Sports 9 (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
-#EXTINF:-1 tvg-country="QA" tvg-language="ara" group-title="Type: Sports" tvg-group="Country: Qatar;Type: Sports;Language: Arabic",beIN Sports (720p)
+#EXTINF:-1,beIN Sports (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
 #EXTINF:-1 tvg-country="QA" tvg-language="ara" group-title="Type: Sports" tvg-group="Country: Qatar;Type: Sports;Language: Arabic",beIN Sports English 1 (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
@@ -2573,7 +2573,7 @@ https://jmp2.uk/plu-5f7796e470510900070d4e3d.m3u8
 https://jmp2.uk/plu-5f4d83e0a382c00007bc02e7.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Country: Turkiye" tvg-group="Country: Turkiye;Language: Turkish",Beyaz TV (1080p)
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Country: United States" tvg-group="Country: United States;Language: English;Language: Spanish",Beyond Belief: Fact or Fiction
+#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Series" tvg-group="Country: United States;Type: Series;Language: English;Language: Spanish",Beyond Belief: Fact or Fiction
 https://jmp2.uk/plu-611f85396abc84000738417b.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Entertainment" tvg-group="Country: United States;Type: Entertainment;Language: English;Language: Spanish",Beyond the Gates
 https://jmp2.uk/plu-687ff00ff6bc08130f16ab81.m3u8
@@ -2859,8 +2859,6 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tabl
 https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8
 #EXTINF:-1,Box Hits (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.10:8034
-#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Kids" tvg-group="Country: Brazil;Type: Kids;Language: Portuguese",Box Kids TV (720p)
-http://170.83.49.66:8083/BOXKIDSHD/index.m3u8
 #EXTINF:-1,BPTV (360p)
 https://buenapark.cablecast.tv/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Music" tvg-group="Country: United States;Type: Music;Language: English;Language: Spanish",BPX TV Radio (720p)
@@ -3085,7 +3083,7 @@ https://cafetradehls.wns.live/hls/stream.m3u8
 https://srvx1.selftv.video/cafe/live/playlist.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Series" tvg-group="Country: Germany;Type: Series;Language: German",Cagney & Lacey
 https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
-#EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Country: France" tvg-group="Country: France;Language: French",Caillou
+#EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Kids" tvg-group="Country: France;Type: Kids;Language: French",Caillou
 https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: General" tvg-group="Country: Peru;Type: General;Language: Aymara;Language: Quechua;Language: Spanish",Cajamarca TV (720p)
 https://live-evg8.tv360.bitel.com.pe/bitel/cajamarcatvSRT/playlist.m3u8
@@ -3259,8 +3257,8 @@ https://live20.bozztv.com/akamaissh101/ssh101/canal8sanjuan/playlist.m3u8
 http://181.78.21.38:8000/play/a0df/index.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Colombia;Type: General;Language: Spanish",Canal 8 TV+ (720p)
 https://movil.ejeserver.com/live/canal8tv.m3u8
-#EXTINF:-1,Canal 9 (Denmark)
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497
+#EXTINF:-1,Canal 9 (1080p)
+https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Country: Chile" tvg-group="Country: Chile;Language: Spanish",Canal 9 Bio-Bio Television (1080p) [Not 24/7]
 https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-language="spa" group-title="Type: Legislative" tvg-group="Country: Guatemala;Type: Legislative;Language: Spanish",Canal 9 Congreso de la Republica (576i)
@@ -3389,8 +3387,6 @@ https://canal.mediaserver.com.co/live/telemorisco.m3u8
 https://videos.canal56.com/directe/stream/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Canal 56 Quiero TV (720p)
 http://45.5.118.152:8000/play/a08z/index.m3u8
-#EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: El Salvador;Type: Religious;Language: Spanish",Canal 63 TV Catolico Corinto (720p)
-http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: El Salvador;Type: Religious;Language: Spanish",Canal 65 (1080p) [Not 24/7]
 https://panel.streamingtv-mediacp.online:1936/tv65/tv65/playlist.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",Canal 70 (1080p)
@@ -3469,6 +3465,8 @@ http://45.177.114.115/TV_BRASIL_2/index.m3u8
 https://guapa-live.argosworkspace.com/guapa/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Canal Guia ABE (1080p)
 http://190.181.61.93:8000/play/a00q/index.m3u8
+#EXTINF:-1,Canal Hollywood (1080p)
+http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
 #EXTINF:-1 tvg-country="VE" tvg-language="spa" group-title="Type: News" tvg-group="Country: Venezuela;Type: News;Language: Spanish",Canal I (1080p)
 https://streaming.canal-i.com/canal-i/live/master.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Guatemala;Type: Religious;Language: Spanish",Canal Iglesia Luz y Verdad (1080p)
@@ -3476,7 +3474,7 @@ https://stream.oursnetworktv.com/latin/IglesialuzyVerdad/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Kids" tvg-group="Country: United States;Type: Kids;Language: English;Language: Spanish",Canal Infantil (1080p)
 http://179.1.196.222:9000/play/a02y/index.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Colombia;Type: General;Language: Spanish",Canal Institucional (1080p)
-http://190.61.47.54:8000/play/a00v/index.m3u8
+http://190.109.2.92:8000/play/a00z/index.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: Family" tvg-group="Country: Peru;Type: Family;Language: Aymara;Language: Quechua;Language: Spanish",Canal IPe (720p)
 http://187.102.210.46/IPE/index.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Chile;Type: Religious;Language: Spanish",Canal ISB (720p)
@@ -3534,7 +3532,7 @@ http://38.134.250.110:8000/play/a00i/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: General" tvg-group="Country: Brazil;Type: General;Language: Portuguese",Canal Ricos (480p)
 https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8
 #EXTINF:-1,Canal Rural (720p)
-http://170.83.49.66:8083/CANALRURALHD/index.m3u8
+http://186.219.52.187/canal_rural/index.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: General" tvg-group="Country: Spain;Type: General;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Canal San Roque (1080p) [Not 24/7]
 https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Religious" tvg-group="Country: Argentina;Type: Religious;Language: Guarani;Language: Spanish",Canal Santa Maria (360p)
@@ -3585,16 +3583,12 @@ https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8
 https://tvlocales-live.freecaster.com/live/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5.isml/master.m3u8
 #EXTINF:-1,CANAL+ 360 (576i)
 http://92.114.85.87:8019/play/a003/index.m3u8
-#EXTINF:-1,Canal+ Action Europe Austria
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc
 #EXTINF:-1,Canal+ Action Europe Czechia
 http://46.149.191.219:9106/play/a01g
 #EXTINF:-1,Canal+ Action Europe Slovakia (720p)
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",Canal+ Domo (576i)
 http://92.114.85.87:8019/play/a008/index.m3u8
-#EXTINF:-1,Canal+ Golf
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Cooking" tvg-group="Country: Poland;Type: Cooking;Language: Polish",Canal+ Kuchnia (576i)
 http://92.114.85.87:8019/play/a009/index.m3u8
 #EXTINF:-1 tvg-country="SK" tvg-language="slk,ces" group-title="Type: Sports" tvg-group="Country: Slovakia;Type: Sports;Language: Slovak;Language: Czech",Canal+ Sport 2 SK
@@ -3619,8 +3613,8 @@ https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 https://canalda.rgradio.net:3084/live/canaldalive.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: General" tvg-group="Country: Italy;Type: General;Language: Italian",Canale 2 Altamura (576p) [Not 24/7]
 https://59d7d6f47d7fc.streamlock.net/canale2/canale2/playlist.m3u8
-#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Entertainment" tvg-group="Country: Italy;Type: Entertainment;Language: Italian",Canale 5
-https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Entertainment" tvg-group="Country: Italy;Type: Entertainment;Language: Italian",Canale 5 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8
 #EXTINF:-1,Canale 5 HD (1080p)
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: General" tvg-group="Country: Italy;Type: General;Language: Italian",Canale 7 (480p)
@@ -3721,8 +3715,6 @@ https://daiconnect.com/live/hls/tvup/rk-cartoonclassics/578f4b7eb725168349ec0af8
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1,Cartoon Network (Pakistan)
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
-#EXTINF:-1,Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]
-https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1,Cartoon Network (United States) West (1080p)
 http://212.5.144.156:8080/cartoon/index.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Animation" tvg-group="Country: United Arab Emirates;Type: Animation;Type: Kids;Language: Arabic",Cartoon Network Arabic
@@ -3747,8 +3739,6 @@ http://45.173.12.70:8000/play/a0fj
 http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Animation" tvg-group="Country: United Kingdom;Type: Animation;Type: Kids;Language: English",Cartoon Network MENA (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
-#EXTINF:-1,Cartoon Network Western Europe Portugal (1080p)
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
 #EXTINF:-1,Cartoonito (Italy) HD (720p)
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
 #EXTINF:-1,Cartoonito (United Kingdom) (576p)
@@ -4541,6 +4531,8 @@ http://45.171.64.30:6060/play/a010
 http://45.171.64.30:6060/play/a00w/index.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",Claro Television Dominicana (360p)
 https://streamunoapp.com:3960/live/claroteledomlive.m3u8
+#EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Dominican Republic;Type: Entertainment;Language: Spanish",Claro Vision TV (720p) [Not 24/7]
+https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Business" tvg-group="Country: Italy;Type: Business;Language: Italian",Class CNBC (1080p)
 https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Lifestyle" tvg-group="Country: Italy;Type: Lifestyle;Language: Italian",Class TV Moda (1080p)
@@ -4679,6 +4671,8 @@ https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/a
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1,CNN International Latin America (1080p)
 http://168.228.44.241:9997/play/a073/index.m3u8
+#EXTINF:-1,CNN International MENA (576p)
+http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
 #EXTINF:-1,CNN International North America (1080p)
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: News" tvg-group="Country: India;Type: News;Language: English;Language: Hindi;Language: Tamil",CNN News 18 (1080p)
@@ -4743,8 +4737,6 @@ https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m
 http://143.14.134.107/167/index.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Comedy" tvg-group="Country: Germany;Type: Comedy;Language: German",Comedia a lo bestia de Pluto TV
 https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8
-#EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Comedy" tvg-group="Country: France;Type: Comedy;Language: French",Comedie+ (1080p)
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b
 #EXTINF:-1,Comedy Central (France) (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
 #EXTINF:-1,Comedy Central (France) HD (720p)
@@ -4881,8 +4873,6 @@ https://video0.rogohosting.com:19360/8006/8006.m3u8
 https://irctv.cablecast.tv/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-country="CR" tvg-language="spa" group-title="Type: General" tvg-group="Country: Costa Rica;Type: General;Language: Spanish",Coto Brus TV (720p)
 https://cloudvideo.servers10.com:8081/8030/index.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Outdoor" tvg-group="Country: Canada;Type: Outdoor;Type: Lifestyle;Language: English;Language: French",Cottage Life (720p)
-http://185.246.209.113/CottageLife/index.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",Cotubanama TV (1080p)
 https://host.streamingnation.live/p/3588/hybrid/play.m3u8
 #EXTINF:-1 tvg-country="CH" tvg-language="deu,fra,ita" group-title="Type: Music" tvg-group="Country: Switzerland;Type: Music;Language: German;Language: French;Language: Italian",Couleur 3 (720p)
@@ -5015,14 +5005,12 @@ http://15.204.246.24:8080/CTVHD/index.m3u8
 http://stream.cammonitorplus.net/1712/index.m3u8
 #EXTINF:-1 tvg-country="EE" tvg-language="est" group-title="Type: Series" tvg-group="Country: Estonia;Type: Series;Language: Estonian",CTV Dla Ciebie TV
 http://90.183.52.46:4000/play/a065/index.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Lifestyle" tvg-group="Country: Canada;Type: Lifestyle;Language: English;Language: French",CTV Life Channel (720p)
-http://185.246.209.113/ANIMALPLANETHD/index.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: News" tvg-group="Country: India;Type: News;Language: English;Language: Hindi;Language: Tamil",CTVN AKD Plus (1080p)
 https://live.legitpro.co.in/ctvnakdplus/index.m3u8
 #EXTINF:-1 tvg-country="CU" tvg-language="spa" group-title="Type: General" tvg-group="Country: Cuba;Type: General;Language: Spanish",Cubavision Internacional (1080p)
 http://90.183.52.46:4000/play/a04a/index.m3u8
-#EXTINF:-1 tvg-country="AL" tvg-language="sqi" group-title="Type: Kids" tvg-group="Country: Albania;Type: Kids;Language: Albanian",Cufo (1080p)
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/49274168ddaab25fc722
+#EXTINF:-1 tvg-country="AL" tvg-language="sqi" group-title="Type: Kids" tvg-group="Country: Albania;Type: Kids;Language: Albanian",Cufo
+https://digitalb-live.morescreens.com/DAL_1_005/playlist.m3u8?application_id=backoffice1&application_installation_id=1&authority_instance_id=spectar-prd-digitalb&detected_delivery_method=hls&id=DAL_1_005&playlist_template=nginx&profile_id=1&ps=94d0066599d8f74d1c090e93ac4617b6491d3629d2e2d770870fcef1f7effa25b204aa53b3821da5e9e65bee8e94331bcae2cb344d0739ca3a938b4ef2051cc8&subscriber_id=1&token=142cda7d50870275a9ca7988ff001b32ab30709b&uuid=backoffice1&vh=7ab82e63aae8510c6b37ea16da502e54e441a5a1a88bce0c8ed63da99bce948d86253d64ae00424dda8b9c8b6e2cd0f6cd79d8b0a56e10759210cdf4f6761d11&video_id=12498
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: Culture" tvg-group="Country: Peru;Type: Culture;Language: Aymara;Language: Quechua;Language: Spanish",Cultura 24 (720p)
 https://www.opencaster.com/resources/hls_stream/cultura24.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: General" tvg-group="Country: Brazil;Type: General;Language: Portuguese",Cultura Fast (720p)
@@ -5171,14 +5159,14 @@ https://ronhls.wns.live/hls/stream.m3u8
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
 #EXTINF:-1,Daystar TV WSLF-LD (720p)
 https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Religious" tvg-group="Country: United States;Type: Religious;Language: English;Language: Spanish",Daystar TV Espanol (1080p)
-http://167.249.23.102:8000/play/a0ev/index.m3u8
+#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Religious" tvg-group="Country: United States;Type: Religious;Language: English;Language: Spanish",Daystar TV Espanol (720p)
+https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: United Kingdom;Type: Sports;Language: English",DAZN Combat (684p)
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Sports" tvg-group="Country: Germany;Type: Sports;Language: German",DAZN Darts x Pluto TV
 https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: United Kingdom;Type: Sports;Language: English",DAZN F1 (1080p)
-http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: United Kingdom;Type: Sports;Language: English",DAZN F1
+https://tvorb.net/ZTV/6918-live.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Sports" tvg-group="Country: Germany;Type: Sports;Language: German",DAZN Heldinnen x Pluto TV
 https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 #EXTINF:-1 tvg-country="BD" tvg-language="ben" group-title="Type: News" tvg-group="Country: Bangladesh;Type: News;Language: Bengali",DBC News (480p)
@@ -5311,8 +5299,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/denver/G0080_002/playlist.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-language="ron" group-title="Type: Education" tvg-group="Country: Romania;Type: Education;Type: Kids;Language: Romanian",DeParinti.ro (576p)
 https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
-#EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Sports" tvg-group="Country: Argentina;Type: Sports;Language: Guarani;Language: Spanish",DeporTV (1080p)
-http://158.172.155.130:8000/play/a09y/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",Der TV
 https://stream.berosat.live/hls/der-tv/der-tv.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Legislative" tvg-group="Country: United States;Type: Legislative;Language: English;Language: Spanish",DerryTV 17 (720p)
@@ -5492,7 +5478,7 @@ http://185.227.34.179:8080/disney-channel-hd/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Disney Channel EMEA (576p)
 http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Animation" tvg-group="Country: Argentina;Type: Animation;Type: Kids;Language: Guarani;Language: Spanish",Disney Channel Latin America (1080p)
-http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
+http://45.185.163.75:8000/play/a02j/index.m3u8
 #EXTINF:-1,Disney Channel Latin America Center (1080p)
 http://181.78.8.199:8000/play/a0dn/index.m3u8
 #EXTINF:-1,Disney Channel Latin America Mexico (720p)
@@ -5501,6 +5487,8 @@ http://45.166.93.156:9999/play/a0f3/index.m3u8
 http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
 #EXTINF:-1,Disney Channel Latin America Panregional HD (1080p)
 http://138.59.227.20:8000/play/a06w/index.m3u8
+#EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: Kids" tvg-group="Country: India;Type: Kids;Language: English;Language: Hindi;Language: Tamil",Disney International HD (1080p)
+http://58.147.140.106:8000/play/a0bi/index.m3u8
 #EXTINF:-1,Disney Jr. (France) (1080p)
 http://151.80.18.177:86/Disney_Junior_HD/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Animation" tvg-group="Country: Argentina;Type: Animation;Type: Kids;Language: Guarani;Language: Spanish",Disney Jr. Latin America (1080p)
@@ -5675,16 +5663,16 @@ https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8
 https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream_hd720.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Culture" tvg-group="Country: Canada;Type: Culture;Language: English;Language: French",Doyel TV (1080p)
 https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
-#EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Type: General" tvg-group="Country: Denmark;Type: General;Language: Danish",DR1
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3097586562
+#EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Type: General" tvg-group="Country: Denmark;Type: General;Language: Danish",DR1 (1080p)
+https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8
 #EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Type: Culture" tvg-group="Country: Denmark;Type: Culture;Language: Danish",DR2 (1080p)
 https://drlivedr2hls.akamaized.net/hls/live/2113623/drlivedr2/master.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: General" tvg-group="Country: Poland;Type: General;Language: Polish",Dr G Medical Examiner (720p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883008
 #EXTINF:-1 tvg-country="SA" tvg-language="ara" group-title="Type: General" tvg-group="Country: Saudi Arabia;Type: General;Language: Arabic",Dr Pal TV (720p)
 https://stream.cisk.tech/drpal/index.m3u8
-#EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Type: Kids" tvg-group="Country: Denmark;Type: Kids;Language: Danish",DR Ramasjang
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1249122834
+#EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Type: Kids" tvg-group="Country: Denmark;Type: Kids;Language: Danish",DR Ramasjang (720p)
+https://drlive03hls.akamaized.net/hls/live/2014190/drlive03/master.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Religious" tvg-group="Country: United States;Type: Religious;Language: English;Language: Spanish",Dr. Gene Scott (1080p)
 https://wescottcc.piksel.tech/hls/live/2041478/adp/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Sports" tvg-group="Country: United States;Type: Sports;Language: English;Language: Spanish",DraftKings Network (1080p)
@@ -5723,8 +5711,6 @@ https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8
 https://vps122407.serveur-vps.net/hls/drtv.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Comedy" tvg-group="Country: United States;Type: Comedy;Language: English;Language: Spanish",Dry Bar Comedy+ (720p)
 https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Sports" tvg-group="Country: United States;Type: Sports;Language: English;Language: Spanish",DSports 2
-http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
 #EXTINF:-1,DSports (1080p)
 http://38.187.7.252:8000/play/a03d/index.m3u8
 #EXTINF:-1 tvg-country="UY" tvg-language="spa" group-title="Type: Sports" tvg-group="Country: Uruguay;Type: Sports;Language: Spanish",DSports Uruguay Premium (1080p)
@@ -6035,8 +6021,6 @@ https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
 https://tv.elyssatv.com/live/master.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Entertainment" tvg-group="Country: Brazil;Type: Entertainment;Language: Portuguese",ElyTV (360p)
 https://stmv1.srvsite.com/ely/ely/playlist.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Religious" tvg-group="Country: United Kingdom;Type: Religious;Language: English",Eman Channel (576p)
-https://ap02.iqplay.tv:8082/iqb8002/3m9n/playlist.m3u8
 #EXTINF:-1 tvg-country="IQ" tvg-language="ara,arc,ckb" group-title="Type: Family" tvg-group="Country: Iraq;Type: Family;Language: Arabic;Language: Imperial Aramaic (700-300 BCE);Language: Central Kurdish",EmanTv (1080p)
 https://avr.host247.net/live/emantv/playlist.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Honduras;Type: Religious;Language: Spanish",Emanuel TV (1080p)
@@ -6213,10 +6197,8 @@ https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
 http://168.228.44.241:9998/play/a0dz/index.m3u8
 #EXTINF:-1,ESPN Latin America Colombia (1080p)
 http://181.78.211.244:8005/play/a08q/index.m3u8
-#EXTINF:-1,ESPN Premium
-http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
-#EXTINF:-1,ESPN Premium HD (1080p)
-http://158.172.155.130:8000/play/a0ao/index.m3u8
+#EXTINF:-1,ESPN Premium HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 tvg-country="NL" tvg-language="nld" group-title="Type: Sports" tvg-group="Country: Netherlands;Type: Sports;Language: Dutch",ESPNU HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 tvg-country="CD" tvg-language="fra,kon,lin,lua,swa" group-title="Type: General" tvg-group="Country: Democratic Republic of the Congo;Type: General;Language: French;Language: Kongo;Language: Lingala;Language: Luba-Lulua;Language: Swahili",Espoir TV (720p)
@@ -6365,8 +6347,6 @@ http://185.228.163.146:8000/play/a03z/index.m3u8
 http://89.44.231.73:7000/eurosport
 #EXTINF:-1,Eurosport 1 Russia (1080p)
 https://s7.iptv-24.net/1439/playlist.m3u8
-#EXTINF:-1,Eurosport 1 Spain (576p)
-http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8
 #EXTINF:-1,Eurosport 1 Turkiye (1080p)
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
 #EXTINF:-1,Eurosport 1 UK (720p)
@@ -6389,20 +6369,12 @@ http://185.228.163.146:8000/play/a048/index.m3u8
 http://89.44.231.73:7000/eurosport2
 #EXTINF:-1,Eurosport 2 Russia (1080p)
 https://s7.iptv-24.net/1452/playlist.m3u8
-#EXTINF:-1,Eurosport 2 Spain (1080p)
-http://45.134.141.161:2200/ARG/Eurosport_2_HD/index.m3u8
 #EXTINF:-1,Eurosport 2 Turkiye
 https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
 #EXTINF:-1,Eurosport 2 UK (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Sports" tvg-group="Country: Poland;Type: Sports;Language: Polish",Eurosport 2 Polska (1080p)
 http://57.128.210.196:8080/263/index.m3u8
-#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Sports" tvg-group="Country: Poland;Type: Sports;Language: Polish",Eurosport 3 Polska (1080p)
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35
-#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Sports" tvg-group="Country: Poland;Type: Sports;Language: Polish",Eurosport 4 Polska (1080p)
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72
-#EXTINF:-1,Eurosport (Norway)
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: Entertainment" tvg-group="Country: Turkiye;Type: Entertainment;Language: Turkish",EuroStar (1080p)
 https://parsa-tv.ya267961.workers.dev/Euro-Star
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: United Kingdom;Type: Sports;Language: English",Eurovision Sport (1080p)
@@ -6487,8 +6459,8 @@ https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8
 #EXTINF:-1,Extreme Sports Channel (576p)
 http://46.32.176.50/extremesport/index.m3u8
-#EXTINF:-1 tvg-country="IE" tvg-language="eng,gle" group-title="Type: Sports" tvg-group="Country: Ireland;Type: Sports;Language: English;Language: Irish",F1 Channel
-https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
+#EXTINF:-1 tvg-country="IE" tvg-language="eng,gle" group-title="Type: Sports" tvg-group="Country: Ireland;Type: Sports;Language: English;Language: Irish",F1 Channel (1080p)
+https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",F10 HD (720p)
 http://15.204.246.24:8080/F10HD/index.m3u8
 #EXTINF:-1 tvg-country="PA" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Panama;Type: Music;Language: Spanish",Fabulosa Estereo 100.5 FM (720p)
@@ -6665,8 +6637,6 @@ https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
 http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 #EXTINF:-1,Film Cafe Romania (576i)
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1,Film Mania Poland
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
 #EXTINF:-1,Film Mania Romania (480p)
 https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1,Film Now (576i)
@@ -7069,8 +7039,6 @@ http://23.237.104.106:8080/USA_FUSE/index.m3u8
 https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
 #EXTINF:-1 tvg-country="TJ" tvg-language="rus,tgk" group-title="Type: Sports" tvg-group="Country: Tajikistan;Type: Sports;Language: Russian;Language: Tajik",Futbol (1080p)
 http://185.121.1.163:8083/FootballHD/index.m3u8
-#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Education" tvg-group="Country: Brazil;Type: Education;Language: Portuguese",Futura (720p)
-http://170.83.49.66:8083/FUTURAHD/index.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-language="ara,fra" group-title="Type: General" tvg-group="Country: Lebanon;Type: General;Language: Arabic;Language: French",Future TV (1080p)
 https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="CR" tvg-language="spa" group-title="Type: Sports" tvg-group="Country: Costa Rica;Type: Sports;Language: Spanish",FUTV (1080p)
@@ -7203,8 +7171,6 @@ http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 #EXTINF:-1 tvg-country="NL" tvg-language="nld" group-title="Type: Music" tvg-group="Country: Netherlands;Type: Music;Language: Dutch",Gigant FM (720p)
 https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8
-#EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Country: Bolivia" tvg-group="Country: Bolivia;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Gigavision (1080p)
-http://158.172.155.130:8000/play/a0e7/index.m3u8
 #EXTINF:-1,Gigavision La Paz (1080p)
 http://190.181.61.93:8000/play/a00i/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Kids" tvg-group="Country: United States;Type: Kids;Language: English;Language: Spanish",Giggle Mug (576p)
@@ -7669,8 +7635,6 @@ https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
 https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
 #EXTINF:-1,HBO+ (720p)
 https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
-#EXTINF:-1,HBO+ Latin America (1080p)
-http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
 #EXTINF:-1,HBTV (720p)
 https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-country="BJ" tvg-language="fra" group-title="Type: News" tvg-group="Country: Benin;Type: News;Language: French",HC2 TV
@@ -8405,16 +8369,12 @@ https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg0
 https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Entertainment" tvg-group="Country: United States;Type: Entertainment;Language: English;Language: Spanish",ION Plus (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
-#EXTINF:-1,Ion TV (576p)
-https://ap02.iqplay.tv:8082/iqb8002/i09/playlist.m3u8
+#EXTINF:-1,ION TV (1080p)
+https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-country="GR" tvg-language="ell" group-title="Type: General" tvg-group="Country: Greece;Type: General;Language: Greek",Ionian TV (1080p) [Not 24/7]
 http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8
 #EXTINF:-1 tvg-country="CR" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Costa Rica;Type: Music;Language: Spanish",IQ Channel (720p)
 https://rtmp.info/iqtv/envivo/playlist.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Religious" tvg-group="Country: United Kingdom;Type: Religious;Language: English",Iqra Bangla (576p)
-https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8
-#EXTINF:-1,Iqra TV
-https://cdn149.anystream.uk:8082/app/iq53la/playlist.m3u8
 #EXTINF:-1 tvg-country="SA" tvg-language="ara" group-title="Type: Religious" tvg-group="Country: Saudi Arabia;Type: Religious;Language: Arabic",Iqraa Africa & Europe (1080p)
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
 #EXTINF:-1 tvg-country="SA" tvg-language="ara" group-title="Type: Religious" tvg-group="Country: Saudi Arabia;Type: Religious;Language: Arabic",Iqraa Arabic (1080p) [Not 24/7]
@@ -8505,12 +8465,12 @@ https://itiswrittentv.akamaized.net/xR8gyATuHMVx69u9G79DXnpNRL/playlist.m3u8
 https://content.uplynk.com/channel/b880a791bf95426d917a509e0c44796a.m3u8
 #EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Type: Movies" tvg-group="Country: Nigeria;Type: Movies;Language: English",Itage TV (480p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8
-#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: General" tvg-group="Country: Italy;Type: General;Language: Italian",Italia 1
-https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: General" tvg-group="Country: Italy;Type: General;Language: Italian",Italia 1 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
 #EXTINF:-1,Italia 1 HD (720p)
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Entertainment" tvg-group="Country: Italy;Type: Entertainment;Language: Italian",Italia 2 (480p)
-https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Entertainment" tvg-group="Country: Italy;Type: Entertainment;Language: Italian",Italia 2 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Italia2TV (480p)
 http://wms.shared.streamshow.it/italia2/mp4:italia2/playlist.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Italia 7 (576p)
@@ -8752,7 +8712,7 @@ https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbftuhxxs.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Travel" tvg-group="Country: United States;Type: Travel;Language: English;Language: Spanish",Journy (720p)
 https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: News" tvg-group="Country: Brazil;Type: News;Language: Portuguese",Jovem Pan News (720p)
-http://170.83.49.66:8083/JOVEMPANNEWSHD/index.m3u8
+http://186.219.52.187/jp_news/index.m3u8
 #EXTINF:-1,Joy TV (1080p)
 https://ktismaservers.in:3412/live/joytvlive.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",JPD TV [Not 24/7]
@@ -8807,8 +8767,8 @@ https://a-cdn.klowdtv.com/live2/justicecentral_720p/playlist.m3u8
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
 #EXTINF:-1,Juwelo (Germany) (720p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8
-#EXTINF:-1,K2 (720p)
-https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
+#EXTINF:-1,K2 (Italy) (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/k2/index.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: Entertainment" tvg-group="Country: India;Type: Entertainment;Language: English;Language: Hindi;Language: Tamil",K7 Keralam Channel (1080p)
 https://live.skystream.in/live/keralam2742/index.m3u8
 #EXTINF:-1 tvg-country="AT" tvg-language="deu" group-title="Type: Sports" tvg-group="Country: Austria;Type: Sports;Language: German",K19
@@ -8861,8 +8821,6 @@ https://kalemeh.tv/live/hls/gate.php?p=/live/ngrp:kalemeh_all/playlist.m3u8
 https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Lifestyle" tvg-group="Country: United States;Type: Lifestyle;Language: English;Language: Spanish",Kaloopy TV (1080p)
 https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Culture" tvg-group="Country: United Kingdom;Type: Culture;Language: English",Kalsan TV (576p)
-https://ap02.iqplay.tv:8082/iqb8002/ka1s0n/playlist.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Colombia;Type: General;Language: Spanish",Kalu TV (1080p)
 https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: General" tvg-group="Country: Kenya;Type: General;Language: English;Language: Swahili",Kameme TV (1080p)
@@ -8877,10 +8835,8 @@ https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
 #EXTINF:-1 tvg-country="BG" tvg-language="bul" group-title="Type: General" tvg-group="Country: Bulgaria;Type: General;Language: Bulgarian",Kanal 0
 https://old.rn-tv.com/k0/stream.m3u8
-#EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Type: Entertainment" tvg-group="Country: Denmark;Type: Entertainment;Language: Danish",Kanal 4
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686
-#EXTINF:-1,Kanal 5 (Denmark)
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852
+#EXTINF:-1,Kanal 5 (North Macedonia) (360p)
+https://s2.teve.mk/tvstanici/2/playlist.m3u8
 #EXTINF:-1,Kanal 6 (288p)
 https://restreamer1.tnt.ba/hls/kanal6.m3u8
 #EXTINF:-1,Kanal 7 (1080p) [Not 24/7]
@@ -8889,6 +8845,8 @@ https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 #EXTINF:-1 tvg-country="MK" tvg-language="mkd" group-title="Type: General" tvg-group="Country: North Macedonia;Type: General;Language: Macedonian",Kanal 8 (1080p)
 https://tv.kanal8.mk/live/kanal8.m3u8
+#EXTINF:-1,Kanal 9 (1080p)
+http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Religious" tvg-group="Country: Sweden;Type: Religious;Language: Swedish",Kanal 10 Asia (540p)
 http://cdn-kanal10.crossnet.net:1935/kanal10/kanal10asia/playlist.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: General" tvg-group="Country: Turkiye;Type: General;Language: Turkish",Kanal 12 (720p)
@@ -9516,7 +9474,7 @@ https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: General" tvg-group="Country: Peru;Type: General;Language: Aymara;Language: Quechua;Language: Spanish",Latina (1080p)
 http://190.93.224.42/LATINA/index.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: Series" tvg-group="Country: Peru;Type: Series;Language: Aymara;Language: Quechua;Language: Spanish",Latina Clasicos (1080p)
-http://45.171.108.253:8888/LATINA/index.m3u8
+https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: News" tvg-group="Country: Peru;Type: News;Language: Aymara;Language: Quechua;Language: Spanish",Latina Noticias 24/7 (1080p)
 https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: General" tvg-group="Country: Peru;Type: General;Language: Aymara;Language: Quechua;Language: Spanish",Latina Podcast (720p)
@@ -9791,7 +9749,7 @@ https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
 https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Series" tvg-group="Country: United States;Type: Series;Language: English;Language: Spanish",Love & Hip Hop
 https://jmp2.uk/plu-5d51ddf0369acdb278dfb05e.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Outdoor" tvg-group="Country: Canada;Type: Outdoor;Language: English;Language: French",Love Nature (720p)
+#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Documentary" tvg-group="Country: Canada;Type: Documentary;Language: English;Language: French",Love Nature (720p)
 https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 #EXTINF:-1,Love Nature 4K (2160p)
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
@@ -9863,6 +9821,8 @@ https://jmp2.uk/plu-61c19b7785706b00072d421a.m3u8
 https://jmp2.uk/plu-61c1e060197fe600073c1ffb.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Series" tvg-group="Country: Sweden;Type: Series;Language: Swedish",Luksusfellen Sverige
 https://jmp2.uk/plu-61c1e0f1d6d97900076ea16f.m3u8
+#EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",Luna TV Canal 53 (1080p) [Not 24/7]
+https://stream.lunatv.do/hls/prueba.m3u8
 #EXTINF:-1,Luxe TV (1080p)
 http://103.154.3.101:5001/live/1736.m3u8
 #EXTINF:-1 tvg-country="LU" tvg-language="deu,fra,ltz" group-title="Type: Lifestyle" tvg-group="Country: Luxembourg;Type: Lifestyle;Language: German;Language: French;Language: Letzeburgesch",Luxembourg Global Radio TV (1080p)
@@ -10087,8 +10047,8 @@ https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
 http://200.7.219.221:8088/live/livetv/index.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: General" tvg-group="Country: Chile;Type: General;Language: Spanish",Marga Marga TV (720p)
 https://v1.tustreaming.cl/margamargatv/index.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Mexico;Type: Religious;Language: Spanish",Maria Vision (1080p)
-http://200.122.223.13:55000/play/a022/index.m3u8
+#EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Mexico;Type: Religious;Language: Spanish",Maria Vision (360p) [Not 24/7]
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Religious" tvg-group="Country: Italy;Type: Religious;Language: Italian",Maria Vision Italia (1080p)
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:CHANNEL_2/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Religious" tvg-group="Country: United States;Type: Religious;Language: English;Language: Spanish",Maria Vision USA (1080p)
@@ -10725,6 +10685,8 @@ https://soportedvb.click:3400/live/montecristitvlive.m3u8
 https://h.jcp.live.opencaster.com/play_src/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: General" tvg-group="Country: United States;Type: General;Language: English;Language: Spanish",Montgomery Channel (1080p)
 https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Dominican Republic;Type: Music;Language: Spanish",Montones TV (720p)
+https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Culture" tvg-group="Country: Canada;Type: Culture;Language: English;Language: French",Montreal Greek TV (480p)
 http://live.greektv.ca/hls1/greektv.m3u8
 #EXTINF:-1,Moon TV (576p)
@@ -11045,8 +11007,6 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-
 https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8
 #EXTINF:-1,Music Box SD (720p)
 http://antm.dynu.net:14285/rtp/232.84.3.144:9588
-#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Music" tvg-group="Country: Brazil;Type: Music;Language: Portuguese",Music Box Brazil (720p)
-http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8
 #EXTINF:-1 tvg-country="CZ" tvg-language="ces,slk" group-title="Type: Music" tvg-group="Country: Czech Republic;Type: Music;Language: Czech;Language: Slovak",Music Box Classic
 http://88.212.15.50/live/mb_classic/index.m3u8
 #EXTINF:-1 tvg-country="CZ" tvg-language="ces,slk" group-title="Type: Music" tvg-group="Country: Czech Republic;Type: Music;Language: Czech;Language: Slovak",Music Box Dance
@@ -11061,6 +11021,8 @@ http://91.235.165.117:8001/play/a01u/index.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: Music" tvg-group="Country: Spain;Type: Music;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Music TV Granada (1080p) [Not 24/7]
 https://cloudvideo.servers10.com:8081/8032/index.m3u8
+#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",Music TV PL (576p)
+http://edge01.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8
 #EXTINF:-1,MusicPlus TV
 http://88.212.7.14/live/music_plus/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Argentina;Type: Music;Language: Guarani;Language: Spanish",MusicTop (1080p)
@@ -11441,6 +11403,8 @@ https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Movies" tvg-group="Country: United States;Type: Movies;Language: English;Language: Spanish",NEW K.MOVIES (1080p)
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_id=newid_343&tp=samsung_tvplus
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Religious" tvg-group="Country: United Kingdom;Type: Religious;Language: English",New Media TV (720p)
+https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="TH" tvg-language="tha" group-title="Country: Thailand" tvg-group="Country: Thailand;Language: Thai",New TM (1080p)
 https://vdo.plathong.net/flash7253/flash7253/playlist.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: Entertainment" tvg-group="Country: India;Type: Entertainment;Language: English;Language: Hindi;Language: Tamil",New Vision HD (576p)
@@ -11457,7 +11421,7 @@ https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
 https://cdn.pishow.tv/ott/live/1498/master.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: News" tvg-group="Country: India;Type: News;Language: English;Language: Hindi;Language: Tamil",News9Live (1080p)
 https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: News" tvg-group="Country: United States;Type: News;Language: English;Language: Spanish",News12+ Connecticut (1080p)
+#EXTINF:-1,News12+ Connecticut (1080p)
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8
 #EXTINF:-1,News12+ Hudson Valley (1080p)
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8
@@ -12325,7 +12289,7 @@ https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlis
 https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8
 #EXTINF:-1 tvg-country="FI" tvg-language="fin,swe" group-title="Type: General" tvg-group="Country: Finland;Type: General;Language: Finnish;Language: Swedish",Onni TV (720p)
 https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Legislative" tvg-group="Country: Canada;Type: Legislative;Language: English;Language: French",Ontario Parliamentary Network (720p)
+#EXTINF:-1,Ontario Parliamentary Network (720p)
 https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: General" tvg-group="Country: United States;Type: General;Language: English;Language: Spanish",Ontario Public Access Channel (360p)
 https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/ontarioca/G2446_002/playlist.m3u8
@@ -12508,7 +12472,7 @@ http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/inde
 #EXTINF:-1 tvg-country="CM" tvg-language="eng,fra" group-title="Type: News" tvg-group="Country: Cameroon;Type: News;Language: English;Language: French",Panafrican Media TV (480p)
 https://live20.bozztv.com/giatv/giatv-pmtv/pmtv/playlist.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: General" tvg-group="Country: Peru;Type: General;Language: Aymara;Language: Quechua;Language: Spanish",Panamericana TV (1080p)
-http://45.171.108.253:8888/PANAMERICANA/index.m3u8
+http://181.224.200.5:2277/play/kkio/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Argentina;Type: General;Language: Guarani;Language: Spanish",Panc TV (720p) [Not 24/7]
 https://panel.host-live.com:19360/20004/20004.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Colombia;Type: General;Language: Spanish",Panche Television
@@ -12595,8 +12559,8 @@ http://15.204.246.24:8080/PasionesHD/index.m3u8
 https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Entertainment" tvg-group="Country: Italy;Type: Entertainment;Language: Italian",Passione Lotto (300p)
 http://185.63.52.103:8080/hls/passionelotto/1_2/index.m3u8
-#EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",PAT (1080p)
-http://158.172.155.130:8000/play/a0e6/index.m3u8
+#EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",PAT (576p)
+http://186.33.57.100:8000/play/a1vm/index.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Chile;Type: Music;Language: Spanish",Patagonia Radio TV (720p)
 https://video01.logicahost.com.br/grupomedia/grupomedia/playlist.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="ara,heb" group-title="Type: Classic" tvg-group="Country: Israel;Type: Classic;Type: Culture;Language: Arabic;Language: Hebrew",Patefona TV (720p)
@@ -12619,6 +12583,8 @@ https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b0861
 https://hls.keshishhamid.live/hls/stream.m3u8
 #EXTINF:-1,Payvand TV (Iran) (720p) [Not 24/7]
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Religious" tvg-group="Country: United Kingdom;Type: Religious;Language: English",PBC (720p)
+https://144.21.55.147/live/pbc/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: General" tvg-group="Country: United States;Type: General;Language: English;Language: Spanish",PBC Tapesh TV (720p)
 https://iptv.tapesh.tv/tapesh/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Legislative" tvg-group="Country: United States;Type: Legislative;Language: English;Language: Spanish",PBC TV Channel 20 (720p)
@@ -12629,6 +12595,8 @@ http://190.93.224.42/PBO/index.m3u8
 https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Education" tvg-group="Country: United States;Type: Education;Language: English;Language: Spanish",PBS (1080p)
 https://pbs.lls.cdn.pbs.org/est/index.m3u8
+#EXTINF:-1,PBS KCET
+https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
 #EXTINF:-1,PBS KETS
 https://ketsdt.lls.pbs.org/out/v1/03c094dbd7874a4a8c3fe9fb10081bdb/index.m3u8
 #EXTINF:-1,PBS KHET (1080p) [Not 24/7]
@@ -12841,11 +12809,9 @@ https://toy.vcdn.fyi/placid/index.m3u8
 https://live-evg8.tv360.bitel.com.pe/bitel/planeatvSRT/playlist.m3u8
 #EXTINF:-1 tvg-country="PA" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Panama;Type: Music;Language: Spanish",Planet 100.9 FM (1080p)
 https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Comedy" tvg-group="Country: United Kingdom;Type: Comedy;Language: English",Planet Fun (1080p)
-http://66.102.126.10:8000/play/a02k/index.m3u8
 #EXTINF:-1 tvg-country="EC" tvg-language="spa" group-title="Type: General" tvg-group="Country: Ecuador;Type: General;Language: Spanish",Planeta Channel [Not 24/7]
 https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Country: Canada" tvg-group="Country: Canada;Language: English;Language: French",Planete+ Canada
+#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Documentary" tvg-group="Country: Canada;Type: Documentary;Language: English;Language: French",Planete+ Canada
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: Education" tvg-group="Country: Spain;Type: Education;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Platzi TV (1080p)
 https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
@@ -13757,7 +13723,7 @@ https://mc.servidor.stream:19360/8244/8244.m3u8
 https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8
 #EXTINF:-1,Prime (Syria) (1080p)
 https://cdn.bestream.io/prime/prime.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Country: Canada" tvg-group="Country: Canada;Language: English;Language: French",Prime Asia TV (1080p)
+#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: General" tvg-group="Country: Canada;Type: General;Language: English;Language: French",Prime Asia TV (1080p)
 http://primeasia.selfip.net/Samsung/index.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Entertainment" tvg-group="Country: Canada;Type: Entertainment;Language: English;Language: French",Prime Canada TV (720p) [Not 24/7]
 http://cdn27.live247stream.com/primecanada/247/primecanada/stream1/playlist.m3u8
@@ -13999,8 +13965,6 @@ https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 #EXTINF:-1 tvg-country="NG" tvg-language="eng" group-title="Country: Nigeria" tvg-group="Country: Nigeria;Language: English",Quest TV (240p) [Not 24/7]
 https://media2.streambrothers.com:19360/8028/8028.m3u8
-#EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Music" tvg-group="Country: Argentina;Type: Music;Language: Guarani;Language: Spanish",Quiero Musica en mi Idioma (1080p)
-http://158.172.155.130:8000/play/a00a/index.m3u8
 #EXTINF:-1 tvg-country="CR" tvg-language="spa" group-title="Country: Costa Rica" tvg-group="Country: Costa Rica;Language: Spanish",Quince UCR (720p) [Not 24/7]
 http://163.178.170.127:1935/quinceucr/quinceucr/playlist.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Religious" tvg-group="Country: Canada;Type: Religious;Language: English;Language: French",Quo Vadis TV (720p)
@@ -14033,12 +13997,16 @@ https://stream.kaztrk.kz/regional/kyzylordatv/index.m3u8
 https://jmp2.uk/plu-698ddf5a8c21a5f2d64c14a8.m3u8
 #EXTINF:-1 tvg-country="AT" tvg-language="deu" group-title="Country: Austria" tvg-group="Country: Austria;Language: German",R9 (720p) [Not 24/7]
 https://ms01.w24.at/R9/smil:liveeventR9.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",R101 TV (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8
 #EXTINF:-1 tvg-country="TH" tvg-language="tha" group-title="Type: Education" tvg-group="Country: Thailand;Type: Education;Language: Thai",R Channel
 http://180.180.243.239/streams/3/hls
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Country: India" tvg-group="Country: India;Language: English;Language: Hindi;Language: Tamil",R Plus (1080p)
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Country: India" tvg-group="Country: India;Language: English;Language: Hindi;Language: Tamil",R Plus Gold (1080p)
 https://stream.ottlive.co.in/rplusgold/index.m3u8
+#EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",R Television (720p) [Not 24/7]
+https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8
 #EXTINF:-1,R&E TV (480p) [Not 24/7]
 https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",RA Television (720p)
@@ -14187,8 +14155,8 @@ https://radiojnd.cdn.hostin.cc/radiojnd/playlist.m3u8
 https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Radio Kollasuyo (720p)
 https://azura2.bitstreaming.net/hls/kollasuyo3/live.m3u8
-#EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Colombia;Type: Music;Language: Spanish",Radio La Kalle 96.9 FM Bogota (1080p)
-http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
+#EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Colombia;Type: Music;Language: Spanish",Radio La Kalle 96.9 FM Bogota (720p)
+https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 #EXTINF:-1 tvg-country="EC" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Ecuador;Type: Entertainment;Language: Spanish",Radio La Nueva 97.7 FM Tulcan (1080p)
 https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Chile;Type: Music;Language: Spanish",Radio La Serena TV (720p)
@@ -14399,24 +14367,30 @@ https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playli
 https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=746966
 #EXTINF:-1,Rai 4 HD (720p)
 http://team-tv.co:81/rai4/index.m3u8
-#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Rai 5 (576p)
-http://team-tv.co:81/rai5/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Rai 5 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Rai Gulp (1080p)
 http://5.180.164.197:8080/RAIGULP/index.m3u8
 #EXTINF:-1,Rai Italia North Americas (1080p)
 http://138.59.177.78:9999/play/a0gf/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Movies" tvg-group="Country: Italy;Type: Movies;Language: Italian",Rai Movie (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
 #EXTINF:-1,Rai Movie HD (1080p)
 http://team-tv.co:81/raimovie/index.m3u8
-#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: News" tvg-group="Country: Italy;Type: News;Language: Italian",Rai News 24 (720p)
-https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: News" tvg-group="Country: Italy;Type: News;Language: Italian",Rai News 24 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8
 #EXTINF:-1,Rai News 24 HD (1080p)
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Rai Premium (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Education" tvg-group="Country: Italy;Type: Education;Language: Italian",Rai Scuola (576p)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Sports" tvg-group="Country: Italy;Type: Sports;Language: Italian",Rai Sport (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Rai Storia (1080p)
 http://team-tv.co:81/raistoria/index.m3u8
-#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Kids" tvg-group="Country: Italy;Type: Kids;Language: Italian",Rai Yoyo (720p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Kids" tvg-group="Country: Italy;Type: Kids;Language: Italian",Rai Yoyo (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Country: Kenya" tvg-group="Country: Kenya;Language: English;Language: Swahili",Raia TV (720p) [Not 24/7]
 https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Country: United States" tvg-group="Country: United States;Language: English;Language: Spanish",Rainbow Ruby (720p)
@@ -14642,7 +14616,7 @@ https://2-fss-2.streamhoster.com/pl_120/200226-1449024-1/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: General" tvg-group="Country: Brazil;Type: General;Language: Portuguese",Rede Brasil (1080p)
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Country: Brazil" tvg-group="Country: Brazil;Language: Portuguese",Rede CNT Rio de Janeiro (720p)
-http://170.83.49.66:8083/REDECNTHD/index.m3u8
+http://170.84.165.204/CNT_HD/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Country: Brazil" tvg-group="Country: Brazil;Language: Portuguese",Rede Familia (720p)
 http://186.219.52.187/rede_familia/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Country: Brazil" tvg-group="Country: Brazil;Language: Portuguese",Rede Globo (1080p)
@@ -14779,6 +14753,8 @@ https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playli
 https://d39nqr4d4h6cv6.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Auto" tvg-group="Country: United States;Type: Auto;Type: Sports;Type: Outdoor;Type: Series;Language: English;Language: Spanish",REV'N Action (720p)
 https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
+#EXTINF:-1,Revelation TV (720p)
+https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Country: United States" tvg-group="Country: United States;Language: English;Language: Spanish",Revolt (720p)
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Lifestyle" tvg-group="Country: United States;Type: Lifestyle;Language: English;Language: Spanish",Revry (1080p)
@@ -14797,6 +14773,8 @@ https://eu1.servers10.com:8081/8090/index.m3u8
 https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: General" tvg-group="Country: Germany;Type: General;Language: German",RFH (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/RFH_high/playlist.m3u8
+#EXTINF:-1,RFM TV (504p)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: General" tvg-group="Country: Germany;Type: General;Language: German",RFO (1080p)
 https://stream01.stream.welocal.world/stream/fhd-rfo_66876/ngrp:stream_all/playlist.m3u8
 #EXTINF:-1 tvg-country="PT" tvg-language="por" group-title="Type: Music" tvg-group="Country: Portugal;Type: Music;Language: Portuguese",RFPtv (360p)
@@ -14883,6 +14861,8 @@ https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: News" tvg-group="Country: Dominican Republic;Type: News;Language: Spanish",RNN (720p) [Not 24/7]
 https://live.obitv.com.do/canal27.m3u8
+#EXTINF:-1,RNN DOS (1080p)
+https://live.obitv.com.do/canal67.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Entertainment" tvg-group="Country: United States;Type: Entertainment;Language: English;Language: Spanish",Roar (1080p)
 https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
 #EXTINF:-1,Roar KCWX (720p) [Not 24/7]
@@ -15979,8 +15959,20 @@ https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Kids" tvg-group="Country: United States;Type: Kids;Language: English;Language: Spanish",Skwad Play (1080p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Sky Arte (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
+#EXTINF:-1,Sky Cinema Comedy (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+#EXTINF:-1,Sky Cinema Drama (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
+#EXTINF:-1,Sky Crime (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+#EXTINF:-1,Sky Documentaries (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
 #EXTINF:-1 tvg-country="MK" tvg-language="mkd" group-title="Type: Music" tvg-group="Country: North Macedonia;Type: Music;Language: Macedonian",Sky Folk TV (720p) [Not 24/7]
 https://eu.live.skyfolk.mk/live.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Sky Investigation (1080p) [Not 24/7]
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Sky Kids (720p)
 http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 #EXTINF:-1,Sky News
@@ -16001,22 +15993,32 @@ https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",Sky News Urdu (720p)
 https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Weather" tvg-group="Country: United Kingdom;Type: Weather;Language: English",Sky News Weather (720p)
-https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Movies" tvg-group="Country: Italy;Type: Movies;Language: Italian",Sky Primafila 1 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Movies" tvg-group="Country: Italy;Type: Movies;Language: Italian",Sky Primafila 2 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Movies" tvg-group="Country: Italy;Type: Movies;Language: Italian",Sky Primafila 4 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Movies" tvg-group="Country: Italy;Type: Movies;Language: Italian",Sky Primafila 5 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Movies" tvg-group="Country: Italy;Type: Movies;Language: Italian",Sky Primafila 10 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Movies" tvg-group="Country: Italy;Type: Movies;Language: Italian",Sky Primafila 16 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: Australia;Type: Sports;Language: English",Sky Racing 1 (720p)
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: Australia;Type: Sports;Language: English",Sky Racing 2 (720p)
 https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8
-#EXTINF:-1,Sky Sport F1 (Italy)
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Series" tvg-group="Country: Italy;Type: Series;Language: Italian",Sky Serie (1080p) [Not 24/7]
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Sports" tvg-group="Country: Italy;Type: Sports;Language: Italian",Sky Sport Max (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: Sports" tvg-group="Country: Italy;Type: Sports;Language: Italian",Sky Sport Moto GP (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Sports" tvg-group="Country: Mexico;Type: Sports;Language: Spanish",Sky Sports 1 (1080p)
 http://45.228.234.9:8000/play/a06b/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Sports" tvg-group="Country: Mexico;Type: Sports;Language: Spanish",Sky Sports 2 (1080p)
 http://200.115.120.1:8000/play/ca82266/index.m3u8
-#EXTINF:-1,Sky Sports Football
-https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
-#EXTINF:-1,Sky Sports News (Ireland) (720p)
-http://92.118.39.47:8081/skyarena/index.m3u8
 #EXTINF:-1,SkyShowtime 1
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
 #EXTINF:-1,SkyShowtime 2
@@ -16153,7 +16155,7 @@ http://27.124.71.27/Sony_Aath/index.m3u8
 https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8
 #EXTINF:-1,Sony Channel (Argentina) (1080p)
 http://138.121.15.230:9002/SONY/index.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Movies" tvg-group="Country: United States;Type: Movies;Language: English;Language: Spanish",Sony Channel Andes (1080p)
+#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Entertainment" tvg-group="Country: United States;Type: Entertainment;Language: English;Language: Spanish",Sony Channel Andes (1080p)
 http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1,Sony Channel Andes HD (1080p)
 https://cdnbarinas.tvzamora.com/sony/index.m3u8
@@ -16811,8 +16813,12 @@ https://customer-1drvoydzrkhpnbh4.cloudflarestream.com/64f76b07446d5d8801c4b9f61
 http://88.212.15.50/live/svoboda/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",Svoyo TV (1080p)
 https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Country: Sweden" tvg-group="Country: Sweden;Language: Swedish",SVT1 (720p)
+http://edge01.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
 #EXTINF:-1,SVT1 HD (1080p)
 https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Country: Sweden" tvg-group="Country: Sweden;Language: Swedish",SVT2 (720p)
+http://edge01.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
 #EXTINF:-1,SVT2 HD (1080p)
 https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: News" tvg-group="Country: India;Type: News;Language: English;Language: Hindi;Language: Tamil",Swadesh News (720p)
@@ -16883,8 +16889,6 @@ https://cdn.pishow.tv/ott/live/385/master.m3u8
 https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
 #EXTINF:-1 tvg-country="BD" tvg-language="ben" group-title="Type: Sports" tvg-group="Country: Bangladesh;Type: Sports;Language: Bengali",T Sports (1080p)
 https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Series" tvg-group="Country: Canada;Type: Series;Language: English;Language: French",T+E (720p)
-http://185.246.209.113/T+E/index.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Country: Chile" tvg-group="Country: Chile;Language: Spanish",T-Vinet (480p)
 https://unlimited1-us.dps.live/inet2/inet2.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="SK" tvg-language="slk,ces" group-title="Country: Slovakia" tvg-group="Country: Slovakia;Language: Slovak;Language: Czech",TA3
@@ -17031,9 +17035,9 @@ https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 http://186.33.57.100:8000/play/a2bd/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: News" tvg-group="Country: Brazil;Type: News;Language: Portuguese",TCM 10 HD (1080p)
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
-#EXTINF:-1,TCM (720p)
-https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1,TCM West (720p)
+#EXTINF:-1,TCM (Spain) (1080p)
+http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+#EXTINF:-1,TCM (United States) West (720p)
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: Movies" tvg-group="Country: France;Type: Movies;Language: French",TCM Cinema (720p)
 http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
@@ -17121,8 +17125,6 @@ https://live.tele7abc.ro/hls/stream/index.m3u8
 https://live.tele7music.ro/hls/stream/index.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Tele Abruzzo (384p)
 http://uk4.streamingpulse.com:1935/TeleabruzzoTV/TeleabruzzoTV/playlist.m3u8
-#EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Culture" tvg-group="Country: Colombia;Type: Culture;Language: Spanish",Tele Amiga (720p)
-http://200.122.223.13:55000/play/tele-amiga-ses-6/index.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",Tele Azul (720p) [Not 24/7]
 https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Entertainment" tvg-group="Country: United States;Type: Entertainment;Language: English;Language: Spanish",Tele Boston (480p)
@@ -17185,8 +17187,6 @@ https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
 http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Education" tvg-group="Country: Mexico;Type: Education;Language: Spanish",Tele UV [Not 24/7]
 https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
-#EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Colombia;Type: Religious;Language: Spanish",Tele Vid (1080p)
-http://200.122.223.13:55000/play/a01n/index.m3u8
 #EXTINF:-1 tvg-country="MQ" tvg-language="fra" group-title="Type: Music" tvg-group="Country: Martinique;Type: Music;Language: French",Tele Zoukla
 https://vdo.pro-fhi.net:3228/stream/play.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: General" tvg-group="Country: Italy;Type: General;Language: Italian",Teleacras (576p)
@@ -17201,8 +17201,6 @@ https://pantera1-100gb-cl-movistar.dps.live/teleangol/teleangol.smil/playlist.m3
 https://pantera1-100gb-cl-movistar.dps.live/teleangolradio/teleangolradio.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Colombia;Type: General;Language: Spanish",Teleantioquia (1080p)
 http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
-#EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Colombia;Type: General;Language: Spanish",Teleantioquia Plus (1080p)
-http://200.122.223.13:55000/play/teleantioquia-go-tdt/index.m3u8
 #EXTINF:-1 tvg-country="VE" tvg-language="spa" group-title="Type: General" tvg-group="Country: Venezuela;Type: General;Language: Spanish",TeleAragua (480p)
 http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",TeleArena (480p)
@@ -17259,8 +17257,6 @@ https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Argentina;Type: General;Language: Guarani;Language: Spanish",Telefe (720p)
 http://181.224.255.210:8001/play/a0q5
-#EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Argentina;Type: General;Language: Guarani;Language: Spanish",Telefe Buenos Aires (1080p)
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Country: Argentina" tvg-group="Country: Argentina;Language: Guarani;Language: Spanish",Telefe Internacional (1080p)
 http://200.115.120.1:8000/play/ca016/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Country: Argentina" tvg-group="Country: Argentina;Language: Guarani;Language: Spanish",Telefe Rosario (720p)
@@ -17275,8 +17271,8 @@ http://wms.shared.streamshow.it/telefoggia/mp4:telefoggia/playlist.m3u8
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",Telefriuli (1080p)
 https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8
-#EXTINF:-1,Telefuturo (1080p)
-http://158.172.217.18:8000/play/a0ns/index.m3u8
+#EXTINF:-1,Telefuturo (Dominican Republic) (480p) [Not 24/7]
+https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: General" tvg-group="Country: Spain;Type: General;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Teleganes (720p)
 https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: News" tvg-group="Country: Italy;Type: News;Language: Italian",Telegela 647 (720p)
@@ -17291,8 +17287,8 @@ http://186.148.196.100:8000/play/a01s
 http://190.61.55.34:2401/play/a06t/index.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",Teleimpacto (720p) [Not 24/7]
 https://vpss2003.streamprolive.com/hls/live.m3u8
-#EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Colombia;Type: General;Language: Spanish",Teleislas (720p)
-http://190.61.47.54:8000/play/a015/index.m3u8
+#EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Colombia;Type: General;Language: Spanish",Teleislas (576p)
+http://181.78.211.244:8005/play/a08d/index.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: News" tvg-group="Country: Italy;Type: News;Language: Italian",Telejato (720p)
 https://telejato.liberotratto.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",Telekanal Krasnodar (1080p)
@@ -17465,6 +17461,8 @@ https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
 https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",TeleTusciaSabina 2000 (576p) [Not 24/7]
 http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/playlist.m3u8
+#EXTINF:-1,Teleuniverso (480p) [Not 24/7]
+https://canalesdominicanos.live/s.php?c=029&f=stream.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: General" tvg-group="Country: Italy;Type: General;Language: Italian",Televallo (576p)
 https://5cbd3bc28341f.streamlock.net:444/televallo/live/playlist.m3u8
 #EXTINF:-1 tvg-country="VE" tvg-language="spa" group-title="Type: General" tvg-group="Country: Venezuela;Type: General;Language: Spanish",Televen (1080p)
@@ -17573,6 +17571,8 @@ http://31.148.48.15/Terra_HD/index.m3u8
 https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Outdoor" tvg-group="Country: Brazil;Type: Outdoor;Language: Portuguese",Terra Viva (720p)
 http://45.177.114.115/TERRAVIVA/index.m3u8
+#EXTINF:-1,TET (1080p)
+http://edge01.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Country: France" tvg-group="Country: France;Language: French",Teva (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: General" tvg-group="Country: Peru;Type: General;Language: Aymara;Language: Quechua;Language: Spanish",Teve Empresa (720p)
@@ -17665,7 +17665,7 @@ https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch4/video.m3u8
 https://jmp2.uk/plu-66e2a94d167a8b000813485d.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Music" tvg-group="Country: United States;Type: Music;Language: English;Language: Spanish",The Country Network (1080p)
 https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Country: Canada" tvg-group="Country: Canada;Language: English;Language: French",The Cowboy Channel Canada (1080p)
+#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Sports" tvg-group="Country: Canada;Type: Sports;Language: English;Language: French",The Cowboy Channel Canada (1080p)
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 #EXTINF:-1,The CW WWBT (1080p)
 https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8
@@ -17925,8 +17925,6 @@ https://fuel-streaming-prod01.fuelmedia.io/v1/sem/cb165faa-41c9-42ad-83ee-ad5ca9
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/b29d27bb-88af-42d1-937a-5bdf76b71c17.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Series" tvg-group="Country: Mexico;Type: Series;Language: Spanish",Tlnovelas Latin America (1080p)
 http://138.121.15.230:9002/TELENOVELAS/index.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Series" tvg-group="Country: Mexico;Type: Series;Language: Spanish",Tlnovelas Mexico (1080p)
-http://167.249.23.102:8000/play/a0g8/index.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Type: General" tvg-group="Country: Italy;Type: General;Language: Italian",TLT Molise (1080p)
 https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 #EXTINF:-1 tvg-country="ML" tvg-language="fra" group-title="Type: General" tvg-group="Country: Mali;Type: General;Language: French",TM1 TV (360p) [Not 24/7]
@@ -17947,9 +17945,7 @@ https://live.teleradiocom.tj/9/3m.m3u8
 https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8
 #EXTINF:-1 tvg-country="NI" tvg-language="spa" group-title="Type: General" tvg-group="Country: Nicaragua;Type: General;Language: Spanish",TN8 (1080p)
 https://streamingcws30.com/tn8/videotn8/playlist.m3u8
-#EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: News" tvg-group="Country: Argentina;Type: News;Language: Guarani;Language: Spanish",TN (1080p)
-http://158.172.155.130:8000/play/a0dp/index.m3u8
-#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",TNA Wrestling Channel (720p)
+#EXTINF:-1,TNA Wrestling Channel (720p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Chile;Type: Religious;Language: Spanish",TNE (720p) [Not 24/7]
 https://v2.tustreaming.cl/tnetv/index.m3u8
@@ -17977,10 +17973,8 @@ http://45.153.24.78/TNT/index.m3u8
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-country="BA" tvg-language="bos,hrv,srp" group-title="Type: Kids" tvg-group="Country: Bosnia and Herzegovina;Type: Kids;Language: Bosnian;Language: Croatian;Language: Serbian",TNT Kids TV (288p)
 https://restreamer1.tnt.ba/hls/tntkids.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: General" tvg-group="Country: United States;Type: General;Language: English;Language: Spanish",TNT Latin America (1080p)
+#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Entertainment" tvg-group="Country: United States;Type: Entertainment;Language: English;Language: Spanish",TNT Latin America (1080p)
 http://45.171.64.30:6060/play/a03i/index.m3u8
-#EXTINF:-1,TNT Latin America Argentina (1080p)
-http://45.134.141.161:2200/ARG/TNT/index.m3u8
 #EXTINF:-1,TNT Latin America Brazil (720p)
 https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
 #EXTINF:-1,TNT Latin America Colombia (1080p)
@@ -17988,7 +17982,7 @@ http://181.78.211.244:8005/play/a09g/index.m3u8
 #EXTINF:-1,TNT Latin America Pacific (1080p)
 https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Series" tvg-group="Country: United States;Type: Series;Language: English;Language: Spanish",TNT Novelas (1080p)
-http://158.172.155.130:8000/play/a0at/index.m3u8
+http://190.93.224.42/TNT-NOVELAS/index.m3u8
 #EXTINF:-1,TNT Novelas Brazil (720p)
 https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Series" tvg-group="Country: United States;Type: Series;Language: English;Language: Spanish",TNT Series Latin America (1080p)
@@ -18015,6 +18009,8 @@ https://d37kx062o4ii0p.cloudfront.net/master.m3u8
 https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: Series" tvg-group="Country: Spain;Type: Series;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",Todo Novelas (1080p)
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",Together TV
+https://d1uw9hvdgmm030.cloudfront.net/v1/master/8a60d8d801256399c3819ed2744d4bbee0de11a6/TTV_Website_Desktop/0c33ef5f1fd4407db5f78d488a6718cf/index.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: News" tvg-group="Country: India;Type: News;Language: English;Language: Hindi;Language: Tamil",TOI Global (1080p)
 https://live.sli.ke/live/npnhm84gz9/master.m3u8
 #EXTINF:-1 tvg-country="TJ" tvg-language="rus,tgk" group-title="Type: General" tvg-group="Country: Tajikistan;Type: General;Language: Russian;Language: Tajik",Tojikiston (1080p)
@@ -18147,8 +18143,6 @@ https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 https://edge.enhdtv.com/8064/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Country: Mexico" tvg-group="Country: Mexico;Language: Spanish",Transmedia Television Morelia (614p)
 http://streamingcws20.com:1935/tmtv/videotmtv/playlist.m3u8
-#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Travel" tvg-group="Country: Brazil;Type: Travel;Language: Portuguese",Travel Box Brazil (720p)
-http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8
 #EXTINF:-1,Travel Channel (Czech Republic)
 http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Travel" tvg-group="Country: United Kingdom;Type: Travel;Language: English",Travel Channel EMEA (720p)
@@ -18309,6 +18303,8 @@ https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
 https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Dominican Republic;Type: Entertainment;Language: Spanish",Turismo HD (720p) [Not 24/7]
 https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
+#EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: Travel" tvg-group="Country: Dominican Republic;Type: Travel;Language: Spanish",Turismo RDTV (720p) [Not 24/7]
+https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
 #EXTINF:-1 tvg-country="CL" tvg-language="spa" group-title="Type: Travel" tvg-group="Country: Chile;Type: Travel;Language: Spanish",Turismo Travel TV
 https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Travel" tvg-group="Country: Mexico;Type: Travel;Language: Spanish",Turistik TV (720p)
@@ -18339,20 +18335,12 @@ http://212.2.225.30:1935/live/site.stream/playlist.m3u8
 https://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269_adaptive.m3u8
 #EXTINF:-1,TV2 (Algeria) (1080p)
 http://185.9.2.18/chid_347/index.m3u8
-#EXTINF:-1,TV 2
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2646088747
 #EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Country: Denmark" tvg-group="Country: Denmark;Language: Danish",TV 2/Bornholm (1080p) [Not 24/7]
 https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8
 #EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Country: Denmark" tvg-group="Country: Denmark;Language: Danish",TV 2 Fyn (1080p)
 https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd
-#EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Type: News" tvg-group="Country: Denmark;Type: News;Language: Danish",TV 2 News
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566
-#EXTINF:-1 tvg-country="DK" tvg-language="dan" group-title="Type: Sports" tvg-group="Country: Denmark;Type: Sports;Language: Danish",TV 2 Sport
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942
 #EXTINF:-1,TV3 (Algeria) (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
-#EXTINF:-1,TV3+
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3897746736
 #EXTINF:-1 tvg-country="ES" tvg-language="spa,cat,eus,glg" group-title="Type: General" tvg-group="Country: Spain;Type: General;Type: Public;Language: Spanish;Language: Catalan;Language: Basque;Language: Galician",TV3CAT (1080p)
 https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: General" tvg-group="Country: Brazil;Type: General;Language: Portuguese",TV 3 Curitiba (720p)
@@ -18393,9 +18381,9 @@ http://103.190.232.129/stream/tvb/pacifique/master.m3u8?p=967e33767f592e1aaf3d40
 http://103.190.232.129/stream/tvb/style/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: News" tvg-group="Country: India;Type: News;Language: English;Language: Hindi;Language: Tamil",TV5 News (576p)
 https://cdn.pishow.tv/ott/live/387/master.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Country: Canada" tvg-group="Country: Canada;Language: English;Language: French",TV5 Quebec Canada (1080p)
+#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Culture" tvg-group="Country: Canada;Type: Culture;Type: General;Language: English;Language: French",TV5 Quebec Canada (1080p)
 http://23.133.220.149/TV5/index.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Country: Canada" tvg-group="Country: Canada;Language: English;Language: French",TV5 Unis
+#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: General" tvg-group="Country: Canada;Type: General;Language: English;Language: French",TV5 Unis
 http://23.133.220.149/Unis_TV/index.m3u8
 #EXTINF:-1,TV6 (1080p)
 http://57.128.210.196:8080/160/index.m3u8
@@ -19094,7 +19082,7 @@ https://ncdn.telewebion.ir/nava/live/playlist.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="ita" group-title="Country: Italy" tvg-group="Country: Italy;Language: Italian",TVA Vicenza (720p)
 http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Outdoor" tvg-group="Country: Colombia;Type: Outdoor;Language: Spanish",TVAgro (1080p)
-http://190.61.47.54:8000/play/a01k/index.m3u8
+http://186.33.57.100:8000/play/a1t8/index.m3u8
 #EXTINF:-1 tvg-country="VN" tvg-language="vie" group-title="Type: General" tvg-group="Country: Vietnam;Type: General;Language: Vietnamese",TVB Vietnam (1080p)
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: News" tvg-group="Country: Taiwan;Type: News;Language: Chinese",TVBS News
@@ -19693,7 +19681,7 @@ http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
 http://38.134.250.110:8000/play/a006/index.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Country: Peru" tvg-group="Country: Peru;Language: Aymara;Language: Quechua;Language: Spanish",Universitaria TV (720p)
 https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Country: United States" tvg-group="Country: United States;Language: English;Language: Spanish",Univision (1080p)
+#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: General" tvg-group="Country: United States;Type: General;Language: English;Language: Spanish",Univision (1080p)
 https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
 #EXTINF:-1,Univision KMEX-DT (1080p)
 https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
@@ -19701,7 +19689,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u
 https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8
 #EXTINF:-1,Univision WLTV-DT (720p)
 http://168.228.44.241:9997/play/a09d/index.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Country: Mexico" tvg-group="Country: Mexico;Language: Spanish",Univision Latin America (1080p)
+#EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: General" tvg-group="Country: Mexico;Type: General;Language: Spanish",Univision Latin America (1080p)
 http://138.121.15.230:9002/UNIVISION/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Series" tvg-group="Country: United States;Type: Series;Language: English;Language: Spanish",Univision Tlnovelas (1080p)
 http://45.6.4.35/TELENOVELAS/index.m3u8
@@ -19787,10 +19775,12 @@ https://d1rc86nwwc9fag.cloudfront.net/140622/v6newsdev/playlist.m3u8?hdnts=st=17
 http://186.148.196.100:8000/play/a02z
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Kids" tvg-group="Country: Russia;Type: Kids;Language: Russian",V gostyakh u skazki (576p)
 https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Series" tvg-group="Country: Sweden;Type: Series;Language: Swedish",V Series
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771
-#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Golf
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Golf (540p)
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Motor (1080p)
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Vinter (1080p)
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
 #EXTINF:-1 tvg-country="PT" tvg-language="por" group-title="Type: General" tvg-group="Country: Portugal;Type: General;Language: Portuguese",V+ TVI (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: Music" tvg-group="Country: India;Type: Music;Language: English;Language: Hindi;Language: Tamil",Vaanavil TV (720p)
@@ -20001,7 +19991,7 @@ http://193.33.39.108:9000/play/a05r
 http://92.114.85.87:8010/play/a00a/index.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-language="fra" group-title="Type: General" tvg-group="Country: France;Type: General;Language: French",viaTelePaese (720p)
 https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
-#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Country: United States" tvg-group="Country: United States;Language: English;Language: Spanish",VICE TV (1080p)
+#EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Documentary" tvg-group="Country: United States;Type: Documentary;Language: English;Language: Spanish",VICE TV (1080p)
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Religious" tvg-group="Country: United States;Type: Religious;Language: English;Language: Spanish",Vida Mejor TV (480p)
 https://tgn.bozztv.com/betterlife/bettervida/bettervida/index.m3u8
@@ -20425,7 +20415,7 @@ https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
 https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Series" tvg-group="Country: United States;Type: Series;Language: English;Language: Spanish",Wild at Heart
 https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Country: Canada" tvg-group="Country: Canada;Language: English;Language: French",Wild TV (1080p)
+#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Outdoor" tvg-group="Country: Canada;Type: Outdoor;Language: English;Language: French",Wild TV (1080p)
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 #EXTINF:-1 tvg-country="ZA" tvg-language="afr,eng,nbl,nso,sot,ssw,tsn,tso,ven,xho,zul" group-title="Type: Outdoor" tvg-group="Country: South Africa;Type: Outdoor;Type: Relax;Type: Documentary;Type: Education;Language: Afrikaans;Language: English;Language: South Ndebele;Language: Northern Sotho;Language: Southern Sotho;Language: Swati;Language: Tswana;Language: Tsonga;Language: Venda;Language: Xhosa;Language: Zulu",WildEarth (1080p)
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
@@ -20485,6 +20475,8 @@ https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="eng,spa" group-title="Type: Education" tvg-group="Country: United States;Type: Education;Language: English;Language: Spanish",World Channel (1080p)
 https://world.lls.pbs.org/index.m3u8
+#EXTINF:-1,World Channel KOCE-TV
+https://world.lls.pbs.org/index_720p.m3u8
 #EXTINF:-1,World Channel WGTV (1080p)
 https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
 #EXTINF:-1 tvg-country="TH" tvg-language="tha" group-title="Type: Entertainment" tvg-group="Country: Thailand;Type: Entertainment;Language: Thai",World Entertainment TV 42
@@ -21097,7 +21089,7 @@ https://dpv6ceilvhyrw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da6
 https://amg00276-aenetwork-amg00276c29-lg-gb-9518.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00276-aetelevisionnetworksfast-wwesuperstarcentralsubfeed-lggb/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]
 #EXTINF:-1 tvg-logo="https://media.tvup.cloud/canales/generic_cd_6294d284c044ca001e71987d.png?width=200&height=200" tvg-country="US" tvg-language="eng,spa" group-title="Type: Sports" tvg-group="Country: United States;Type: Sports;Language: English;Language: Spanish",MMA TV
 https://daiconnect.com/live/hls/tvup/lg-mma/.m3u8?DID=[DEVICE_ID]&DAdID=[IFA]&DAdIDT=[IFA_TYPE]&ULAdT=[LMT]&UDNS=[DNS]&UUA=[UA]&UIP=[IP]&UGDPR=[GDPR]&USrGDPRC=[GDPR_CONSENT]&Ucntr=[COUNTRY]&UPP=[US_PRIVACY]&ApStURL=[APP_STOREURL]&ApBdl=[APP_BUNDLE]&ApNm=[APP_NAME]&ApV=[APP_VERSION]&DT=[DEVICE_TYPE]&DMk=[DEVICE_MAKE]&DMdl=[DEVICE_MODEL]&VwSz=[VIEWSIZE]&FCK=[FCK]
-#EXTINF:-1 tvg-name="TNA Wrestling Channel" tvg-logo="https://media.unreel.me/prod/sportsplus/logo/67c2dd14-d8c7-47fa-99e5-452f2715e404" tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish", TNA Wrestling Channel
+#EXTINF:-1 tvg-name="TNA Wrestling Channel" tvg-logo="https://media.unreel.me/prod/sportsplus/logo/67c2dd14-d8c7-47fa-99e5-452f2715e404" group-title="KIDS", TNA Wrestling Channel
 https://amg00966-amg00966c1-freelivesports-emea-7712.playouts.now.amagi.tv/playlist/amg00966-anthem-tnawrestling-freelivesportsemea/playlist.m3u8?channel_name=TNA%20Wrestling%20Channel&content_genre=Martial%20Arts%2CSport%2CWrestling&ic=IAB17%2CIAB17-20&provider=FreeLiveSports&us_privacy=[US_PRIVACY]&gdpr=[GDPR]&gdpr_consent=[CONSENT_STRING]&coppa=0&content_livestream=1&p=sportstribal&url=[REF]&lmt=[LAT]&did=[DEVICE_ID]
 #EXTINF:-1  tvg-id="448" tvg-name="24/7: Batman (1966)" tvg-logo="http://icons.tw:8080/images/fbf9562059527ed2075e3e61bf7439c6.jpg" group-title="KIDS",Batman (1966)
 http://hostengine.live:2086/live/Tkarymom1/Reggine1/223956.m3u8
@@ -22175,7 +22167,7 @@ http://23.237.104.106:8080/USA_ION/index.m3u8
 http://176.65.153.4:4004/play/a07n/index.m3u8
 #EXTINF:-1 tvg-chno="104" tvg-id="Lifetime.HD.us2" tvg-name="Lifetime" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10918_dark_360w_270h.png" group-title="USA ENTERTAINMENT",Lifetime
 https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cb247/playlist.m3u8?token=NmEyODhkMjc4MWQ4MTkyYmI3NmNiMjQ3OjE3OTAyMTUyMTE1MjY6Y2RubGl2ZXR2LnR2Ojg0ZDY2YjFlZWYxNzJkZDUuMWU3NTA1MGFmY2E2Mjk5NTQwMjAyNjYxZGQwNDY3NmUwODdiMmMzNjEzNWZhMzJjZDQ4Y2RmYmM2YmZhOGRmYQ
-#EXTINF:-1 tvg-chno="105" tvg-id="LMN.HD.us2" tvg-name="Lifetime Movie Network" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18480_dark_360w_270h.png" tvg-country="AU" tvg-language="eng" group-title="Type: Movies" tvg-group="Country: Australia;Type: Movies;Language: English",Lifetime Movie Network
+#EXTINF:-1 tvg-chno="105" tvg-id="LMN.HD.us2" tvg-name="Lifetime Movie Network" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18480_dark_360w_270h.png" group-title="USA ENTERTAINMENT",Lifetime Movie Network
 https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cb3bf/playlist.m3u8?token=NmEyODhkMjc4MWQ4MTkyYmI3NmNiM2JmOjE3OTAyMTUyMTE3Mjk6Y2RubGl2ZXR2LnR2OmI3YjJiOTQxYTQ3Yjk0YjUuNzcyYmZmZDcyZmJkZTNlNWI2NGIxOTc0MWEyODFmNDRiMmFmNDVhYmNiNDI0MGU5M2EyOWY2NDBlYWYyM2I1Ng
 #EXTINF:-1 tvg-chno="107" tvg-id="Me.TV.Network.us2" tvg-name="MeTV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s70436_dark_360w_270h.png" group-title="USA ENTERTAINMENT",MeTV
 https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cb24b/playlist.m3u8?token=NmEyODhkMjc4MWQ4MTkyYmI3NmNiMjRiOjE3OTAyMTUyMTE5MzI6Y2RubGl2ZXR2LnR2OjNlNDk3OTNhZTM3ZWZlOTAuZTk2NTFlNDlmYmY3NDhlZDk0ZmYxZWYzMzZjZjg5ODExNjdlMjg3NjhhYjBhMzgzNGQ0YzcwZDAyNmU5OGJjOA
@@ -22209,7 +22201,7 @@ https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cb275/playlist.m3u8?token=
 https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cb275/playlist.m3u8?token=NmEyODhkMjc4MWQ4MTkyYmI3NmNiMjc1OjE3OTAyMTUyMTQ3OTM6Y2RubGl2ZXR2LnR2OjgzYzU5MmYyZDI4NTU3M2QuOWY3ZWE1MTdmYThjODk2NDQ4ZmJlMTI2OGYwODZhZjM0ZjYwZTc2NzI2OTk2ZTA1MDhiMDUzYThiMTlmZTcyNg
 #EXTINF:-1 tvg-chno="163" tvg-id="Smithsonian.HD.Network.us2" tvg-name="Smithsonian Channel" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58532_dark_360w_270h.png" group-title="USA ENTERTAINMENT",Smithsonian Channel
 https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cb27d/playlist.m3u8?token=NmEyODhkMjc4MWQ4MTkyYmI3NmNiMjdkOjE3OTAyMTUyMTY4NDE6Y2RubGl2ZXR2LnR2OjVkMzE4OGU1MTkyNzBhOTAuNTllN2I1Njg5YWY1MGRkNmIzOGE0ZWFkMWE1NjYyNjRlYjA1OWViNjI4MDk5ZjA5ZjEzOTU3ZGVkOWUxYzNhYg
-#EXTINF:-1 tvg-chno="164" tvg-id="Space.City.Home.Network.HD.us2" tvg-name="Space City Home Network" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s77744_dark_360w_270h.png" group-title="USA ENTERTAINMENT",Space City Home Network
+#EXTINF:-1 tvg-chno="164" tvg-id="Space.City.Home.Network.HD.us2" tvg-name="Space City Home Network" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s77744_dark_360w_270h.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: Sports" tvg-group="Country: United States;Type: Sports;Language: English;Language: Spanish",Space City Home Network
 https://cache0.wonvt.st/live/034yveq0x3b43c1q0ycfa/master.m3u8
 #EXTINF:-1 tvg-chno="173" tvg-id="Starz.HD.us2" tvg-name="Starz" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12719_dark_360w_270h.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: Movies" tvg-group="Country: United States;Type: Movies;Language: English;Language: Spanish",Starz
 https://cache0.wonvt.st/live/16fgsju1pnic1t0n4pa9a/master.m3u8
@@ -22245,6 +22237,8 @@ https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_356
 https://cdnlivetv.tv/secure/api/v1/6a288d2681d8192bb76cab13/playlist.m3u8?token=NmEyODhkMjY4MWQ4MTkyYmI3NmNhYjEzOjE3OTAyMTUyMjA5MzY6Y2RubGl2ZXR2LnR2OmMwZmEzMTkxNGVlZTc4NWQuY2MwMTljNmE0MzhhMmY4ZmU3OGYzYjEzZjBiMTcyYmIxNTFjMGNkYTdhN2U5YjAzMDc0MjBiZjhlMjU0YWJiYg
 #EXTINF:-1 tvg-chno="209" tvg-id="TUDN.us2" tvg-name="TUDN" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s75176_dark_360w_270h.png" group-title="USA ENTERTAINMENT",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+#EXTINF:-1 tvg-chno="210" tvg-id="Turner.Classic.Movies.HD.us2" tvg-name="Turner Classic Movies" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12852_dark_360w_270h.png" tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",Turner Classic Movies
+https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-chno="211" tvg-id="TV.Land.HD.us2" tvg-name="TV Land" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16123_dark_360w_270h.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: Classic" tvg-group="Country: United States;Type: Classic;Language: English;Language: Spanish",TV Land
 https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cb2a3/playlist.m3u8?token=NmEyODhkMjc4MWQ4MTkyYmI3NmNiMmEzOjE3OTAyMTUyMjIxNzI6Y2RubGl2ZXR2LnR2OjE1ZTE5N2ZiMTdiY2VmNzMuMGYzNWIwMTU3OTFlZTQyOWRjOGNiNTg4Y2ZmMTA4NjEwZTM3NTRhM2RiM2U0OWQzNDA2ODk3ZGRjNjAzMjEwNw
 #EXTINF:-1 tvg-chno="212" tvg-id="TV.ONE.HD.us2" tvg-name="TV One" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s35513_dark_360w_270h.png" group-title="USA ENTERTAINMENT",TV One
@@ -22281,7 +22275,7 @@ https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1 tvg-chno="6" tvg-id="plex.tv.AccuWeather.NOW.plex" tvg-name="AccuWeather NOW" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s120551_dark_360w_270h.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: Weather" tvg-group="Country: United States;Type: Weather;Language: English;Language: Spanish",AccuWeather NOW
 https://amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="31" tvg-id="CBS.Sports.Network.HD.us2" tvg-name="CBS Sports Network" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16365_dark_360w_270h.png" group-title="INTERNATIONAL NEWS",CBS Sports Network
+#EXTINF:-1 tvg-chno="31" tvg-id="CBS.Sports.Network.HD.us2" tvg-name="CBS Sports Network" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16365_dark_360w_270h.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: Sports" tvg-group="Country: United States;Type: Sports;Language: English;Language: Spanish",CBS Sports Network
 https://cdnlivetv.tv/secure/api/v1/6a288d2881d8192bb76cb597/playlist.m3u8?token=NmEyODhkMjg4MWQ4MTkyYmI3NmNiNTk3OjE3OTAyMTUyMDc4NDE6Y2RubGl2ZXR2LnR2OjMxMmVlN2U2OTZiZWQ1OTkuYWZmNDUxMDc0OTAzYjAzY2JjYzMzNzg1MDQwNDkxYTZmY2Q1MjBkNThlYjU5NzA3MjAzMTVjMWQ4ZmFmMzNlYg
 #EXTINF:-1 tvg-chno="78" tvg-id="plex.tv.FOX.Weather.plex" tvg-name="Fox Weather" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG0029CYPP.png_dark_360w_270h.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: Weather" tvg-group="Country: United States;Type: Weather;Language: English;Language: Spanish",Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
@@ -22293,7 +22287,7 @@ http://41.205.93.154/CNBC/index.m3u8
 https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cae6c/playlist.m3u8?token=NmEyODhkMjc4MWQ4MTkyYmI3NmNhZTZjOjE3OTAyMTUyMDkyODA6Y2RubGl2ZXR2LnR2OmI1OGIzNTcyMWNjZTUwOWYuOTU5OWI5NjJjYzA1YTljNGVlYjllMjNmZjcyNDFiMzk2NGExMWU3OTM5OWM1YWVkYTUwYTYyMTdmNTM4MzUyNA
 #EXTINF:-1 tvg-chno="73" tvg-id="plex.tv.LiveNOW.from.FOX.plex" tvg-name="Fox LiveNOW" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s119219_dark_360w_270h.png" group-title="INTERNATIONAL NEWS",Fox LiveNOW
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="74" tvg-id="Fox.News.Channel.HD.us2" tvg-name="Fox News" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16374_dark_360w_270h.png" group-title="INTERNATIONAL NEWS",Fox News
+#EXTINF:-1 tvg-chno="74" tvg-id="Fox.News.Channel.HD.us2" tvg-name="Fox News" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16374_dark_360w_270h.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: News" tvg-group="Country: United States;Type: News;Language: English;Language: Spanish",Fox News
 https://p11.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-chno="125" tvg-id="New.England.Sports.Network.HD.us2" tvg-name="NESN" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s35038_dark_360w_270h.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: Sports" tvg-group="Country: United States;Type: Sports;Language: English;Language: Spanish",NESN
 https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cb25b/playlist.m3u8?token=NmEyODhkMjc4MWQ4MTkyYmI3NmNiMjViOjE3OTAyMTUyMTMxNTc6Y2RubGl2ZXR2LnR2OjBjMjAzZmZjM2Q1NmI4Y2YuNWMyNjBhZGRkMTYxMTBmNmYwNzFkNGJlMTBkZjU2MmQ4OGU1MDI5Yzk3NTY0MzRiNDRkMWVlYzkwMmE3M2VmMQ
@@ -22319,7 +22313,7 @@ https://jmp2.uk/stvp-USBB2200014DK
 https://jmp2.uk/stvp-GB3300002NF
 #EXTINF:-1  tvg-id="USBB52000022Q" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB52000022Q_20260421T133838SQUARE.png" group-title="INTERNATIONAL NEWS",Sky News
 https://jmp2.uk/stvp-USBB52000022Q
-#EXTINF:-1  tvg-id="Fox.News.Channel.HD.us2"  tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16374_dark_360w_270h.png" group-title="INTERNATIONAL NEWS",Fox News
+#EXTINF:-1  tvg-id="Fox.News.Channel.HD.us2"  tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16374_dark_360w_270h.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: News" tvg-group="Country: United States;Type: News;Language: English;Language: Spanish",Fox News
 https://p8.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1  tvg-id="BloombergTelevision.au"  tvg-logo="https://iptv-epg.org/images/Wbjb4ajm1Jb6Yex_GBNLULCg86jFYr0ewlRvjPkn9vzlgeo-e_WndvinIaPcdjhRdMe4Tctg_jED8s1UJ3pK82_MBX7TMejHQbX7Lg5lZb5NJyUtQ2VK4hHA4MJkwMU" group-title="INTERNATIONAL NEWS",BLOOMBERG HD
 https://virtual.anbox.dpdns.org/resolve?src=aHR0cDovL2xpbmUuZGluby53cy9saXZlL2IxNjU2ZWU0ODkvZWUwMjAxYTVlMzk1LzY2NjM4NC50cw==
@@ -22729,7 +22723,7 @@ http://themyst.icu:826/SourPatchKid/nlnE4DVQUs/102011
 http://themyst.icu:826/SourPatchKid/nlnE4DVQUs/102012
 #EXTINF:-1 tvg-ID="espn2.us" tvg-name="ESPN2" tvg-logo="http://primestreamstv.com/logos/ESPN%202.png" group-title="USA SPORTS",ESPN2
 http://themyst.icu:826/SourPatchKid/nlnE4DVQUs/95868
-#EXTINF:-1 tvg-ID="espnnews.us" tvg-name="ESPN NEWS" tvg-logo="http://primestreamstv.com/logos/ESPN%20NEWS.png" group-title="USA SPORTS",ESPN NEWS
+#EXTINF:-1 tvg-ID="espnnews.us" tvg-name="ESPN NEWS" tvg-logo="http://primestreamstv.com/logos/ESPN%20NEWS.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: Sports" tvg-group="Country: United States;Type: Sports;Type: News;Language: English;Language: Spanish",ESPN NEWS
 http://themyst.icu:826/SourPatchKid/nlnE4DVQUs/102017
 #EXTINF:-1 tvg-ID="espnu.us" tvg-name="ESPN U" tvg-logo="http://primestreamstv.com/logos/ESPN%20U.png" tvg-country="US" tvg-language="eng,spa" group-title="Type: Sports" tvg-group="Country: United States;Type: Sports;Language: English;Language: Spanish",ESPN U
 http://themyst.icu:826/SourPatchKid/nlnE4DVQUs/102018

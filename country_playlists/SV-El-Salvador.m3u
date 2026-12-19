@@ -9,8 +9,6 @@ https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
 https://stream.giostreaming.app/canal11/canal11.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: General" tvg-group="Country: El Salvador;Type: General;Language: Spanish",Canal 15 El Zamorano [Not 24/7]
 https://vdo.tecnoservix.stream:3007/live/canal15zamoranolive.m3u8
-#EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: El Salvador;Type: Religious;Language: Spanish",Canal 63 TV Catolico Corinto (720p)
-http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: El Salvador;Type: Religious;Language: Spanish",Canal 65 (1080p) [Not 24/7]
 https://panel.streamingtv-mediacp.online:1936/tv65/tv65/playlist.m3u8
 #EXTINF:-1 tvg-country="SV" tvg-language="spa" group-title="Type: General" tvg-group="Country: El Salvador;Type: General;Language: Spanish",Canal TRV (576p)
