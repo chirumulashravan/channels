@@ -490,7 +490,7 @@ https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Documentary" tvg-group="Country: Russia;Type: Documentary;Language: Russian",RT Documentary (1080p)
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: News" tvg-group="Country: Russia;Type: News;Language: Russian",RT en Espanol (1080p)
-http://15.204.246.24:8080/RTHD/index.m3u8
+http://168.196.127.137:6001/play/a0a9/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Travel" tvg-group="Country: Russia;Type: Travel;Language: Russian",RTG TV (720p)
 http://31.148.48.15/RTG_HD/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",RTR-Planeta (720p)

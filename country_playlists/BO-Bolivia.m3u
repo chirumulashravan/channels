@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Abya Yala TV (720p)
-http://15.204.246.24:8080/AbyaYalaTvHD/index.m3u8
+http://190.181.61.93:8000/play/a00m/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Amitel TV (720p)
 https://stv2.boliviaplay.com.bo/hls/stream.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",As Contenidos (720p)
@@ -12,7 +12,7 @@ http://186.33.57.100:8000/play/a2sm/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: Music" tvg-group="Country: Bolivia;Type: Music;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Audiokiss (1080p)
 https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",AYNI TV (1080p)
-http://15.204.246.24:8080/AyniTVHD/index.m3u8
+https://edge.enhdtv.com/aynitv/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: Entertainment" tvg-group="Country: Bolivia;Type: Entertainment;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Bolivia Punto TV (1080p)
 https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Bolivision (1080p)
@@ -36,7 +36,7 @@ https://edge.enhdtv.com/conectatel/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Coral TV (720p)
 https://tv.mediacp.eu:8081/coraltv/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: Religious" tvg-group="Country: Bolivia;Type: Religious;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",CVC (1080p)
-http://15.204.246.24:8080/CVCHD/index.m3u8
+http://190.181.61.93:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Dmoda Channel (1080p)
 https://master.tucableip.com/dmoda/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: Sports" tvg-group="Country: Bolivia;Type: Sports;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",DT Play (720p)
@@ -45,8 +45,8 @@ https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 https://master.tucableip.com/eldebertv/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",En Vivo TV (1080p)
 http://190.181.61.93:8000/play/1520/index.m3u8
-#EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",F10 HD (720p)
-http://15.204.246.24:8080/F10HD/index.m3u8
+#EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",F10 HD (1080p)
+https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",GoGoPlayTV (1080p)
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Interactivo Television (720p)
@@ -56,7 +56,7 @@ https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: Entertainment" tvg-group="Country: Bolivia;Type: Entertainment;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",MegaTV Yacuiba (720p)
 https://edge.enhdtv.com/8220/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Palenque TV (576p)
-http://15.204.246.24:8080/PalenqueTVSD/index.m3u8
+http://190.181.61.93:8000/play/a009/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",PAT (576p)
 http://186.33.57.100:8000/play/a1vm/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",PI MEDIA TV (1080p)
@@ -64,7 +64,7 @@ https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Country: Bolivia" tvg-group="Country: Bolivia;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Plus TLT (720p)
 http://190.181.61.93:8000/play/a007/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: Religious" tvg-group="Country: Bolivia;Type: Religious;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Poder de Dios TV (1080p)
-http://15.204.246.24:8080/PoderdeDiosHD/index.m3u8
+http://186.33.57.100:8000/play/a2h1/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",RA Television (720p)
 https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Radio Centro (720p)
@@ -83,8 +83,6 @@ https://edge.enhdtv.com/8054/index.m3u8
 https://edge.enhdtv.com/redamerica/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Country: Bolivia" tvg-group="Country: Bolivia;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Red CCTV (480p)
 https://solo.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
-#EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Red DTV (1080p)
-http://15.204.246.24:8080/DTVHD/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: General" tvg-group="Country: Bolivia;Type: General;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Red Rubi (720p)
 https://59d39900ebfb8.streamlock.net/asiesmipueblo/asiesmipueblo/playlist.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: Shop" tvg-group="Country: Bolivia;Type: Shop;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Red TV Shop (720p)
@@ -111,8 +109,6 @@ https://edge.enhdtv.com/teleestrella/index.m3u8
 https://edge.enhdtv.com/8064/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: Music" tvg-group="Country: Bolivia;Type: Music;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",Tv Carigso (720p)
 https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8
-#EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Country: Bolivia" tvg-group="Country: Bolivia;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",TV Culturas (576p)
-http://15.204.246.24:8080/TVCulturasSD/index.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Country: Bolivia" tvg-group="Country: Bolivia;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",TV Latina (1080p)
 https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8
 #EXTINF:-1 tvg-country="BO" tvg-language="aym,grn,que,spa" group-title="Type: Travel" tvg-group="Country: Bolivia;Type: Travel;Language: Aymara;Language: Guarani;Language: Quechua;Language: Spanish",TV OFF (1080p)

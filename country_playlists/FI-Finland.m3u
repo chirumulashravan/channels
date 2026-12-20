@@ -23,11 +23,11 @@ https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8
 https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8
 #EXTINF:-1 tvg-country="FI" tvg-language="fin,swe" group-title="Type: Religious" tvg-group="Country: Finland;Type: Religious;Language: Finnish;Language: Swedish",Taivas TV7 (720p)
 https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8
-#EXTINF:-1 tvg-country="FI" tvg-language="fin,swe" group-title="Country: Finland" tvg-group="Country: Finland;Language: Finnish;Language: Swedish",Yle Teema & Fem (1080p) [Not 24/7]
-https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8
-#EXTINF:-1 tvg-country="FI" tvg-language="fin,swe" group-title="Country: Finland" tvg-group="Country: Finland;Language: Finnish;Language: Swedish",Yle TV1 (1080p) [Not 24/7]
-https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8
-#EXTINF:-1 tvg-country="FI" tvg-language="fin,swe" group-title="Country: Finland" tvg-group="Country: Finland;Language: Finnish;Language: Swedish",Yle TV2 (1080p) [Not 24/7]
-https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8
+#EXTINF:-1 tvg-country="FI" tvg-language="fin,swe" group-title="Country: Finland" tvg-group="Country: Finland;Language: Finnish;Language: Swedish",Yle Teema & Fem (1080p)
+http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
+#EXTINF:-1 tvg-country="FI" tvg-language="fin,swe" group-title="Country: Finland" tvg-group="Country: Finland;Language: Finnish;Language: Swedish",Yle TV1 (720p)
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8
+#EXTINF:-1 tvg-country="FI" tvg-language="fin,swe" group-title="Country: Finland" tvg-group="Country: Finland;Language: Finnish;Language: Swedish",Yle TV2 (720p)
+http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8
 #EXTINF:-1 tvg-country="FI" tvg-language="fin,swe" group-title="Type: Music" tvg-group="Country: Finland;Type: Music;Language: Finnish;Language: Swedish",YleX (720p)
 https://ylestudiolive.akamaized.net/hls/live/2007826/ylestudiolive-YleX/master.m3u8

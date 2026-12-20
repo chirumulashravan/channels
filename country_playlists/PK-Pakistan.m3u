@@ -78,7 +78,7 @@ http://103.250.28.74:8000/play/a01q/index.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Sports" tvg-group="Country: Pakistan;Type: Sports;Language: English;Language: Urdu",M Sports (1080p)
 https://cdn.rabta.stream/M-Sports/index.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Religious" tvg-group="Country: Pakistan;Type: Religious;Language: English;Language: Urdu",Madani Channel English (720p)
-http://tvsen7.aynascope.net/MadaniTV/index.m3u8
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Religious" tvg-group="Country: Pakistan;Type: Religious;Language: English;Language: Urdu",Madani Channel Urdu (720p)
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Cooking" tvg-group="Country: Pakistan;Type: Cooking;Language: English;Language: Urdu",Masala TV (576p)

@@ -39,6 +39,8 @@ https://live2.teve.pro/live/emanueltv/index.m3u8
 https://s.emisoras.tv:8081/girasoltv/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",Guayape TV
 https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
+#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: News" tvg-group="Country: Honduras;Type: News;Language: Spanish",HCH (720p)
+https://streaming.onnethn.com/HCH/playlist.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: News" tvg-group="Country: Honduras;Type: News;Language: Spanish",ICN Digital
 https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Honduras;Type: Music;Language: Spanish",Imagen FM 105.1 (720p) [Not 24/7]

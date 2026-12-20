@@ -1,12 +1,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="NO" tvg-language="nor" group-title="Type: Auto" tvg-group="Country: Norway;Type: Auto;Language: Norwegian",Canal Motor (720p)
 https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
+#EXTINF:-1 tvg-country="NO" tvg-language="nor" group-title="Type: Lifestyle" tvg-group="Country: Norway;Type: Lifestyle;Language: Norwegian",FEM (1080p)
+http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8
 #EXTINF:-1 tvg-country="NO" tvg-language="nor" group-title="Type: General" tvg-group="Country: Norway;Type: General;Language: Norwegian",Frikanalen (720p)
 https://frikanalen.no/stream/index.m3u8
 #EXTINF:-1 tvg-country="NO" tvg-language="nor" group-title="Type: General" tvg-group="Country: Norway;Type: General;Language: Norwegian",NRK1 (720p)
 http://185.19.191.171:8090/NRK1/index.m3u8
-#EXTINF:-1 tvg-country="NO" tvg-language="nor" group-title="Type: General" tvg-group="Country: Norway;Type: General;Language: Norwegian",NRK2 (1080i)
-https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8
+#EXTINF:-1 tvg-country="NO" tvg-language="nor" group-title="Type: General" tvg-group="Country: Norway;Type: General;Language: Norwegian",NRK2
+http://edge02.cdn.omxx.net/live/no/no/unit/nrk_2_hd/index.m3u8
 #EXTINF:-1 tvg-country="NO" tvg-language="nor" group-title="Type: Entertainment" tvg-group="Country: Norway;Type: Entertainment;Language: Norwegian",NRK3 (1080i)
 https://nrk-live-no.akamaized.net/nrk3/muxed.m3u8
 #EXTINF:-1 tvg-country="NO" tvg-language="nor" group-title="Type: Kids" tvg-group="Country: Norway;Type: Kids;Language: Norwegian",NRK Super (1080i)
@@ -17,3 +19,5 @@ https://nrk-live-no.akamaized.net/nrk_tegnspraak/muxed.m3u8
 https://streamnorge.com:8088/hls/tvo.m3u8
 #EXTINF:-1 tvg-country="NO" tvg-language="nor" group-title="Type: General" tvg-group="Country: Norway;Type: General;Language: Norwegian",TVModum (720p)
 https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8
+#EXTINF:-1 tvg-country="NO" tvg-language="nor" group-title="Country: Norway" tvg-group="Country: Norway;Language: Norwegian",TVNorge (1080p)
+http://edge02.cdn.omxx.net/live/no/no/unit/tv_norge_hd/index.m3u8

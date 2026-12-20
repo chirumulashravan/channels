@@ -39,8 +39,12 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 #EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: General" tvg-group="Country: Egypt;Type: General;Language: Arabic",MBC Masr (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: Entertainment" tvg-group="Country: Egypt;Type: Entertainment;Language: Arabic",Mix Bel Araby (720p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
 #EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: Movies" tvg-group="Country: Egypt;Type: Movies;Language: Arabic",Mix Hollywood (1080p)
 https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+#EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: Entertainment" tvg-group="Country: Egypt;Type: Entertainment;Language: Arabic",Mix One (576p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 #EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: Music" tvg-group="Country: Egypt;Type: Music;Language: Arabic",NogoumFMTV (672p) [Not 24/7]
 https://nogoumtv.nrpstream.com/hls/stream.m3u8
 #EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: General" tvg-group="Country: Egypt;Type: General;Language: Arabic",Watan TV (1080p)
