@@ -51,6 +51,8 @@ https://cafefhls.wns.live/hls/stream.m3u8
 https://cafetradehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Country: Iran" tvg-group="Country: Iran;Language: Persian",Datis TV
 https://ronhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Country: Iran" tvg-group="Country: Iran;Language: Persian",Dej TV
+https://rdejhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Type: General" tvg-group="Country: Iran;Type: General;Language: Persian",Dena TV (576p)
 https://ncdn.telewebion.ir/dena/live/playlist.m3u8
 #EXTINF:-1 tvg-country="IR" tvg-language="fas" group-title="Type: Documentary" tvg-group="Country: Iran;Type: Documentary;Language: Persian",EPlanet TV

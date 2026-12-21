@@ -50,7 +50,7 @@ https://live-evg8.tv360.bitel.com.pe/bitel/cajamarcatvSRT/playlist.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: General" tvg-group="Country: Peru;Type: General;Language: Aymara;Language: Quechua;Language: Spanish",Canal 8 Catacaos (720p) [Not 24/7]
 https://live.obslivestream.com/canal8/index.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: General" tvg-group="Country: Peru;Type: General;Language: Aymara;Language: Quechua;Language: Spanish",Canal 21 Huancayo (720p)
-https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8
+https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: General" tvg-group="Country: Peru;Type: General;Language: Aymara;Language: Quechua;Language: Spanish",Canal 25 Ayacucho (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="aym,que,spa" group-title="Type: Family" tvg-group="Country: Peru;Type: Family;Language: Aymara;Language: Quechua;Language: Spanish",Canal IPe (720p)

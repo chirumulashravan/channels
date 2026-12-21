@@ -85,6 +85,8 @@ https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_str
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/iptv_hd_abr_v1.mpd
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",BBC Three (720p)
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Blippi & Friends (720p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",Brit Asia TV (1080p)
 https://hls.autopo.st/hls/britasiatv/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",Canaf54 TV (480p)
@@ -103,12 +105,16 @@ https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlis
 http://88.212.7.14/live/test_cai_hevc/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: United Kingdom;Type: Sports;Language: English",DAZN Combat (684p)
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: United Kingdom;Type: Sports;Language: English",DAZN F1 (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",Deen TV (576p)
 https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",Der TV
 https://stream.berosat.live/hls/der-tv/der-tv.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Disney Channel EMEA (576p)
 http://5.57.74.130/Disney/index.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Disney Channel Scandinavia (360p)
+http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Series" tvg-group="Country: United Kingdom;Type: Series;Language: English",Don't Tell The Bride (1080p)
 https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: News" tvg-group="Country: United Kingdom;Type: News;Language: English",Dunya News UK (720p) [Not 24/7]
@@ -172,7 +178,7 @@ http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",JimJam Europe (720p)
 http://212.5.144.156:8080/jimjam/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Religious" tvg-group="Country: United Kingdom;Type: Religious;Language: English",Kalemeh TV
-https://kalemeh.tv/live/hls/gate.php?p=/live/ngrp:kalemeh_all/playlist.m3u8
+https://klmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",Kanal Jadid
 https://kjhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Religious" tvg-group="Country: United Kingdom;Type: Religious;Language: English",Kanshi TV (720p) [Not 24/7]
@@ -251,6 +257,8 @@ https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd
 https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",Sangat TV (576p)
 https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",Setareh TV
+https://setarehhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",Sheffield Live TV (360p) [Not 24/7]
 http://tv.sheffieldlive.org/hls/main.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",Simaye Azadi (1080p)

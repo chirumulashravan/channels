@@ -47,8 +47,8 @@ http://57.128.210.196:8080/263/index.m3u8
 https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Movies" tvg-group="Country: Poland;Type: Movies;Language: Polish",FILMBOX+ Festival
 https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Movies" tvg-group="Country: Poland;Type: Movies;Language: Polish",FILMBOX+ Hits (720p)
-https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8
+#EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Type: Movies" tvg-group="Country: Poland;Type: Movies;Language: Polish",FILMBOX+ Hits
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",Grjngo (720p)
 https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_GrjngoWesterny/playlist.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="pol" group-title="Country: Poland" tvg-group="Country: Poland;Language: Polish",Hard Knocks Fighting Championship (720p)

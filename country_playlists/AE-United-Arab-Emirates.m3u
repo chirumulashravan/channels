@@ -37,6 +37,8 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Entertainment" tvg-group="Country: United Arab Emirates;Type: Entertainment;Language: Arabic",Fujairah TV (720p)
 https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Entertainment" tvg-group="Country: United Arab Emirates;Type: Entertainment;Language: Arabic",MBC Action (1080p)
+http://185.9.2.18/chid_378/index.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Movies" tvg-group="Country: United Arab Emirates;Type: Movies;Language: Arabic",MBC Bollywood (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 tvg-country="AE" tvg-language="ara" group-title="Type: Music" tvg-group="Country: United Arab Emirates;Type: Music;Language: Arabic",MBC FM (1080p)
