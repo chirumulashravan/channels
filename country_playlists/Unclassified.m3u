@@ -697,8 +697,8 @@ http://186.219.52.187/canal_rural/index.m3u8
 https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
 #EXTINF:-1,Canal TRO (1080p)
 http://138.94.3.106:8000/play/a07i/index.m3u8
-#EXTINF:-1,Canal+ (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTINF:-1,Canal+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
 #EXTINF:-1,Canal+ Action Europe Czechia
 http://46.149.191.219:9106/play/a01g
 #EXTINF:-1,Canal+ Action Europe Slovakia (720p)
@@ -953,8 +953,8 @@ https://jmp2.uk/plu-5dcddf1ed95e740009fef7ab.m3u8
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
 #EXTINF:-1,Cine+ Classic (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
-#EXTINF:-1,Cine+ Frisson (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+#EXTINF:-1,Cine+ Frisson (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 #EXTINF:-1,Cinecanal Pacific (1080p)
 http://138.121.15.230:9002/CINECANAL/index.m3u8
 #EXTINF:-1,Cinecanal South
@@ -1017,8 +1017,8 @@ https://stream.sen-gt.com/cnmtv/myStream/playlist.m3u8
 http://212.5.144.156:8080/cnn/index.m3u8
 #EXTINF:-1,CNN International Latin America (1080p)
 http://168.228.44.241:9997/play/a073/index.m3u8
-#EXTINF:-1,CNN International MENA (576p)
-http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
+#EXTINF:-1,CNN International MENA (1080p)
+http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
 #EXTINF:-1,CNN International North America (1080p)
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 #EXTINF:-1,Colors (576p)
@@ -1143,8 +1143,8 @@ https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
 http://38.224.231.176:8000/play/a01j/index.m3u8
 #EXTINF:-1,Discovery Kids Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a003/index.m3u8
-#EXTINF:-1,Discovery Science (India) (576p)
-http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
+#EXTINF:-1,Discovery Science (India) (1080p)
+http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
 #EXTINF:-1,Discovery Science Latin America Brazil (720p)
 https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
 #EXTINF:-1,Discovery Turbo (Italy) (1080p)
@@ -1219,12 +1219,14 @@ http://38.187.7.252:8000/play/a03d/index.m3u8
 http://46.249.95.140:8081/hls/data.m3u8
 #EXTINF:-1,DTV (Hungary) (720p) [Not 24/7]
 http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8
+#EXTINF:-1,Duck TV
+http://91.235.165.117:8002/play/a014/index.m3u8
 #EXTINF:-1,ducktv (720p)
 https://jmp2.uk/stvp-ESBC4700001GR
 #EXTINF:-1,ducktv HD
 https://dash3.antik.sk/live/duck_tv/index.m3u8
 #EXTINF:-1,Duna World HD (1080p)
-http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
+http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
 #EXTINF:-1,DW Arabic (1080p)
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 #EXTINF:-1,DW English (1080p)
@@ -1235,6 +1237,8 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1,E! East (1080p)
 http://23.237.104.106:8080/USA_E/index.m3u8
+#EXTINF:-1,E! Latin America Andes (720p)
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
 #EXTINF:-1,E! Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a00x/index.m3u8
 #EXTINF:-1,E! Latin America Mexico (720p)
@@ -1799,8 +1803,8 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
 https://live.castmaxcloud.com/live/hstv.m3u8
 #EXTINF:-1,HTV4 (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=9
-#EXTINF:-1,HTV (720p)
-http://45.171.64.30:6060/play/a012/index.m3u8
+#EXTINF:-1,HTV (1080p)
+http://190.121.140.222:8081/HTV/index.m3u8
 #EXTINF:-1,Hum TV SD
 https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
 #EXTINF:-1,I Love Lucy CA
@@ -2061,6 +2065,8 @@ https://htvmada.mada.ps:4443/maannews/index.m3u8
 https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8
 #EXTINF:-1,Magic TV (Bulgaria) (720p)
 https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:-1,Magica Tv (1080p)
+https://magicatv.4pu.com/hls/stream.m3u8
 #EXTINF:-1,Man with a Plan DK
 https://jmp2.uk/plu-678f88bb272ded16b1558c5e.m3u8
 #EXTINF:-1,Man with a Plan NO
@@ -2101,8 +2107,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f
 https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8
 #EXTINF:-1,MC TV (720p)
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live
-#EXTINF:-1,MCM Top (France) (576p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+#EXTINF:-1,MCM Top (France) (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1,MDR Fernsehen Sachsen Anhalt (1080p)
 https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8
 #EXTINF:-1,MDR Fernsehen Thuringen
@@ -2586,7 +2592,7 @@ https://jmp2.uk/plu-5ff4b9ccf938f8000779eb99.m3u8
 #EXTINF:-1,One Piece Spain
 https://jmp2.uk/plu-680ba8992472a7200a183eb5.m3u8
 #EXTINF:-1,One TV (Algeria) (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 #EXTINF:-1,ONE-TV (720p) [Not 24/7]
 https://core.live-apc.eu:5443/LiveApp/streams/backup.m3u8
 #EXTINF:-1,Ontario Parliamentary Network (720p)
@@ -2682,7 +2688,7 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
 #EXTINF:-1,Pixel TV (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 #EXTINF:-1,Planete+ (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
 #EXTINF:-1,Play TV (Brazil) (720p)
 http://45.177.114.115/PLAY_TV/index.m3u8
 #EXTINF:-1,Plus TV (Ecuador) (720p) [Not 24/7]
@@ -3003,8 +3009,8 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m
 https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8
 #EXTINF:-1,Rewind TV (1080p)
 https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
-#EXTINF:-1,RFM TV (504p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+#EXTINF:-1,RFM TV (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
 #EXTINF:-1,Rhema TV (1080p)
 http://45.166.93.156:9999/play/a0ff/index.m3u8
 #EXTINF:-1,RMTV (288p)
@@ -3475,8 +3481,8 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 #EXTINF:-1,Telesur HD (1080p)
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
-#EXTINF:-1,Teletoon+
-http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+#EXTINF:-1,Teletoon+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
 #EXTINF:-1,Teleuniverso (480p) [Not 24/7]
 https://canalesdominicanos.live/s.php?c=029&f=stream.m3u8
 #EXTINF:-1,Televida (Chile) (1080p)
@@ -3553,8 +3559,8 @@ https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8
 https://jmp2.uk/plu-64ca723a2bc49300081a8966.m3u8
 #EXTINF:-1,Tigo Sports (Bolivia) (1080p)
 http://186.33.57.100:8000/play/a27r/index.m3u8
-#EXTINF:-1,TiJi (France)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
+#EXTINF:-1,TiJi (France) (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
 #EXTINF:-1,Timeless Dizi Channel (576i)
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 #EXTINF:-1,Timeless TV
@@ -3660,13 +3666,13 @@ https://tv1.cloudcdn.bg/temp/livestream.m3u8
 #EXTINF:-1,TV2 (Algeria) (1080p)
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1,TV3 (Algeria) (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 #EXTINF:-1,TV4 (Poland) (1080p)
-http://46.149.222.219:18002/tv4hd
+https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
 #EXTINF:-1,TV 4 (1080p)
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 #EXTINF:-1,TV5 Monde (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
 #EXTINF:-1,TV6 (1080p)
 http://57.128.210.196:8080/160/index.m3u8
 #EXTINF:-1,TV7+
@@ -4103,8 +4109,6 @@ http://138.121.15.230:9002/ZOOM/index.m3u8
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1,Zvezda Plus HD (1080p)
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
-#EXTINF:-1 tvg-country="IN" tvg-language="eng,hin,tam" group-title="Type: Music" tvg-group="Country: India;Type: Music;Language: English;Language: Hindi;Language: Tamil",ETV Music (1080p)
-https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
 #EXTINF:-1 channel-id="News24.au"   tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA8-Drpzj-lsb_BlXTArPRAND9vVnrNDe0XAOaQG1xag&s=10" group-title="BRISBANE",NEWS 24
 https://amg00663-skynews-skynewsau-samsungau-r7n40.amagi.tv/playlist.m3u8
 #EXTINF:-1 channel-id="News24.au" tvg-id="News24.au" tvg-logo="https://iptv-epg.org/images/2Y737fC9ToAsUcRGzc3YAxb5tt66j1EXanx_ykY0KRkzdnQadbo08t8pdJ2aS4A8UlBWufBjsDv6YxvInatJj2F_ure2hDZZIVVbHqfIJaa5vA"  group-title="BRISBANE" ,NEWS24

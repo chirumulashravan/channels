@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="BH" tvg-language="ara" group-title="Type: General" tvg-group="Country: Bahrain;Type: General;Language: Arabic",Bahrain International (1080p)
-http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
 #EXTINF:-1 tvg-country="BH" tvg-language="ara" group-title="Type: Religious" tvg-group="Country: Bahrain;Type: Religious;Language: Arabic",Bahrain Quran (720p) [Not 24/7]
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
 #EXTINF:-1 tvg-country="BH" tvg-language="ara" group-title="Type: Sports" tvg-group="Country: Bahrain;Type: Sports;Language: Arabic",Bahrain Sports 1 (720p) [Not 24/7]
@@ -8,4 +8,4 @@ https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 tvg-country="BH" tvg-language="ara" group-title="Type: Sports" tvg-group="Country: Bahrain;Type: Sports;Language: Arabic",Bahrain Sports 2 (720p) [Not 24/7]
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 #EXTINF:-1 tvg-country="BH" tvg-language="ara" group-title="Type: General" tvg-group="Country: Bahrain;Type: General;Language: Arabic",Bahrain TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
