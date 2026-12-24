@@ -41,8 +41,6 @@ https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8
 https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamAU.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="AT" tvg-language="deu" group-title="Type: Outdoor" tvg-group="Country: Austria;Type: Outdoor;Language: German",Swamiji TV European (1080p) [Not 24/7]
 https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8
-#EXTINF:-1 tvg-country="AT" tvg-language="deu" group-title="Type: Sports" tvg-group="Country: Austria;Type: Sports;Language: German",The Cycling Channel
-https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8
 #EXTINF:-1 tvg-country="AT" tvg-language="deu" group-title="Country: Austria" tvg-group="Country: Austria;Language: German",Tirol TV (720p) [Not 24/7]
 https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 #EXTINF:-1 tvg-country="AT" tvg-language="deu" group-title="Country: Austria" tvg-group="Country: Austria;Language: German",TV 1 Oberosterreich (1080p)

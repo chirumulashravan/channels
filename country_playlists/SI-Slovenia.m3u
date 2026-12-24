@@ -11,8 +11,6 @@ http://ott.sgn.net/hls/tvurslja.m3u8
 https://vpn.video2go.live:444/trzic/tv/playlist.m3u8
 #EXTINF:-1 tvg-country="SI" tvg-language="slv" group-title="Country: Slovenia" tvg-group="Country: Slovenia;Language: Slovenian",TV SLO 1
 https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO1HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
-#EXTINF:-1 tvg-country="SI" tvg-language="slv" group-title="Country: Slovenia" tvg-group="Country: Slovenia;Language: Slovenian",TV SLO 2
-https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO2HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
 #EXTINF:-1 tvg-country="SI" tvg-language="slv" group-title="Country: Slovenia" tvg-group="Country: Slovenia;Language: Slovenian",TV SLO 3
 https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO3HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
 #EXTINF:-1 tvg-country="SI" tvg-language="slv" group-title="Country: Slovenia" tvg-group="Country: Slovenia;Language: Slovenian",TV Veseljak Golica HD

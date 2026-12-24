@@ -8,7 +8,7 @@ http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 #EXTINF:-1 tvg-country="DZ" tvg-language="ara" group-title="Type: News" tvg-group="Country: Algeria;Type: News;Language: Arabic",Echorouk News (1080p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 tvg-country="DZ" tvg-language="ara" group-title="Type: General" tvg-group="Country: Algeria;Type: General;Language: Arabic",Echorouk TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-country="DZ" tvg-language="ara" group-title="Type: General" tvg-group="Country: Algeria;Type: General;Language: Arabic",El Bilad TV (1080p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 tvg-country="DZ" tvg-language="ara" group-title="Type: General" tvg-group="Country: Algeria;Type: General;Language: Arabic",El Hayat TV (1080p)

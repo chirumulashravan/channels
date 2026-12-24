@@ -23,8 +23,6 @@ https://g5nl63z8lpq6-hls-live.5centscdn.com/tvistream/a5586d8ea3b7b021120a05c60d
 http://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8
 #EXTINF:-1 tvg-country="CH" tvg-language="deu,fra,ita" group-title="Type: Weather" tvg-group="Country: Switzerland;Type: Weather;Language: German;Language: French;Language: Italian",Meteonews (1080p)
 https://streaming.meteonews.net/hls/stream.m3u8
-#EXTINF:-1 tvg-country="CH" tvg-language="deu,fra,ita" group-title="Type: Movies" tvg-group="Country: Switzerland;Type: Movies;Language: German;Language: French;Language: Italian",My Cinema Europe
-https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
 #EXTINF:-1 tvg-country="CH" tvg-language="deu,fra,ita" group-title="Type: Kids" tvg-group="Country: Switzerland;Type: Kids;Language: German;Language: French;Language: Italian",Nick Schweiz
 https://hostemea1236.s.gy/hostemea/nickschweiz/28/25/65/74/gg/locos.m3u8
 #EXTINF:-1 tvg-country="CH" tvg-language="deu,fra,ita" group-title="Country: Switzerland" tvg-group="Country: Switzerland;Language: German;Language: French;Language: Italian",Radio 3i (720p)

@@ -21,8 +21,6 @@ https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8
 https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: Religious" tvg-group="Country: Kenya;Type: Religious;Language: English;Language: Swahili",Heaven Bound TV (480p) [Not 24/7]
 https://goliveafrica.media:9998/live/62580b337c021/index.m3u8
-#EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: Religious" tvg-group="Country: Kenya;Type: Religious;Language: English;Language: Swahili",His Grace TV (480p) [Not 24/7]
-https://goliveafrica.media:9998/live/6593c35f9c090/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: General" tvg-group="Country: Kenya;Type: General;Language: English;Language: Swahili",HLC TV (480p) [Not 24/7]
 https://goliveafrica.media:9998/live/627d06e001aaf/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: General" tvg-group="Country: Kenya;Type: General;Language: English;Language: Swahili",Inooro TV
@@ -47,8 +45,6 @@ https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8
 https://livecdn.live247stream.com/mc/tv/playlist.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: Religious" tvg-group="Country: Kenya;Type: Religious;Language: English;Language: Swahili",Muugi TV (480p) [Not 24/7]
 https://goliveafrica.media:9998/live/62b3ffb71a3d6/index.m3u8
-#EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: Religious" tvg-group="Country: Kenya;Type: Religious;Language: English;Language: Swahili",Mwangaza TV (720p) [Not 24/7]
-https://goliveafrica.media:9998/live/6516be24a6bac/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: Religious" tvg-group="Country: Kenya;Type: Religious;Language: English;Language: Swahili",Ndurumeni TV (480p) [Not 24/7]
 https://goliveafrica.media:9998/live/6389d571d20af/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: General" tvg-group="Country: Kenya;Type: General;Language: English;Language: Swahili",Nice TV Kenya (720p) [Not 24/7]
@@ -61,8 +57,6 @@ https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8
 https://video.pppfan.com/hls/master.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Country: Kenya" tvg-group="Country: Kenya;Language: English;Language: Swahili",Raia TV (720p) [Not 24/7]
 https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8
-#EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: Religious" tvg-group="Country: Kenya;Type: Religious;Language: English;Language: Swahili",Sayare TV (720p) [Not 24/7]
-https://goliveafrica.media:9998/live/636dedfa327d7/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: Religious" tvg-group="Country: Kenya;Type: Religious;Language: English;Language: Swahili",Urejesho TV Africa (360p) [Not 24/7]
 https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8
 #EXTINF:-1 tvg-country="KE" tvg-language="eng,swa" group-title="Type: Religious" tvg-group="Country: Kenya;Type: Religious;Language: English;Language: Swahili",YOUNIB Media TV (720p) [Not 24/7]

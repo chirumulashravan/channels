@@ -14,6 +14,6 @@ https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
 #EXTINF:-1 tvg-country="SY" tvg-language="ara" group-title="Type: News" tvg-group="Country: Syria;Type: News;Language: Arabic",Syria TV (1080p)
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-country="SY" tvg-language="ara" group-title="Type: News" tvg-group="Country: Syria;Type: News;Language: Arabic",Syrian News Channel (1080p)
-http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
 #EXTINF:-1 tvg-country="SY" tvg-language="ara" group-title="Type: News" tvg-group="Country: Syria;Type: News;Language: Arabic",Welat TV (1080i)
 https://stream.badinan.xyz/welat/tv/playlist.m3u8

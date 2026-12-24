@@ -1,10 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="KW" tvg-language="ara" group-title="Type: General" tvg-group="Country: Kuwait;Type: General;Language: Arabic",Al-Bawadi TV (720p)
-http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
 #EXTINF:-1 tvg-country="KW" tvg-language="ara" group-title="Type: Entertainment" tvg-group="Country: Kuwait;Type: Entertainment;Language: Arabic",Alrai TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
 #EXTINF:-1 tvg-country="KW" tvg-language="ara" group-title="Country: Kuwait" tvg-group="Country: Kuwait;Language: Arabic",Alshahed TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 #EXTINF:-1 tvg-country="KW" tvg-language="ara" group-title="Type: Religious" tvg-group="Country: Kuwait;Type: Religious;Language: Arabic",Ch4Teen Documentary (1080p)
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1 tvg-country="KW" tvg-language="ara" group-title="Type: General" tvg-group="Country: Kuwait;Type: General;Language: Arabic",KTV 1 (1080p)

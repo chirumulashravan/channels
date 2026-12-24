@@ -27,8 +27,6 @@ https://cdn.streamhispanatv.net:3840/live/penielfamlive.m3u8
 https://s.emisoras.tv:8081/radiomaya/index.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-language="spa" group-title="Type: General" tvg-group="Country: Guatemala;Type: General;Language: Spanish",Canal Visof (720p)
 https://stream.oursnetworktv.com/latin/Visof/playlist.m3u8
-#EXTINF:-1 tvg-country="GT" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Guatemala;Type: Religious;Language: Spanish",Candelaria TV (720p) [Not 24/7]
-https://cdn.streamhispanatv.net:3921/live/candetvlive.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-language="spa" group-title="Type: General" tvg-group="Country: Guatemala;Type: General;Language: Spanish",Carinosa TV (720p) [Not 24/7]
 https://cdn.streamhispanatv.net:3110/live/carinosatvlive.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Guatemala;Type: Religious;Language: Spanish",Conectados con Dios
@@ -85,8 +83,6 @@ https://s2.tvdatta.com:3112/hybrid/play.m3u8
 https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Guatemala;Type: Music;Language: Spanish",Totovision
 https://cdn.streamhispanatv.net:3652/live/totovisiongtlive.m3u8
-#EXTINF:-1 tvg-country="GT" tvg-language="spa" group-title="Country: Guatemala" tvg-group="Country: Guatemala;Language: Spanish",Tunevision (1080p) [Not 24/7]
-https://cdn.streamhispanatv.net:3852/live/tunevisionlive.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-language="spa" group-title="Type: General" tvg-group="Country: Guatemala;Type: General;Language: Spanish",TV Florencia (720p)
 https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-language="spa" group-title="Type: Education" tvg-group="Country: Guatemala;Type: Education;Language: Spanish",TV Maya (480p)
