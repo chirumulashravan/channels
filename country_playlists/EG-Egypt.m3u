@@ -3,6 +3,10 @@
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: News" tvg-group="Country: Egypt;Type: News;Language: Arabic",Al Ghad TV (1080p)
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+#EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: General" tvg-group="Country: Egypt;Type: General;Language: Arabic",Al Kahera Wal Nas 2 (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
+#EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: General" tvg-group="Country: Egypt;Type: General;Language: Arabic",Al Kahera Wal Nas (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
 #EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: General" tvg-group="Country: Egypt;Type: General;Language: Arabic",Al Masriyah (1080p)
 http://185.9.2.18/chid_247/index.m3u8
 #EXTINF:-1 tvg-country="EG" tvg-language="ara" group-title="Type: News" tvg-group="Country: Egypt;Type: News;Language: Arabic",Al Qahera News (1080p)

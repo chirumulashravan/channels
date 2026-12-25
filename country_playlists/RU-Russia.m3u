@@ -150,7 +150,7 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Kids" tvg-group="Country: Russia;Type: Kids;Language: Russian",Carousel (1080p)
 https://stream.russian-tv.com/stream?channel=karusel
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Entertainment" tvg-group="Country: Russia;Type: Entertainment;Language: Russian",Che! (576p)
-http://flussonic.linkintel.ru/che/index.m3u8
+http://31.148.48.15/Che/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Auto" tvg-group="Country: Russia;Type: Auto;Language: Russian",City Eden AutoGid [Not 24/7]
 https://cityeden.catcast.tv/content/47515/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Music" tvg-group="Country: Russia;Type: Music;Language: Russian",City Eden Birma Play [Not 24/7]
@@ -205,8 +205,6 @@ http://31.148.48.15/Doktor/index.m3u8
 http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",Dom kino Premium (1080p)
 http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Lifestyle" tvg-group="Country: Russia;Type: Lifestyle;Language: Russian",Domashniy (576p)
-http://31.148.5.241/kanal_14/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: News" tvg-group="Country: Russia;Type: News;Language: Russian",Don 24 (1080p)
 https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",Dorama (576p)
@@ -234,7 +232,7 @@ http://185.121.1.163:8083/THTMusic/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",FON TV (1080p)
 https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Entertainment" tvg-group="Country: Russia;Type: Entertainment;Language: Russian",Friday! (576p)
-http://31.148.5.241/kanal_16/index.m3u8
+https://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",Gorodskoy telekanal (720p)
 https://gtk.tv/hls/gtyar.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: News" tvg-group="Country: Russia;Type: News;Language: Russian",Govorit Moskva (720p)
@@ -244,7 +242,7 @@ https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",Gubernia Samara (576p)
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Kids" tvg-group="Country: Russia;Type: Kids;Language: Russian",Gulli Girl (576p)
-http://flussonic.linkintel.ru/gulli_girl/index.m3u8
+https://live-3.otcnet.ru/GulliGirl/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",Hollywood (1080p)
 http://31.148.48.15/MGM_HD/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Relax" tvg-group="Country: Russia;Type: Relax;Language: Russian",Home 4K
@@ -310,7 +308,7 @@ https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",Kuraj-TV (576p)
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Comedy" tvg-group="Country: Russia;Type: Comedy;Language: Russian",KVN TV (576p)
-http://178.124.179.122:8080/KVN-TV/index.m3u8
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",LDPR TV (1080p)
 http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: News" tvg-group="Country: Russia;Type: News;Language: Russian",Legendarnyy 24
@@ -324,7 +322,7 @@ https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Music" tvg-group="Country: Russia;Type: Music;Language: Russian",Maidan (720p)
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Kids" tvg-group="Country: Russia;Type: Kids;Language: Russian",Mama (576p)
-http://flussonic.linkintel.ru/mama/index.m3u8
+http://31.148.48.15/Mama/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",Match! Arena (720p)
 http://31.148.48.15/Match_Arena_HD/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",Match! Boets (576p)
@@ -335,8 +333,8 @@ http://31.148.48.15/Match_Igra_HD/index.m3u8
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",Match! Strana (720p)
 http://31.148.48.15/Match_Strana/index.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",Match! Ultra (1080p)
-http://31.148.5.241/kanal_3/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",Match! Ultra (576p)
+http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: News" tvg-group="Country: Russia;Type: News;Language: Russian",Millet (720p)
 https://live1.1tvcrimea.ru/milletlive.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Kids" tvg-group="Country: Russia;Type: Kids;Type: Music;Language: Russian",Mini Disco (720p)
@@ -413,8 +411,6 @@ https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 http://31.148.48.15/O2_HD/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Outdoor" tvg-group="Country: Russia;Type: Outdoor;Language: Russian",Okhota i rybalka (576p)
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",Okko Futbol (576p)
-http://178.124.179.122:8080/Setanta1/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",Oplot 2 (720p)
 http://91.224.16.9:7779/Oplot_2/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: News" tvg-group="Country: Russia;Type: News;Language: Russian",Oplot TV (1080p)
@@ -426,7 +422,7 @@ http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Lifestyle" tvg-group="Country: Russia;Type: Lifestyle;Language: Russian",Otkritiy mir. Zdorove (576p)
 https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",OTR (576p)
-http://31.148.5.241/kanal_9/index.m3u8
+http://31.148.48.15/OTR/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Entertainment" tvg-group="Country: Russia;Type: Entertainment;Language: Russian",OTV-Prim (720p)
 https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",Patriot (720p)
@@ -460,7 +456,7 @@ http://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",Red Line (480p)
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",REN TV (576p)
-http://31.148.5.241/kanal_11/index.m3u8
+http://31.148.48.15/REN-TV/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Classic" tvg-group="Country: Russia;Type: Classic;Language: Russian",Retro (576p)
 http://176.118.197.101/Retro/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",Rodnoe Kino (576p)
@@ -481,14 +477,10 @@ https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=51
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Kids" tvg-group="Country: Russia;Type: Kids;Language: Russian",RU.TV Kids (720p)
 https://rutvkids.ru/live/efir/index.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",Rus (576p)
-http://31.148.5.241/kanal_21/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",Russia-1 (1080p)
 http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: News" tvg-group="Country: Russia;Type: News;Language: Russian",Russia-24 (1080p)
 https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Culture" tvg-group="Country: Russia;Type: Culture;Language: Russian",Russia-K (576p)
-http://31.148.5.241/kanal_6/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",Russian Extreme (576p)
 http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",Russkiy Bestseller (576p)
@@ -566,7 +558,7 @@ https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",Soyuzny (576p)
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Religious" tvg-group="Country: Russia;Type: Religious;Language: Russian",Spas (576p)
-http://31.148.5.241/kanal_12/index.m3u8
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",Star Family (1080p)
@@ -578,7 +570,7 @@ https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Music" tvg-group="Country: Russia;Type: Music;Language: Russian",Strana FM (720p)
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Family" tvg-group="Country: Russia;Type: Family;Language: Russian",STS (576p)
-http://31.148.5.241/kanal_13/index.m3u8
+http://176.118.197.101/CTC/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Kids" tvg-group="Country: Russia;Type: Kids;Language: Russian",STS kids (1080p)
 http://31.148.48.15/STS_Kids_HD/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Entertainment" tvg-group="Country: Russia;Type: Entertainment;Language: Russian",Subbota! (1080p)
@@ -632,7 +624,7 @@ http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",TV BRICS Russian (1080p)
 http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",TV Centr (576p)
-http://31.148.5.241/kanal_10/index.m3u8
+https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",TV PRO
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Entertainment" tvg-group="Country: Russia;Type: Entertainment;Language: Russian",Tvoe TV (1080p)
@@ -675,14 +667,10 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",Vetta 24 (576p) [Not 24/7]
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Documentary" tvg-group="Country: Russia;Type: Documentary;Language: Russian",viju History (576p)
-http://178.124.179.122:8080/HistoryHD/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",viju TV1000 (576p)
 http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Movies" tvg-group="Country: Russia;Type: Movies;Language: Russian",viju TV1000 russkoe (576p)
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",viju+ Sport (576p)
-http://31.148.5.241/Viasat_Sport/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Sports" tvg-group="Country: Russia;Type: Sports;Language: Russian",Vital Drive
 https://autopilot.catcast.tv/content/37909/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: Shop" tvg-group="Country: Russia;Type: Shop;Language: Russian",Vitrina TV (720p)

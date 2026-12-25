@@ -5,13 +5,19 @@ http://176.126.166.43:1935/live/312kino/playlist.m3u8
 http://176.126.166.43:1935/live/312musik/playlist.m3u8
 #EXTINF:-1 tvg-country="KG" tvg-language="kir,rus" group-title="Type: News" tvg-group="Country: Kyrgyzstan;Type: News;Language: Kirghiz;Language: Russian",Ala-Too 24 (480p) [Not 24/7]
 https://st2.mediabay.tv/KG_KTRK-Ala-too/playlist.m3u8
+#EXTINF:-1 tvg-country="KG" tvg-language="kir,rus" group-title="Type: Kids" tvg-group="Country: Kyrgyzstan;Type: Kids;Language: Kirghiz;Language: Russian",Balastan
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
 #EXTINF:-1 tvg-country="KG" tvg-language="kir,rus" group-title="Type: Kids" tvg-group="Country: Kyrgyzstan;Type: Kids;Type: Science;Language: Kirghiz;Language: Russian",Bilim Ilim (480p) [Not 24/7]
 http://gohoski.fvds.ru:3000/mediabay/611/index.m3u8
 #EXTINF:-1 tvg-country="KG" tvg-language="kir,rus" group-title="Type: General" tvg-group="Country: Kyrgyzstan;Type: General;Language: Kirghiz;Language: Russian",ElTR (480p) [Not 24/7]
 http://gohoski.fvds.ru:3000/mediabay/162/index.m3u8
+#EXTINF:-1 tvg-country="KG" tvg-language="kir,rus" group-title="Type: Culture" tvg-group="Country: Kyrgyzstan;Type: Culture;Language: Kirghiz;Language: Russian",Madaniyat
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
 #EXTINF:-1 tvg-country="KG" tvg-language="kir,rus" group-title="Type: Education" tvg-group="Country: Kyrgyzstan;Type: Education;Type: Culture;Type: Entertainment;Language: Kirghiz;Language: Russian",Manas TV (1080p)
 http://212.42.111.152:8080/hls/manas.m3u8
 #EXTINF:-1 tvg-country="KG" tvg-language="kir,rus" group-title="Type: General" tvg-group="Country: Kyrgyzstan;Type: General;Language: Kirghiz;Language: Russian",Osh Pirim (1080p) [Not 24/7]
 http://gohoski.fvds.ru:3000/mediabay/697/playlist.m3u8
 #EXTINF:-1 tvg-country="KG" tvg-language="kir,rus" group-title="Type: General" tvg-group="Country: Kyrgyzstan;Type: General;Language: Kirghiz;Language: Russian",TV1.KG (1080p)
 http://212.2.225.30:1935/live/site.stream/playlist.m3u8
+#EXTINF:-1 tvg-country="KG" tvg-language="kir,rus" group-title="Type: General" tvg-group="Country: Kyrgyzstan;Type: General;Language: Kirghiz;Language: Russian",UTRK
+https://stream.utrk.kg/tv/utrk2026/playlist.m3u8

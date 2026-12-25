@@ -85,8 +85,6 @@ https://parsa-tv.ya267961.workers.dev/Euro-Star
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: News" tvg-group="Country: Turkiye;Type: News;Language: Turkish",Flash Haber TV (1080p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-#EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Country: Turkiye" tvg-group="Country: Turkiye;Language: Turkish",FX (Turkiye)
-https://saran-live.ercdn.net/fx/index.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: Movies" tvg-group="Country: Turkiye;Type: Movies;Language: Turkish",Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: News" tvg-group="Country: Turkiye;Type: News;Language: Turkish",Guneydogu TV (720p)

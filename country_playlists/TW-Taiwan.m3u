@@ -3,6 +3,8 @@
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Religious" tvg-group="Country: Taiwan;Type: Religious;Language: Chinese",CGNTV Chinese (1080p)
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Entertainment" tvg-group="Country: Taiwan;Type: Entertainment;Language: Chinese",CTi Entertainment
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: General" tvg-group="Country: Taiwan;Type: General;Language: Chinese",CTi Variety (720p)
 http://23.237.10.66:16372
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: News" tvg-group="Country: Taiwan;Type: News;Language: Chinese",CTS News
@@ -19,8 +21,12 @@ http://125.227.210.55:1004/VideoInput/play.ts
 http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Movies" tvg-group="Country: Taiwan;Type: Movies;Language: Chinese",EBC Foreign Movie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Movies" tvg-group="Country: Taiwan;Type: Movies;Language: Chinese",EBC Movie
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: News" tvg-group="Country: Taiwan;Type: News;Language: Chinese",EBC News (1080p) [Not 24/7]
 http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Country: Taiwan" tvg-group="Country: Taiwan;Language: Chinese",EBC Variety
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: General" tvg-group="Country: Taiwan;Type: General;Language: Chinese",FTV One (720p) [Not 24/7]
 http://seb.sason.top/ptv/ftv.php?id=dy
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: News" tvg-group="Country: Taiwan;Type: News;Language: Chinese",FTV Taiwan (720p) [Not 24/7]
@@ -47,5 +53,13 @@ https://live.wcetv.com/hls/master-ttvnews.m3u8
 http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Entertainment" tvg-group="Country: Taiwan;Type: Entertainment;Language: Chinese",TVBS-Asia (1080p)
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Series" tvg-group="Country: Taiwan;Type: Series;Language: Chinese",Videoland Drama
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Country: Taiwan" tvg-group="Country: Taiwan;Language: Chinese",Videoland Max TV
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Movies" tvg-group="Country: Taiwan;Type: Movies;Language: Chinese",Videoland Movie
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Sports" tvg-group="Country: Taiwan;Type: Sports;Language: Chinese",Videoland Sports
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Religious" tvg-group="Country: Taiwan;Type: Religious;Language: Chinese",WXTV (480p)
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8

@@ -59,8 +59,6 @@ https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",ticker News (1080p)
 https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
-#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Shop" tvg-group="Country: Australia;Type: Shop;Language: English",TVSN (1080p)
-https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Shop" tvg-group="Country: Australia;Type: Shop;Language: English",TVSN Beauty (1080p)
 https://live-tvsn.simplestreamcdn.com/live12/tvsnbeauty/bitrate1.isml/.m3u8
 #EXTINF:-1 channel-id="News24Weather.au" tvg-id="News24Weather.au" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/36/News24_Weather.svg/revision/latest/scale-to-width-down/250?cb=20260726120829" tvg-country="AU" tvg-language="eng" group-title="Type: Weather" tvg-group="Country: Australia;Type: Weather;Language: English",NEWS24 WEATHER

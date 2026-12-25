@@ -93,6 +93,8 @@ https://d2ycaxub5x98iw.cloudfront.net/nlpo/clr-nlpo/merwetv/index.m3u8
 https://ms7.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="NL" tvg-language="nld" group-title="Type: General" tvg-group="Country: Netherlands;Type: General;Type: News;Language: Dutch",NH (1080p)
 https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
+#EXTINF:-1 tvg-country="NL" tvg-language="nld" group-title="Type: Kids" tvg-group="Country: Netherlands;Type: Kids;Language: Dutch",Nicktoons Scandinavia (576p)
+http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 #EXTINF:-1 tvg-country="NL" tvg-language="nld" group-title="Type: General" tvg-group="Country: Netherlands;Type: General;Language: Dutch",NOOS TV (720p)
 https://ms2.mx-cd.net/tv/276-2860564/Omroep_NOOS.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="NL" tvg-language="nld" group-title="Type: General" tvg-group="Country: Netherlands;Type: General;Language: Dutch",Omroep Brabant (1080p)

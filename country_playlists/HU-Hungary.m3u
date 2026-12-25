@@ -17,10 +17,6 @@ https://stream.iptvservice.eu/hls/balatontv.m3u8
 https://stream.streaming4u.hu/BerenteTV/index.m3u8
 #EXTINF:-1 tvg-country="HU" tvg-language="hun" group-title="Type: General" tvg-group="Country: Hungary;Type: General;Language: Hungarian",Budapest Europa Televizio (576p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-country="HU" tvg-language="hun" group-title="Type: Movies" tvg-group="Country: Hungary;Type: Movies;Language: Hungarian",Cinemax 2 Central Europe
-http://193.33.39.108:9009/play/a024
-#EXTINF:-1 tvg-country="HU" tvg-language="hun" group-title="Type: Movies" tvg-group="Country: Hungary;Type: Movies;Language: Hungarian",Cinemax Central Europe
-http://193.33.39.108:9023/play/a01b
 #EXTINF:-1 tvg-country="HU" tvg-language="hun" group-title="Type: General" tvg-group="Country: Hungary;Type: General;Language: Hungarian",Csurgo TV (720p)
 https://cstv.medialivecdn.hu/csurgotv/27725804dc13aa23b3970414524d2dbf.sdp/playlist.m3u8
 #EXTINF:-1 tvg-country="HU" tvg-language="hun" group-title="Type: General" tvg-group="Country: Hungary;Type: General;Language: Hungarian",Daru TV (720p)

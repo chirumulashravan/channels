@@ -103,8 +103,6 @@ https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Movies" tvg-group="Country: Mexico;Type: Movies;Language: Spanish",Filmex Clasico (1080p)
 https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Sports" tvg-group="Country: Mexico;Type: Sports;Language: Spanish",FOX Central (1080p)
-http://181.78.106.127:5000/play/a009/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Culture" tvg-group="Country: Mexico;Type: Culture;Type: Animation;Type: Entertainment;Language: Spanish",GikTVMX (720p)
 https://pistream.ddns.net/hls/stream.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Country: Mexico" tvg-group="Country: Mexico;Language: Spanish",Golden (1080p)
