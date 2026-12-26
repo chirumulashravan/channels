@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="BJ" tvg-language="fra" group-title="Type: Kids" tvg-group="Country: Benin;Type: Kids;Language: French",Benin TV Junior (720p)
-https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
+https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
 #EXTINF:-1 tvg-country="BJ" tvg-language="fra" group-title="Type: News" tvg-group="Country: Benin;Type: News;Language: French",Benin Web TV (720p)
 https://stream.beninwebtv.bj/2/live/stream.m3u8
 #EXTINF:-1 tvg-country="BJ" tvg-language="fra" group-title="Type: General" tvg-group="Country: Benin;Type: General;Language: French",Daabaaru TV (1080p)

@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: Religious" tvg-group="Country: Indonesia;Type: Religious;Language: Indonesian",Ahsan TV
+#EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: Religious" tvg-group="Country: Indonesia;Type: Religious;Language: Indonesian",Ahsan TV (720p)
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: Religious" tvg-group="Country: Indonesia;Type: Religious;Language: Indonesian",Al Wafa Tarim (720p)
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
@@ -61,7 +61,7 @@ http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8
 https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: General" tvg-group="Country: Indonesia;Type: General;Language: Indonesian",Kawanua TV (720p)
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: General" tvg-group="Country: Indonesia;Type: General;Language: Indonesian",Kilisuci TV
+#EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: General" tvg-group="Country: Indonesia;Type: General;Language: Indonesian",Kilisuci TV (360p)
 https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="ind" group-title="Type: News" tvg-group="Country: Indonesia;Type: News;Type: Music;Type: Religious;Language: Indonesian",Lingkar TV
 https://lingkartv.my.id/hls/lingkartv.m3u8

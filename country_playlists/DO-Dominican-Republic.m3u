@@ -182,7 +182,7 @@ https://5790d294af2dc.streamlock.net/lenaratv/lenaratv/playlist.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: News" tvg-group="Country: Dominican Republic;Type: News;Language: Spanish",Linieros TV (480p) [Not 24/7]
 https://soportedvb.click:3017/live/linierostvlive.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Dominican Republic;Type: General;Language: Spanish",Luna TV Canal 53 (1080p) [Not 24/7]
-https://streamtv.wnetwork.app/luzdivinatv.m3u8
+https://stream.lunatv.do/hls/prueba.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Dominican Republic;Type: Religious;Language: Spanish",Luz Divina TV (1080p) [Not 24/7]
 https://video.udwn.net:19360/luzdivinatv/luzdivinatv.m3u8
 #EXTINF:-1 tvg-country="DO" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Dominican Republic;Type: Music;Language: Spanish",Maimon TV Canal 3 (720p) [Not 24/7]

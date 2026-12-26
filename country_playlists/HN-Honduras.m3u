@@ -109,8 +109,8 @@ https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8
 https://viewhn.com/canal30/live/playlist.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Country: Honduras" tvg-group="Country: Honduras;Language: Spanish",TEN Canal 10 (720p) [Not 24/7]
 https://raw.githubusercontent.com/BellezaEmporium/IPTV_Exception/master/channels/hn/tentv.m3u8
-#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: News" tvg-group="Country: Honduras;Type: News;Language: Spanish",TSi
-http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8
+#EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: News" tvg-group="Country: Honduras;Type: News;Language: Spanish",TSi (720p)
+https://streaming.onnethn.com/TSI/index.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Honduras;Type: Entertainment;Language: Spanish",TV Centro 27.2 HD (720p)
 https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
 #EXTINF:-1 tvg-country="HN" tvg-language="spa" group-title="Type: General" tvg-group="Country: Honduras;Type: General;Language: Spanish",TV Centro HD (720p)

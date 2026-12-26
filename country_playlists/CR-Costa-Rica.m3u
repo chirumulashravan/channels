@@ -87,7 +87,7 @@ https://k20.usastreams.com:8081/tvsur/index.m3u8
 http://tvn.obix.tv:1935/TVN/CH14.stream_720p/playlist.m3u8
 #EXTINF:-1 tvg-country="CR" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Costa Rica;Type: Music;Language: Spanish",Urbano TV (720p)
 https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
-#EXTINF:-1 tvg-country="CR" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Costa Rica;Type: Music;Language: Spanish",Video Tour Channel
+#EXTINF:-1 tvg-country="CR" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Costa Rica;Type: Music;Language: Spanish",Video Tour Channel (1080p)
 https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
 #EXTINF:-1 tvg-country="CR" tvg-language="spa" group-title="Type: Music" tvg-group="Country: Costa Rica;Type: Music;Language: Spanish",Vintage Music (720p)
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
