@@ -131,6 +131,8 @@ https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: General" tvg-group="Country: Turkiye;Type: General;Language: Turkish",Konya Olay TV (720p)
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
+#EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Country: Turkiye" tvg-group="Country: Turkiye;Language: Turkish",Koza TV
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: Music" tvg-group="Country: Turkiye;Type: Music;Language: Turkish",Kral Pop TV (720p)
 https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: Culture" tvg-group="Country: Turkiye;Type: Culture;Language: Turkish",KRT (1080p)
@@ -189,6 +191,8 @@ https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Country: Turkiye" tvg-group="Country: Turkiye;Language: Turkish",PowerTurk TV (720p)
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: Music" tvg-group="Country: Turkiye;Type: Music;Language: Turkish",Radyo Gunes (360p)
+https://hls.radyogunes.com/live-video/visual.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Country: Turkiye" tvg-group="Country: Turkiye;Language: Turkish",Semerkand TV (1080p) [Not 24/7]
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-language="tur" group-title="Type: Religious" tvg-group="Country: Turkiye;Type: Religious;Type: Culture;Type: General;Language: Turkish",Sercem TV (1080p)

@@ -275,6 +275,10 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Series" tvg-group="Country: Sweden;Type: Series;Language: Swedish",V Series (1080p)
 http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Extra (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
+#EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Football (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Golf (540p)
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
 #EXTINF:-1 tvg-country="SE" tvg-language="swe" group-title="Type: Sports" tvg-group="Country: Sweden;Type: Sports;Language: Swedish",V Sport Motor (1080p)

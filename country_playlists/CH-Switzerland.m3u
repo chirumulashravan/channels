@@ -29,6 +29,8 @@ https://hostemea1236.s.gy/hostemea/nickschweiz/28/25/65/74/gg/locos.m3u8
 https://vstream-cdn.ch/hls/radio3i.m3u8
 #EXTINF:-1 tvg-country="CH" tvg-language="deu,fra,ita" group-title="Type: Music" tvg-group="Country: Switzerland;Type: Music;Language: German;Language: French;Language: Italian",RADIO DISCOunt TV (1080p)
 https://585b674743bbb.streamlock.net/9030/9030/playlist.m3u8
+#EXTINF:-1 tvg-country="CH" tvg-language="deu,fra,ita" group-title="Type: Music" tvg-group="Country: Switzerland;Type: Music;Language: German;Language: French;Language: Italian",Radio Ticino Channel (1080p)
+https://radioticino.com/tv.m3u8
 #EXTINF:-1 tvg-country="CH" tvg-language="deu,fra,ita" group-title="Type: General" tvg-group="Country: Switzerland;Type: General;Language: German;Language: French;Language: Italian",Rhone TV (1080p)
 https://edge14.vedge.infomaniak.com/livecast/ik:rhonetv/manifest.m3u8
 #EXTINF:-1 tvg-country="CH" tvg-language="deu,fra,ita" group-title="Type: News" tvg-group="Country: Switzerland;Type: News;Language: German;Language: French;Language: Italian",RTS Info (1080p)

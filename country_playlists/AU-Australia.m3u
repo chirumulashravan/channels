@@ -1,18 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",2GB (1080p)
-https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
-#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",3AW (1080p)
-https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
-#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",6PR (1080p)
-https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Entertainment" tvg-group="Country: Australia;Type: Entertainment;Language: English",9Gem (720p)
 https://9now-livestreams.akamaized.net/hls/live/2008311/gem-syd/master.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Entertainment" tvg-group="Country: Australia;Type: Entertainment;Type: Kids;Language: English",9Go! (720p)
 https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Lifestyle" tvg-group="Country: Australia;Type: Lifestyle;Language: English",9Life (720p)
 https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8
-#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Lifestyle" tvg-group="Country: Australia;Type: Lifestyle;Type: Relax;Language: English",10 Bold (1080p)
-https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Education" tvg-group="Country: Australia;Type: Education;Type: Kids;Language: English",ABC Entertains (720p)
 https://c.mjh.nz/abc-me.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: Australia;Type: Kids;Language: English",ABC Kids
@@ -43,24 +35,22 @@ http://tv1.intv.mk:1935/live/intv/index.m3u8
 https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Religious" tvg-group="Country: Australia;Type: Religious;Language: English",Mission Asia (1080p)
 https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
+#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",News24 Online Livestream 1 (540p) [Not 24/7]
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",News24 Online Livestream 2 (540p) [Not 24/7]
+https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
+#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",News24 Online Livestream 3 (540p) [Not 24/7]
+https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Weather" tvg-group="Country: Australia;Type: Weather;Language: English",News24 Weather
 https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",News24 World
 https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8
-#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",Sky News Extra 1 (540p) [Not 24/7]
-https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",Sky News Extra 2 (540p) [Not 24/7]
-https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
-#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",Sky News Extra 3 (540p) [Not 24/7]
-https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: Australia;Type: Sports;Language: English",Sky Racing 1 (720p)
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: Australia;Type: Sports;Language: English",Sky Racing 2 (720p)
 https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: News" tvg-group="Country: Australia;Type: News;Language: English",ticker News (1080p)
 https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
-#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Shop" tvg-group="Country: Australia;Type: Shop;Language: English",TVSN Beauty (1080p)
-https://live-tvsn.simplestreamcdn.com/live12/tvsnbeauty/bitrate1.isml/.m3u8
 #EXTINF:-1 channel-id="News24Weather.au" tvg-id="News24Weather.au" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/36/News24_Weather.svg/revision/latest/scale-to-width-down/250?cb=20260726120829" tvg-country="AU" tvg-language="eng" group-title="Type: Weather" tvg-group="Country: Australia;Type: Weather;Language: English",NEWS24 WEATHER
 http://vpn.purepure.online:80/play/live.php?mac=00:1A:79:2E:5A:B6&stream=1812073&extension=ts&play_token=A1WVs32n67
 #EXTINF:-1 channel-id="mjh-10-nicktoons-90s" tvg-id="mjh-10-nicktoons-90s" tvg-logo="https://10.com.au/ip/s3/2024/06/07/a1aaf63737e7d2076759dd850b58471a-1319376.png?image-profile=logo" tvg-country="AU" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: Australia;Type: Kids;Language: English", NickToons 90s

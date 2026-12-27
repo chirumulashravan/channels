@@ -33,7 +33,7 @@ http://seb.sason.top/ptv/ftv.php?id=dy
 http://seb.sason.top/ptv/ftv.php?id=tw
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Religious" tvg-group="Country: Taiwan;Type: Religious;Language: Chinese",Good 2 (720p)
 https://live.streamingfast.net/osmflivech2.m3u8
-#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Culture" tvg-group="Country: Taiwan;Type: Culture;Language: Chinese",Hakka TV
+#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Culture" tvg-group="Country: Taiwan;Type: Culture;Language: Chinese",Hakka TV [Not 24/7]
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Culture" tvg-group="Country: Taiwan;Type: Culture;Language: Chinese",Indigenous TV (720p)
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
@@ -47,8 +47,8 @@ http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 https://lbs-us1.suprememastertv.com/720p.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: General" tvg-group="Country: Taiwan;Type: General;Language: Chinese",Taiwan Indigenous TV (720p)
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: News" tvg-group="Country: Taiwan;Type: News;Language: Chinese",TTV News
-https://live.wcetv.com/hls/master-ttvnews.m3u8
+#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: News" tvg-group="Country: Taiwan;Type: News;Language: Chinese",TTV News [Not 24/7]
+https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: News" tvg-group="Country: Taiwan;Type: News;Language: Chinese",TVBS News
 http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: Entertainment" tvg-group="Country: Taiwan;Type: Entertainment;Language: Chinese",TVBS-Asia (1080p)
