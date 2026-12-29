@@ -13,8 +13,8 @@ https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",Alb UK TV (1080p) [Not 24/7]
 http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Documentary" tvg-group="Country: United Kingdom;Type: Documentary;Language: English",Animal Planet Europe (540p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Movies" tvg-group="Country: United Kingdom;Type: Movies;Language: English",AMC Europe (1080p)
+http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",ATN Bangla UK (576p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",BabyTV (576p)
@@ -25,8 +25,8 @@ https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/
 https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Series" tvg-group="Country: United Kingdom;Type: Series;Language: English",BBC Drama (1080p)
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Documentary" tvg-group="Country: United Kingdom;Type: Documentary;Type: Culture;Language: English",BBC Four (720p) [Not 24/7]
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Documentary" tvg-group="Country: United Kingdom;Type: Documentary;Type: Culture;Language: English",BBC Four (1080p)
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",BBC News Pashto (720p)
 https://vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/pc_hd_abr_v2.mpd
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",BBC One (720p)
@@ -85,20 +85,12 @@ https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_str
 https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_024/iptv_hd_abr_v1.mpd
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",BBC Scotland (720p)
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/iptv_hd_abr_v1.mpd
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",BBC Three (720p)
-https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.mpd
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Blippi & Friends (720p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",BBC Three (1080p)
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",Brit Asia TV (1080p)
 https://hls.autopo.st/hls/britasiatv/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",Canaf54 TV (480p)
 https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Animation" tvg-group="Country: United Kingdom;Type: Animation;Type: Kids;Language: English",Cartoon Network CEE (720p)
-http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Animation" tvg-group="Country: United Kingdom;Type: Animation;Type: Kids;Language: English",Cartoon Network MENA (720p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Animation" tvg-group="Country: United Kingdom;Type: Animation;Type: Kids;Language: English",Cartoonito MENA (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Music" tvg-group="Country: United Kingdom;Type: Music;Type: Entertainment;Language: English",Celeb TV UK (1080p)
 https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Business" tvg-group="Country: United Kingdom;Type: Business;Language: English",CNBC Europe (720p)
@@ -109,14 +101,10 @@ https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlis
 http://88.212.7.14/live/test_cai_hevc/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: United Kingdom;Type: Sports;Language: English",DAZN Combat (684p)
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: United Kingdom;Type: Sports;Language: English",DAZN F1 (1080p)
-http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",Deen TV (576p)
 https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Disney Channel EMEA (576p)
 http://5.57.74.130/Disney/index.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Disney Channel Scandinavia (360p)
-http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Series" tvg-group="Country: United Kingdom;Type: Series;Language: English",Don't Tell The Bride (1080p)
 https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: News" tvg-group="Country: United Kingdom;Type: News;Language: English",Dunya News UK (720p) [Not 24/7]
@@ -189,14 +177,12 @@ https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
 https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",Latest TV (480p)
 https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: News" tvg-group="Country: United Kingdom;Type: News;Language: English",LuaLua TV (1080p)
-http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Entertainment" tvg-group="Country: United Kingdom;Type: Entertainment;Language: English",Magnavision TV (720p)
 https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Cooking" tvg-group="Country: United Kingdom;Type: Cooking;Type: Education;Language: English",Master Chefs Academy TV (720p)
 https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Moonbug Kids (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Series" tvg-group="Country: United Kingdom;Type: Series;Language: English",Most Haunted (1080p)
 https://amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Animation" tvg-group="Country: United Kingdom;Type: Animation;Type: Kids;Language: English",Mr Bean Animated (1080p)
@@ -219,12 +205,12 @@ https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8
 https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Religious" tvg-group="Country: United Kingdom;Type: Religious;Language: English",MTA8 America (1080p)
 https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Music" tvg-group="Country: United Kingdom;Type: Music;Language: English",MTV 80s (576i)
+https://autopilot.catcast.tv/mobile.m3u8?channel_id=51021&token=23953fd58e1c148355affdc6dd368039&server=v2.catcast.tv
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Music" tvg-group="Country: United Kingdom;Type: Music;Language: English",MTV 90s (576i)
+https://autopilot.catcast.tv/mobile.m3u8?channel_id=51022&token=272f0e4e5bdc25d13c300afb4b791b61&server=v2.catcast.tv
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Sports" tvg-group="Country: United Kingdom;Type: Sports;Language: English",MUTV (720p)
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Documentary" tvg-group="Country: United Kingdom;Type: Documentary;Language: English",National Geographic Middle East (540p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Documentary" tvg-group="Country: United Kingdom;Type: Documentary;Language: English",National Geographic Wild Middle East (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Religious" tvg-group="Country: United Kingdom;Type: Religious;Language: English",New Media TV (720p)
 https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: United Kingdom;Type: Kids;Language: English",Nickelodeon Global (576p)
@@ -301,10 +287,12 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/mas
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Music" tvg-group="Country: United Kingdom;Type: Music;Language: English",Totalmusic (1080p)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Travel" tvg-group="Country: United Kingdom;Type: Travel;Language: English",Travel Channel EMEA (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Series" tvg-group="Country: United Kingdom;Type: Series;Language: English",True Crime (1080p)
 https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Comedy" tvg-group="Country: United Kingdom;Type: Comedy;Language: English",U&Dave (1080p)
+http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
+#EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Type: Outdoor" tvg-group="Country: United Kingdom;Type: Outdoor;Language: English",U&Eden (1080p)
+http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",Utsav Bharat (720p)
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",Utsav Plus (720p)
@@ -327,8 +315,6 @@ https://i.mjh.nz/.r/10-eightoutof10cats.m3u8
 http://41.205.93.154/BBCONE/index.m3u8
 #EXTINF:-1 tvg-chno="102" tvg-id="ITV1.HD.uk" tvg-name="ITV1" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24292_dark_360w_270h.png" tvg-country="UK" tvg-language="eng" group-title="Type: General" tvg-group="Country: United Kingdom;Type: General;Language: English",ITV1
 http://176.65.153.4:4004/play/a07n/index.m3u8
-#EXTINF:-1 tvg-chno="210" tvg-id="Turner.Classic.Movies.HD.us2" tvg-name="Turner Classic Movies" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12852_dark_360w_270h.png" tvg-country="UK" tvg-language="eng" group-title="Country: United Kingdom" tvg-group="Country: United Kingdom;Language: English",Turner Classic Movies
-https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 channel-id="mjh-bbc-news-fast" tvg-id="mjh-bbc-news-fast" tvg-logo="https://imageresizer.static9.net.au/85c0UKHMSSRPXJ2MJ2PXqvUcXok=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F03%2F763537%2Fbbc_squircle.png" tvg-country="UK" tvg-language="eng" group-title="Type: News" tvg-group="Country: United Kingdom;Type: News;Language: English",BBC News
 https://i.mjh.nz/.r/bbc-news-fast.m3u8
 #EXTINF:-1 tvg-chno="14" tvg-id="BBC.News.(North.America).HD.us2" tvg-name="BBC World News" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png" tvg-country="UK" tvg-language="eng" group-title="Type: News" tvg-group="Country: United Kingdom;Type: News;Language: English",BBC World News

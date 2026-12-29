@@ -77,8 +77,8 @@ https://play.redecinturaoverde.com.br/playlist.m3u8
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: General" tvg-group="Country: Brazil;Type: General;Language: Portuguese",COM Brasil (720p)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
-#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Sports" tvg-group="Country: Brazil;Type: Sports;Language: Portuguese",Combate (720p)
-http://143.14.134.107/167/index.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Sports" tvg-group="Country: Brazil;Type: Sports;Language: Portuguese",Combate (1080p)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=960
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Comedy" tvg-group="Country: Brazil;Type: Comedy;Language: Portuguese",Comedy Central Brasil (480p)
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="por" group-title="Type: Entertainment" tvg-group="Country: Brazil;Type: Entertainment;Language: Portuguese",Conecta Mais TV (720p)

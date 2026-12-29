@@ -221,5 +221,7 @@ https://vs20.live.opencaster.com/diego_57244803/index.m3u8
 https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Outdoor" tvg-group="Country: Colombia;Type: Outdoor;Language: Spanish",UMC TV (720p)
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
+#EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: General" tvg-group="Country: Colombia;Type: General;Language: Spanish",Veo Television
+https://movil.ejeserver.com/live/veotv.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Sports" tvg-group="Country: Colombia;Type: Sports;Language: Spanish",Win+ Futbol (1080p)
 http://190.61.42.218:9000/play/a01s/index.m3u8

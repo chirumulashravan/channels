@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="SG" tvg-language="eng,msa,zho,tam" group-title="Type: Animation" tvg-group="Country: Singapore;Type: Animation;Language: English;Language: Malay;Language: Chinese;Language: Tamil",Aniplus Asia (720p)
 https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
+#EXTINF:-1 tvg-country="SG" tvg-language="eng,msa,zho,tam" group-title="Type: Movies" tvg-group="Country: Singapore;Type: Movies;Type: Series;Language: English;Language: Malay;Language: Chinese;Language: Tamil",AXN Asia (720p)
+https://live.msnetworks.net/axn/master.m3u8
 #EXTINF:-1 tvg-country="SG" tvg-language="eng,msa,zho,tam" group-title="Type: Movies" tvg-group="Country: Singapore;Type: Movies;Language: English;Language: Malay;Language: Chinese;Language: Tamil",Cinemax Asia (720p)
 https://tinyurl.com/44efw2rx
 #EXTINF:-1 tvg-country="SG" tvg-language="eng,msa,zho,tam" group-title="Type: News" tvg-group="Country: Singapore;Type: News;Language: English;Language: Malay;Language: Chinese;Language: Tamil",CNA International (1080p)

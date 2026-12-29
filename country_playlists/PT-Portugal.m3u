@@ -51,6 +51,8 @@ https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="PT" tvg-language="por" group-title="Type: General" tvg-group="Country: Portugal;Type: General;Language: Portuguese",TVI (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
+#EXTINF:-1 tvg-country="PT" tvg-language="por" group-title="Type: Series" tvg-group="Country: Portugal;Type: Series;Language: Portuguese",TVI Ficcao (720p)
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
 #EXTINF:-1 tvg-country="PT" tvg-language="por" group-title="Type: Entertainment" tvg-group="Country: Portugal;Type: Entertainment;Language: Portuguese",TVI Reality (720p) [Not 24/7]
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 #EXTINF:-1 tvg-country="PT" tvg-language="por" group-title="Type: General" tvg-group="Country: Portugal;Type: General;Language: Portuguese",V+ TVI (720p)
