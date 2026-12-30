@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",7 News (720p)
-https://sscsott.com/7news/live/index.m3u8
-#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Music" tvg-group="Country: Pakistan;Type: Music;Language: English;Language: Urdu",8XM
-https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",24 News HD
 https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",92 News HD (720p)
@@ -13,18 +9,24 @@ https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
 https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Entertainment" tvg-group="Country: Pakistan;Type: Entertainment;Language: English;Language: Urdu",Aaj Entertainment (1080p)
 https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",Aaj News (480p)
+https://live.msnetworks.net/aaj-news/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",ABN News (360p)
 https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8
+#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: General" tvg-group="Country: Pakistan;Type: General;Language: English;Language: Urdu",ARY Digital (720p)
+https://live.msnetworks.net/ary-digital/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",ARY News (480p)
 https://live.msnetworks.net/ary-news/master.m3u8
-#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: General" tvg-group="Country: Pakistan;Type: General;Language: English;Language: Urdu",aurLife HD (614p)
-http://124.109.47.101/hls/stream1.m3u8
+#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: General" tvg-group="Country: Pakistan;Type: General;Language: English;Language: Urdu",aurLife HD (720p)
+https://live.msnetworks.net/aur-life/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Entertainment" tvg-group="Country: Pakistan;Type: Entertainment;Language: English;Language: Urdu",AVT Khyber (720p)
 https://live.msnetworks.net/avy-khyber/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: General" tvg-group="Country: Pakistan;Type: General;Language: English;Language: Urdu",BS Film (576p)
 https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",City 41 (576p)
 http://163.61.227.29:8000/play/a02r/index.m3u8
+#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",City 42 (720p)
+https://live.msnetworks.net/city-42/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Travel" tvg-group="Country: Pakistan;Type: Travel;Language: English;Language: Urdu",Discover Pakistan (1080p)
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",Dunya News (720p)
@@ -45,12 +47,14 @@ https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8
 https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Religious" tvg-group="Country: Pakistan;Type: Religious;Language: English;Language: Urdu",Grace Network (720p)
 https://livecdn.live247stream.com/grace/tv/playlist.m3u8
-#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Culture" tvg-group="Country: Pakistan;Type: Culture;Language: English;Language: Urdu",HarPal Geo (360p)
-https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
+#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",Hum News (720p)
+https://live.msnetworks.net/hum-news/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Entertainment" tvg-group="Country: Pakistan;Type: Entertainment;Language: English;Language: Urdu",Hum Sitaray (480p)
 https://live.msnetworks.net/hum-sitaray/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Entertainment" tvg-group="Country: Pakistan;Type: Entertainment;Language: English;Language: Urdu",Hum TV (720p)
 https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
+#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Movies" tvg-group="Country: Pakistan;Type: Movies;Language: English;Language: Urdu",InPlus Pakistan (720p)
+https://live.msnetworks.net/in-plus/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Religious" tvg-group="Country: Pakistan;Type: Religious;Language: English;Language: Urdu",Isaac TV (720p)
 https://livecdn.live247stream.com/isaac/tv/playlist.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Music" tvg-group="Country: Pakistan;Type: Music;Language: English;Language: Urdu",Jalwa TV
@@ -73,8 +77,6 @@ https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Cooking" tvg-group="Country: Pakistan;Type: Cooking;Language: English;Language: Urdu",Masala TV
 https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
-#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",Mashriq TV
-https://cdn4.mjunoon.tv:8087/streamtest/108M/chunks.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",Neo News (1080p)
 https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",News One (720p)
@@ -97,6 +99,10 @@ https://live.msnetworks.net/ptv-home/master.m3u8
 https://live.msnetworks.net/ptv-news/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Sports" tvg-group="Country: Pakistan;Type: Sports;Language: English;Language: Urdu",PTV Sports (720p)
 https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Country: Pakistan" tvg-group="Country: Pakistan;Language: English;Language: Urdu",PTV World (1080p)
+https://ptvstream1.nayatel.com:8096/transcoder/ptvworldtrc_source/playlist.m3u8
+#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",Public News (720p)
+https://live.msnetworks.net/public-tv/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Country: Pakistan" tvg-group="Country: Pakistan;Language: English;Language: Urdu",Samaa TV (576p)
 https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Country: Pakistan" tvg-group="Country: Pakistan;Language: English;Language: Urdu",Shine Star TV (720p) [Not 24/7]
@@ -105,6 +111,8 @@ https://f-tx-edge-87.christianworldmedia.com/shinetvpak2/mp4:shinetvpak2/playlis
 https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",Such TV (1080p)
 https://video.primexsports.com/suchnews/live/playlist.m3u8
+#EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: News" tvg-group="Country: Pakistan;Type: News;Language: English;Language: Urdu",Suno News HD (720p)
+https://live.msnetworks.net/suno-news/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Type: Sports" tvg-group="Country: Pakistan;Type: Sports;Language: English;Language: Urdu",Ten Sports Pakistan (720p)
 https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-country="PK" tvg-language="eng,urd" group-title="Country: Pakistan" tvg-group="Country: Pakistan;Language: English;Language: Urdu",Zindagi TV (576p) [Not 24/7]

@@ -125,6 +125,8 @@ https://stream2.kanald.ro/iphone/knd2-live.m3u8
 https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-language="ron" group-title="Type: General" tvg-group="Country: Romania;Type: General;Language: Romanian",M9TV Romania (576i)
 https://netstreaming.eu/m9tv.m3u8
+#EXTINF:-1 tvg-country="RO" tvg-language="ron" group-title="Type: Music" tvg-group="Country: Romania;Type: Music;Language: Romanian",Marosvasarhelyi Radio Romania (576p)
+https://stream3.srr.ro/live/radio-muresm/playlist.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-language="ron" group-title="Type: General" tvg-group="Country: Romania;Type: General;Language: Romanian",mditv (576i) [Not 24/7]
 http://91.235.165.117:8001/play/a01p/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-language="ron" group-title="Type: Lifestyle" tvg-group="Country: Romania;Type: Lifestyle;Language: Romanian",MediCOOL TV

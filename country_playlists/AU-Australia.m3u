@@ -5,6 +5,8 @@ https://9now-livestreams.akamaized.net/hls/live/2008311/gem-syd/master.m3u8
 https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Lifestyle" tvg-group="Country: Australia;Type: Lifestyle;Language: English",9Life (720p)
 https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8
+#EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: General" tvg-group="Country: Australia;Type: General;Language: English",ABC Australia
+https://tinyurl.com/ABCAPAC
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Education" tvg-group="Country: Australia;Type: Education;Type: Kids;Language: English",ABC Entertains (720p)
 https://c.mjh.nz/abc-me.m3u8
 #EXTINF:-1 tvg-country="AU" tvg-language="eng" group-title="Type: Kids" tvg-group="Country: Australia;Type: Kids;Language: English",ABC Kids
