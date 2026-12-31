@@ -387,6 +387,8 @@ https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: General" tvg-group="Country: Russia;Type: General;Language: Russian",Nizhniy Novgorod 24 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",Novogodni (1080p)
+http://200.234.100.204:8791/channel.m3u
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Type: News" tvg-group="Country: Russia;Type: News;Language: Russian",Novorossiya TV (1080p)
 http://31.131.139.253:9002/novoros/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="rus" group-title="Country: Russia" tvg-group="Country: Russia;Language: Russian",NST (576p)

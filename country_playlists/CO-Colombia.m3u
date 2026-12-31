@@ -91,6 +91,8 @@ https://live20.bozztv.com/akamaissh101/ssh101/cncvalledupar1/playlist.m3u8
 https://lbgo.bozztv.com/ssh101/ssh101/Cosmovisi%C3%B3n/playlist.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Religious" tvg-group="Country: Colombia;Type: Religious;Language: Spanish",Cristovision (720p)
 https://5fc584f3f19c9.streamlock.net/cristovision/videocristovision/playlist.m3u8
+#EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Movies" tvg-group="Country: Colombia;Type: Movies;Language: Spanish",DHE (1080p)
+http://45.130.161.15:8000/play/a02r/index.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Education" tvg-group="Country: Colombia;Type: Education;Language: Spanish",Eduvision (1080p)
 https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8
 #EXTINF:-1 tvg-country="CO" tvg-language="spa" group-title="Type: Outdoor" tvg-group="Country: Colombia;Type: Outdoor;Language: Spanish",El Mundo del Campo (1080p)

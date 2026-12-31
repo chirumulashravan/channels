@@ -75,6 +75,8 @@ https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFX
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: News" tvg-group="Country: China;Type: News;Language: Chinese",Changsha News Channel
 https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
+#EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Country: China" tvg-group="Country: China;Language: Chinese",Chaozhou Comprehensive Channel
+http://27.41.251.17:1080/hls/503/index.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: General" tvg-group="Country: China;Type: General;Language: Chinese",Chaozhou Public Channel
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Movies" tvg-group="Country: China;Type: Movies;Language: Chinese",CHC Action (1080p)
@@ -123,6 +125,8 @@ http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 http://120.39.52.202:5140/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: General" tvg-group="Country: China;Type: General;Language: Chinese",Fujian Straits TV
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
+#EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Travel" tvg-group="Country: China;Type: Travel;Language: Chinese",Global Travel Channel
+http://120.76.248.139/live/bfgd/4200000147.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Type: Animation" tvg-group="Country: China;Type: Animation;Type: Kids;Language: Chinese",Golden Eagle Cartoon (576p)
 http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
 #EXTINF:-1 tvg-country="CN" tvg-language="zho" group-title="Country: China" tvg-group="Country: China;Language: Chinese",Guangdong Satellite TV [Not 24/7]

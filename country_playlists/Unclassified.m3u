@@ -77,8 +77,6 @@ http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 https://stream.a1mediagroep.nl/hls/a1tv.m3u8
 #EXTINF:-1,A7 TV (720p) [Not 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
-#EXTINF:-1,A7TV (1080p)
-https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1,A News (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 #EXTINF:-1,A Spor SD (1080p)
@@ -277,6 +275,8 @@ http://46.32.176.50/anitv/index.m3u8
 http://213.91.179.28:8000/play/a05r
 #EXTINF:-1,Animal Planet (India) HD (1080p)
 http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8
+#EXTINF:-1,Animal Planet Europe Romania (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152
 #EXTINF:-1,Animal Planet Latin America HD (1080p)
 http://200.50.155.180:8010/play/animal/index.m3u8
 #EXTINF:-1,Animax Asia India (1080p)
@@ -347,6 +347,8 @@ https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8
 https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8
 #EXTINF:-1,AuroraTV (720p)
 https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8
+#EXTINF:-1,auto motor und sport channel HD
+http://176.65.153.99:3001/play/a005/index.m3u8
 #EXTINF:-1,Avatar (Germany)
 https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
 #EXTINF:-1,Avivamiento TV (1080p) [Not 24/7]
@@ -401,10 +403,12 @@ https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
 http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 #EXTINF:-1,BBC Earth Romania (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
+#EXTINF:-1,BBC Earth Romania HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174
 #EXTINF:-1,BBC Earth US (1080p)
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
-#EXTINF:-1,BBC First Romania (576i)
-https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8
+#EXTINF:-1,BBC First Romania (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444175
 #EXTINF:-1,BBC News Africa (1080p)
 https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd
 #EXTINF:-1,BBC News Europe
@@ -669,8 +673,14 @@ http://186.219.52.187/canal_rural/index.m3u8
 https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
 #EXTINF:-1,Canal TRO (1080p)
 http://138.94.3.106:8000/play/a07i/index.m3u8
+#EXTINF:-1,Canal+ Action Europe Czechia
+http://176.65.153.99:3001/play/a017/index.m3u8
 #EXTINF:-1,Canal+ Action Europe Slovakia (720p)
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
+#EXTINF:-1,Canal+ Sport 1
+http://176.65.153.99:3001/play/a015/index.m3u8
+#EXTINF:-1,Canal+ Sport 2
+http://176.65.153.99:3002/play/a01q/index.m3u8
 #EXTINF:-1,Canale 5 HD (1080p)
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 #EXTINF:-1,Canela TV (1080p)
@@ -1071,12 +1081,26 @@ https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8
 https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
 #EXTINF:-1,DG:TV (1080p)
 https://mdn.dg.church/673ac57a073a4-1/index.m3u8
+#EXTINF:-1,Digi 24 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444046
+#EXTINF:-1,Digi Animal World HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444178
+#EXTINF:-1,Digi Life HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444180
 #EXTINF:-1,Digi Sport 1 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
+#EXTINF:-1,Digi Sport 1 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075
 #EXTINF:-1,Digi Sport 2 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
+#EXTINF:-1,Digi Sport 2 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080
 #EXTINF:-1,Digi Sport 3 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
+#EXTINF:-1,Digi Sport 3 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
+#EXTINF:-1,Digi World HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444179
 #EXTINF:-1,Discovery Channel (Bulgaria)
 http://213.91.179.28:8000/play/a044
 #EXTINF:-1,Discovery Channel (India) HD (1080p)
@@ -1095,8 +1119,14 @@ http://38.224.231.176:8000/play/a01j/index.m3u8
 http://38.134.250.110:8000/play/a003/index.m3u8
 #EXTINF:-1,Discovery Science (India) (576p)
 http://45.251.32.131:8096/DISCOVERY_SCIENCE/index.m3u8
+#EXTINF:-1,Discovery Science Europe UK (720p)
+http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8
+#EXTINF:-1,Discovery Science Latin America Brazil (720p)
+https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8
 #EXTINF:-1,Discovery Turbo (India) (576p)
 http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8
+#EXTINF:-1,Discovery Turbo Latin America Brazil (720p)
+https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8
 #EXTINF:-1,Discovery World Brazil (720p)
 http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 #EXTINF:-1,Disney Channel (Bulgaria) (576i)
@@ -1121,6 +1151,8 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8
 http://111.88.7.92:8000/play/a00o/index.m3u8
 #EXTINF:-1,Disney XD (Poland) (576p)
 http://185.227.34.179:8080/disney-xd/index.m3u8
+#EXTINF:-1,Diva (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037
 #EXTINF:-1,Diva SD (576i)
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
 #EXTINF:-1,Divya Darshan TV HD (1080p)
@@ -1143,6 +1175,8 @@ https://cdn-live.dltv.ac.th/dltv07.m3u8
 http://5.180.164.197:8080/DMAX/index.m3u8
 #EXTINF:-1,DMAX (Italy) HD (720p)
 http://102.129.186.182:81/dmax/index.m3u8
+#EXTINF:-1,DocuBox Romania (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183
 #EXTINF:-1,DocuBox Russia
 http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1,Dog the Bounty Hunter UK (1080p)
@@ -1177,7 +1211,9 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1,E4 (1080p)
 http://85.237.89.70:9590/uk-s/E4/index.m3u8
-#EXTINF:-1,E! East (1080p)
+#EXTINF:-1,E! (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444157
+#EXTINF:-1,E! (United States) East (1080p)
 http://23.237.104.106:8080/USA_E/index.m3u8
 #EXTINF:-1,E! Latin America Andes (720p)
 https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
@@ -1389,10 +1425,10 @@ https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 http://194.213.121.1:4321/udp/228.0.0.229:1234
 #EXTINF:-1,Film Cafe Romania (576i)
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1,Film Mania Romania (480p)
-https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1,Film Now (576i)
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8
+#EXTINF:-1,Film Now HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125
 #EXTINF:-1,FILMBOX+ Comedy Romania
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
 #EXTINF:-1,FILMBOX+ Festival HD (1080p)
@@ -1655,16 +1691,22 @@ https://dil9xdvretp0f.cloudfront.net/index.m3u8
 https://jmp2.uk/plu-63934c218ef524000757b122.m3u8
 #EXTINF:-1,HBO 2 (Czech Republic)
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
+#EXTINF:-1,HBO 2 (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135
 #EXTINF:-1,HBO 2 Central Europe HD (1080p)
 http://141.94.193.53/HBO2_HD/index.m3u8
 #EXTINF:-1,HBO 2 Latin America HD (1080p)
 http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1,HBO 3 (Czech Republic)
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
+#EXTINF:-1,HBO 3 (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137
 #EXTINF:-1,HBO 3 Central Europe HD (1080p)
 http://141.94.193.53/HBO3_HD/index.m3u8
 #EXTINF:-1,HBO (Czech Republic)
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
+#EXTINF:-1,HBO (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
 #EXTINF:-1,HBO Asia HD (1080p)
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
 #EXTINF:-1,HBO Asia SD
@@ -1689,6 +1731,8 @@ https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 http://45.177.114.114/HISTORY_2/index.m3u8
 #EXTINF:-1,History (Brazil) (720p)
 http://45.177.114.114/HISTORY/index.m3u8
+#EXTINF:-1,History (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444167
 #EXTINF:-1,History Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 #EXTINF:-1,History TV18 HD (1080p)
@@ -1821,8 +1865,10 @@ https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8
 https://jmp2.uk/plu-6728c87cc7626f0008b28149.m3u8
 #EXTINF:-1,Jibek Joly HD (1080p)
 https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
-#EXTINF:-1,JimJam Czechia
+#EXTINF:-1,JimJam (Hungary) Czechia
 http://88.212.15.50/live/test_jim_jam/playlist.m3u8
+#EXTINF:-1,JimJam (Romania) (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222
 #EXTINF:-1,Joy TV (1080p)
 https://ktismaservers.in:3412/live/joytvlive.m3u8
 #EXTINF:-1,JTV (720p)
@@ -1853,7 +1899,7 @@ https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8
 #EXTINF:-1,K2 (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
-#EXTINF:-1,K-TV (720p)
+#EXTINF:-1,K-TV (Austria) (720p)
 https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8
 #EXTINF:-1,Kanal 5 (360p)
 https://s2.teve.mk/tvstanici/2/playlist.m3u8
@@ -1861,8 +1907,12 @@ https://s2.teve.mk/tvstanici/2/playlist.m3u8
 https://restreamer1.tnt.ba/hls/kanal6.m3u8
 #EXTINF:-1,Kanal 7 (1080p) [Not 24/7]
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+#EXTINF:-1,Kanal D2 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444011
 #EXTINF:-1,Kanal D (Romania) (480p)
 https://stream1.kanald.ro/iphone/knd-live.m3u8
+#EXTINF:-1,Kanal D (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444006
 #EXTINF:-1,Kanal D Drama (1080p)
 http://38.250.174.39:8199/play/a03r/index.m3u8
 #EXTINF:-1,Kanal S
@@ -1923,8 +1973,6 @@ https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
 http://186.33.57.100:8000/play/a2sz/index.m3u8
 #EXTINF:-1,La Tele (1080p)
 http://190.93.224.42/LA-TELE/index.m3u8
-#EXTINF:-1,La Voz de Maria (720p)
-https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
 #EXTINF:-1,Laguna TV (1080p) [Not 24/7]
 https://cnn.hostlagarto.com/lagutv/playlist.m3u8
 #EXTINF:-1,LATV (1080p)
@@ -1991,6 +2039,8 @@ https://htvmada.mada.ps:4443/maannews/index.m3u8
 https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8
 #EXTINF:-1,Magic TV (Bulgaria) (720p)
 https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:-1,Magic TV (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200
 #EXTINF:-1,Man with a Plan DK
 https://jmp2.uk/plu-678f88bb272ded16b1558c5e.m3u8
 #EXTINF:-1,Man with a Plan NO
@@ -2245,6 +2295,8 @@ https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
 https://jmp2.uk/plu-65cf8d7428730900087c5907.m3u8
 #EXTINF:-1,National Geographic (Croatia) (1080p)
 http://176.61.157.250/NationalGeographic/index.m3u8
+#EXTINF:-1,National Geographic (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159
 #EXTINF:-1,National Geographic Wild (Romania) HD (1080i)
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 #EXTINF:-1,National Geographic Wild (Ukraine) (1080p)
@@ -2505,8 +2557,8 @@ https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8
 https://jmp2.uk/plu-5ff4b9ccf938f8000779eb99.m3u8
 #EXTINF:-1,One Piece Spain
 https://jmp2.uk/plu-680ba8992472a7200a183eb5.m3u8
-#EXTINF:-1,One TV (720p) [Not 24/7]
-https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8
+#EXTINF:-1,One TV (1080p)
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8
 #EXTINF:-1,ONE-TV (720p) [Not 24/7]
 https://core.live-apc.eu:5443/LiveApp/streams/backup.m3u8
 #EXTINF:-1,OnTV4U (1080p)
@@ -2775,8 +2827,12 @@ https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-a
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
 #EXTINF:-1,Prima (Czech Republic) (1080p)
 http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
-#EXTINF:-1,Prima TV (720p)
+#EXTINF:-1,Prima Sport 5 HD (1080p)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111
+#EXTINF:-1,Prima TV (Italy) (720p)
 https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
+#EXTINF:-1,Prima TV (Romania) HD
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444016
 #EXTINF:-1,Prime (Syria) (1080p)
 https://cdn.bestream.io/prime/prime.m3u8
 #EXTINF:-1,Pro Arena HD (1080p)
@@ -3101,10 +3157,10 @@ https://stream.skynewsarabia.com/ott/ott.m3u8
 https://stream.skynewsarabia.com/vertical/vertical.m3u8
 #EXTINF:-1,Sky Sports Main Event (1080p)
 http://94.130.33.171:8089/115/index.m3u8
-#EXTINF:-1,SkyShowtime 1
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
-#EXTINF:-1,SkyShowtime 2
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
+#EXTINF:-1,SkyShowtime 1 (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444131
+#EXTINF:-1,SkyShowtime 2 (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444132
 #EXTINF:-1,Smart TV (576i)
 https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
 #EXTINF:-1,Smile TV (720p)
@@ -3187,6 +3243,8 @@ https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadi
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
 #EXTINF:-1,Star Channel (Chile) (720p)
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
+#EXTINF:-1,Star Channel Latin America Central America
+http://45.130.161.15:8000/play/a044/index.m3u8
 #EXTINF:-1,Star Channel Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 #EXTINF:-1,Star Cinema
@@ -3531,6 +3589,8 @@ https://cdn.adesaplus.com/TV3/index.m3u8
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
 #EXTINF:-1,TV 4 (1080p)
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
+#EXTINF:-1,TV5 (Philippines) (1080p)
+http://136.239.158.30:6610/001/2/ch00000090990000001088/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Boh0xOsaoSFLqA0PEh9gVjiytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001213&contentid=ch00000000000000001213&videoid=ch00000090990000001088&recommendtype=0&userid=1150006064464&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=J62NMXIGLTMXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1,TV6 (1080p)
 http://57.128.210.196:8080/160/index.m3u8
 #EXTINF:-1,TV7+
@@ -3625,8 +3685,8 @@ https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
 https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8
 #EXTINF:-1,TVL (720p) [Not 24/7]
 https://live.mariatvcdn.com/mariatvcdn/70564e1c6884c007c76f0c128d679eed.sdp/playlist.m3u8
-#EXTINF:-1,TVM (Malta)
-http://80.79.6.221:25461/smash/public/19
+#EXTINF:-1,TVM (Malta) (720p)
+https://dist11.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/2/0/index.m3u8
 #EXTINF:-1,TVMax (1080p)
 http://186.33.57.100:8000/play/a27a/index.m3u8
 #EXTINF:-1,TVN24 (Dominican Republic) (720p) [Not 24/7]
@@ -3791,20 +3851,30 @@ http://23.237.104.106:8080/USA_VH1/index.m3u8
 https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
 #EXTINF:-1,Viafree Movies NO
 https://jmp2.uk/plu-62beb44e3afd120007915d1b.m3u8
-#EXTINF:-1,Viasat Epic Drama Romania (576i)
-https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
+#EXTINF:-1,Viasat Epic Drama Romania (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035
 #EXTINF:-1,Viasat Epic Drama Ukraine (576p)
 http://195.189.60.253/118/index.m3u8
 #EXTINF:-1,Viasat Explore (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8
+#EXTINF:-1,Viasat Explore (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166
 #EXTINF:-1,Viasat History (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8
+#EXTINF:-1,Viasat History (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164
 #EXTINF:-1,Viasat Kino (Romania) (576i)
 http://91.235.165.117:8001/play/a055/index.m3u8
 #EXTINF:-1,Viasat Kino (Ukraine) Balkan (1080p)
 http://176.61.157.250/TV1000/index.m3u8
+#EXTINF:-1,Viasat Kino (Ukraine) Romania (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189
 #EXTINF:-1,Viasat Nature (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8
+#EXTINF:-1,Viasat Nature (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165
+#EXTINF:-1,Viasat True Crime Czechia
+http://176.65.153.99:3001/play/a00j/index.m3u8
 #EXTINF:-1,Vida Nueva TV
 https://mc.servidor.stream:19360/8240/8240.m3u8
 #EXTINF:-1,Video Rola (1080p)

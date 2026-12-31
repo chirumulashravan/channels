@@ -33,8 +33,6 @@ https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Music" tvg-group="Country: Canada;Type: Music;Language: English;Language: French",CKNO-FM (616p)
 https://videostream.jpbgdigital.com/NOWTV.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: News" tvg-group="Country: Canada;Type: News;Language: English;Language: French",CP24 (576p)
-https://tvsen6.aynaott.com/cp24/index.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Legislative" tvg-group="Country: Canada;Type: Legislative;Language: English;Language: French",CPAC English (720p)
 https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: General" tvg-group="Country: Canada;Type: General;Language: English;Language: French",CTV 2 Atlantic (720p)

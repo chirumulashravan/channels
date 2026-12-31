@@ -1,6 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-country="CZ" tvg-language="ces,slk" group-title="Type: General" tvg-group="Country: Czech Republic;Type: General;Language: Czech;Language: Slovak",Barrandov Krimi (1080p)
 https://dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-country="CZ" tvg-language="ces,slk" group-title="Type: Movies" tvg-group="Country: Czech Republic;Type: Movies;Language: Czech;Language: Slovak",Canal+ Cesko
+http://176.65.153.99:3001/play/a01p/index.m3u8
+#EXTINF:-1 tvg-country="CZ" tvg-language="ces,slk" group-title="Type: Movies" tvg-group="Country: Czech Republic;Type: Movies;Language: Czech;Language: Slovak",Canal+ Classics
+http://176.65.153.99:3002/play/a01u/index.m3u8
+#EXTINF:-1 tvg-country="CZ" tvg-language="ces,slk" group-title="Type: Movies" tvg-group="Country: Czech Republic;Type: Movies;Language: Czech;Language: Slovak",Canal+ Drama Czechia
+http://176.65.153.99:3002/play/a00v/index.m3u8
 #EXTINF:-1 tvg-country="CZ" tvg-language="ces,slk" group-title="Type: Movies" tvg-group="Country: Czech Republic;Type: Movies;Language: Czech;Language: Slovak",Cinemax 2
 http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-country="CZ" tvg-language="ces,slk" group-title="Type: News" tvg-group="Country: Czech Republic;Type: News;Language: Czech;Language: Slovak",CNN Prima News (1080p)

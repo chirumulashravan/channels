@@ -3,7 +3,9 @@
 https://med-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-medtv-1-restreaming/bitok/eyJzdGlkIjoiMGUzYjU2OWQtYTY3NC00ZDQxLThmZmMtNjA2NWU5YzMwNTViIiwibWt0IjoiaXQiLCJjaCI6IjUiLCJwdGYiOjV9/hls/main.m3u8
 #EXTINF:-1 tvg-country="MT" tvg-language="eng,mlt" group-title="Type: Legislative" tvg-group="Country: Malta;Type: Legislative;Language: English;Language: Maltese",Parliament of Malta
 http://80.79.6.221:25461/smash/public/23
-#EXTINF:-1 tvg-country="MT" tvg-language="eng,mlt" group-title="Type: General" tvg-group="Country: Malta;Type: General;Language: English;Language: Maltese",Smash TV (720p)
-https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8
-#EXTINF:-1 tvg-country="MT" tvg-language="eng,mlt" group-title="Type: News" tvg-group="Country: Malta;Type: News;Language: English;Language: Maltese",TVMnews+
-http://80.79.6.221:25461/smash/public/20
+#EXTINF:-1 tvg-country="MT" tvg-language="eng,mlt" group-title="Type: General" tvg-group="Country: Malta;Type: General;Language: English;Language: Maltese",Smash TV (1080p)
+http://stream.smashmalta.com:25461/smash/public/1
+#EXTINF:-1 tvg-country="MT" tvg-language="eng,mlt" group-title="Type: News" tvg-group="Country: Malta;Type: News;Language: English;Language: Maltese",TVMnews+ (720p)
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/3/0/index.m3u8
+#EXTINF:-1 tvg-country="MT" tvg-language="eng,mlt" group-title="Type: Sports" tvg-group="Country: Malta;Type: Sports;Language: English;Language: Maltese",TVMsport+ (720p)
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8

@@ -15,6 +15,8 @@ https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 https://stream.oursnetworktv.com/latin/encoder13/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Movies" tvg-group="Country: Mexico;Type: Movies;Language: Spanish",Az Cinema (1080p)
 http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
+#EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Entertainment" tvg-group="Country: Mexico;Type: Entertainment;Language: Spanish",Az Clic (1080p)
+http://45.130.161.15:8000/play/a02s/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Series" tvg-group="Country: Mexico;Type: Series;Language: Spanish",Az Corazon (720p)
 http://200.115.120.1:8000/play/ca020/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Country: Mexico" tvg-group="Country: Mexico;Language: Spanish",Az Mundo (1080p)
@@ -101,6 +103,8 @@ https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Movies" tvg-group="Country: Mexico;Type: Movies;Language: Spanish",Filmex Clasico (1080p)
 https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Sports" tvg-group="Country: Mexico;Type: Sports;Language: Spanish",FOX Central (1080p)
+http://45.130.161.15:8000/play/a039/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Type: Culture" tvg-group="Country: Mexico;Type: Culture;Type: Animation;Type: Entertainment;Language: Spanish",GikTVMX (720p)
 https://pistream.ddns.net/hls/stream.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-language="spa" group-title="Country: Mexico" tvg-group="Country: Mexico;Language: Spanish",Golden (1080p)
