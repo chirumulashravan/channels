@@ -47,6 +47,8 @@ http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 https://lbs-us1.suprememastertv.com/720p.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: General" tvg-group="Country: Taiwan;Type: General;Language: Chinese",Taiwan Indigenous TV (720p)
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Country: Taiwan" tvg-group="Country: Taiwan;Language: Chinese",Taiwan Plus TV (1080p)
+https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: News" tvg-group="Country: Taiwan;Type: News;Language: Chinese",TTV News [Not 24/7]
 https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
 #EXTINF:-1 tvg-country="TW" tvg-language="zho" group-title="Type: News" tvg-group="Country: Taiwan;Type: News;Language: Chinese",TVBS News

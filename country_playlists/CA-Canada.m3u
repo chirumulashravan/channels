@@ -35,8 +35,6 @@ https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m
 https://videostream.jpbgdigital.com/NOWTV.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: Legislative" tvg-group="Country: Canada;Type: Legislative;Language: English;Language: French",CPAC English (720p)
 https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: General" tvg-group="Country: Canada;Type: General;Language: English;Language: French",CTV 2 Atlantic (720p)
-http://stream.cammonitorplus.net/1731/index.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: General" tvg-group="Country: Canada;Type: General;Language: English;Language: French",DesheBideshe TV
 https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="eng,fra" group-title="Type: General" tvg-group="Country: Canada;Type: General;Language: English;Language: French",Deshi TV (720p)

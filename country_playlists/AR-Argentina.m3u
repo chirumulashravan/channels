@@ -263,6 +263,8 @@ https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8
 https://5f700d5b2c46f.streamlock.net/thecabinn/thecabinn/playlist.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Country: Argentina" tvg-group="Country: Argentina;Language: Guarani;Language: Spanish",TIV Television (720p)
 https://videohd.live:19360/8008/8008.m3u8
+#EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: News" tvg-group="Country: Argentina;Type: News;Language: Guarani;Language: Spanish",TN (1080p)
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: General" tvg-group="Country: Argentina;Type: General;Language: Guarani;Language: Spanish",TV Canal 72
 https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
 #EXTINF:-1 tvg-country="AR" tvg-language="grn,spa" group-title="Type: Religious" tvg-group="Country: Argentina;Type: Religious;Language: Guarani;Language: Spanish",TV Mana Argentina (576p) [Not 24/7]
