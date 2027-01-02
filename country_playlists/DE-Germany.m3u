@@ -23,8 +23,8 @@ https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8
 https://ma.anixa.tv/clips/stream/anixesd/index.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Entertainment" tvg-group="Country: Germany;Type: Entertainment;Language: German",Anixe HD Serie (360p)
 https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Education" tvg-group="Country: Germany;Type: Education;Language: German",ARD-alpha (720p)
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Education" tvg-group="Country: Germany;Type: Education;Language: German",ARD-alpha (720p) [Not 24/7]
+https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Country: Germany" tvg-group="Country: Germany;Language: German",Aristo TV (360p)
 https://ma.anixa.tv/clips/stream/aristo/index.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: General" tvg-group="Country: Germany;Type: General;Language: German",Augsburg TV (1080p)
@@ -521,8 +521,6 @@ https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Country: Germany" tvg-group="Country: Germany;Language: German",SWR Fernsehen Rheinland-Pfalz (720p)
 https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
-#EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Country: Germany" tvg-group="Country: Germany;Language: German",tagesschau24 (720p)
-https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Comedy" tvg-group="Country: Germany;Type: Comedy;Language: German",Takeshi's Castle
 https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-language="deu" group-title="Type: Animation" tvg-group="Country: Germany;Type: Animation;Type: Kids;Language: German",Teenage Mutant Ninja Turtles (720p)

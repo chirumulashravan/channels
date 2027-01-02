@@ -46,7 +46,7 @@ https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-language="ara,fra" group-title="Type: News" tvg-group="Country: Lebanon;Type: News;Language: Arabic;Language: French",Palestine Al Yawm (720p)
 https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-language="ara,fra" group-title="Type: News" tvg-group="Country: Lebanon;Type: News;Language: Arabic;Language: French",Red TV Lebanon (1080p)
-https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
+https://cdn.maythamserver.com/live/index.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-language="ara,fra" group-title="Country: Lebanon" tvg-group="Country: Lebanon;Language: Arabic;Language: French",Senses TV (1080p)
 http://31.14.41.69:8080/hls/sensesonline/index.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-language="ara,fra" group-title="Type: Kids" tvg-group="Country: Lebanon;Type: Kids;Language: Arabic;Language: French",Taha TV (576p)

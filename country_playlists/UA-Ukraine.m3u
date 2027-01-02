@@ -19,8 +19,6 @@ http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8
 http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: News" tvg-group="Country: Ukraine;Type: News;Language: Ukrainian",Cherniveckiy promin (720p)
 https://langate.tv/promin/live_720/index.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: News" tvg-group="Country: Ukraine;Type: News;Language: Ukrainian",ChP info (576p)
-http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Country: Ukraine" tvg-group="Country: Ukraine;Language: Ukrainian",Dacha (1080p)
 https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: General" tvg-group="Country: Ukraine;Type: General;Language: Ukrainian",DIM
@@ -44,15 +42,9 @@ https://stream.uagit.tv/gittv.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Religious" tvg-group="Country: Ukraine;Type: Religious;Language: Ukrainian",Glas (576p)
 http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Music" tvg-group="Country: Ukraine;Type: Music;Language: Ukrainian",Happy Radio TV (1080p)
-https://tv.mediacp.eu:8081/happyradio/index.m3u8
+https://tv.happyradio.fm/live/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: General" tvg-group="Country: Ukraine;Type: General;Language: Ukrainian",Herson Plyus (576p)
 http://46.175.163.130/ks_plus/index.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Documentary" tvg-group="Country: Ukraine;Type: Documentary;Language: Ukrainian",History2 Ukraine (360p)
-http://dtv.vol.net.ua/H2-HD/index.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Documentary" tvg-group="Country: Ukraine;Type: Documentary;Language: Ukrainian",History Ukraine
-http://dtv.vol.net.ua/History_HD/index.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Movies" tvg-group="Country: Ukraine;Type: Movies;Language: Ukrainian",Hollywood Ukraine (576p)
-http://dtv.vol.net.ua/Hollywood-HD/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: News" tvg-group="Country: Ukraine;Type: News;Language: Ukrainian",I-UA.tv (1080p)
 https://kie2.cdn.i-ua.tv/hlsme/iuatv.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: General" tvg-group="Country: Ukraine;Type: General;Language: Ukrainian",IRT (720p)
@@ -81,8 +73,6 @@ https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: News" tvg-group="Country: Ukraine;Type: News;Language: Ukrainian",Obshchestvennoe Nezavisimoe Televidenie (576p)
 http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: General" tvg-group="Country: Ukraine;Type: General;Language: Ukrainian",One Planet (1080p)
-http://dtv.vol.net.ua/OnePlanet/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: News" tvg-group="Country: Ukraine;Type: News;Language: Ukrainian",Pershiy XTV Media (576p)
 https://hls.xtvmedia.pp.ua:8443/hls/trk1tv.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: General" tvg-group="Country: Ukraine;Type: General;Language: Ukrainian",Pershyi (1080p)
@@ -91,8 +81,6 @@ https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Kids" tvg-group="Country: Ukraine;Type: Kids;Language: Ukrainian",PLUSPLUS
 http://194.213.121.1:4321/udp/228.0.3.61:1234
-#EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Movies" tvg-group="Country: Ukraine;Type: Movies;Language: Ukrainian",Prokino (360p)
-http://dtv.vol.net.ua/ProKino/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Legislative" tvg-group="Country: Ukraine;Type: Legislative;Language: Ukrainian",Rada TV (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Country: Ukraine" tvg-group="Country: Ukraine;Language: Ukrainian",RAZ 3 International
@@ -173,5 +161,3 @@ http://194.213.121.1:4321/udp/228.0.3.173:1234
 http://194.213.121.1:4321/udp/228.0.3.175:1234
 #EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Travel" tvg-group="Country: Ukraine;Type: Travel;Language: Ukrainian",U Travel
 http://194.213.121.1:4321/udp/228.0.0.42:1234
-#EXTINF:-1 tvg-country="UA" tvg-language="ukr" group-title="Type: Sports" tvg-group="Country: Ukraine;Type: Sports;Language: Ukrainian",UPL.TV
-http://dtv.vol.net.ua/UPL-TV/index.m3u8
